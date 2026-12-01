@@ -1,0 +1,1542 @@
+{
+  "report_date": "2026-12-01",
+  "trading_day": "2026-11-30",
+  "generated_at": "2026-12-01T09:01:09.678347+05:30",
+  "stocks": [
+    {
+      "symbol": "TMCV",
+      "name": "Tata Motors Limited",
+      "sector": "Commercial Vehicles",
+      "notes": "Post-demerger CV business (trucks, buses, Iveco). Yahoo uses TMCV; NSE uses TATAMOTORS.",
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-11-30",
+        "open": 433.2,
+        "high": 437.2,
+        "low": 425.25,
+        "close": 429.0,
+        "prev_close": 424.95,
+        "change_pct": 0.95,
+        "gap_pct": 1.94,
+        "intraday_range_pct": 2.81,
+        "volume": 15472303,
+        "avg_volume_20d": 8349056,
+        "volume_ratio": 1.85,
+        "sparkline": [
+          422.8,
+          421.05,
+          418.75,
+          417.5,
+          414.25,
+          396.0,
+          384.05,
+          399.2,
+          399.7,
+          400.3,
+          396.35,
+          401.4,
+          404.2,
+          402.8,
+          429.05,
+          425.5,
+          436.65,
+          446.05,
+          453.4,
+          433.55,
+          428.25,
+          445.65,
+          443.8,
+          445.85,
+          456.75,
+          453.8,
+          442.0,
+          431.0,
+          424.95,
+          429.0
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "TMPV",
+      "name": "Tata Motors Passenger Vehicles Limited",
+      "sector": "Passenger Vehicles",
+      "notes": "Post-demerger PV business (cars, EVs, JLR).",
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-11-30",
+        "open": 260.0,
+        "high": 264.15,
+        "low": 258.8,
+        "close": 260.85,
+        "prev_close": 258.0,
+        "change_pct": 1.1,
+        "gap_pct": 0.78,
+        "intraday_range_pct": 2.07,
+        "volume": 12547498,
+        "avg_volume_20d": 11956435,
+        "volume_ratio": 1.05,
+        "sparkline": [
+          287.05,
+          286.85,
+          278.0,
+          275.7,
+          270.0,
+          264.6,
+          263.7,
+          261.2,
+          263.6,
+          266.0,
+          265.4,
+          272.4,
+          276.7,
+          278.5,
+          293.7,
+          292.0,
+          295.0,
+          299.25,
+          297.25,
+          287.4,
+          262.4,
+          259.2,
+          252.55,
+          263.5,
+          266.35,
+          259.0,
+          262.1,
+          262.0,
+          258.0,
+          260.85
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "ICICIBANK",
+      "name": "ICICI Bank Limited",
+      "sector": "Banking",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "Updates",
+          "category": "Banks",
+          "more_info": "ICICI Bank Limited has informed the Exchange regarding 'Intimation regarding shifting of Corporate Office of the RTA of the Bank'.",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_30112026172135_NSEBSE_30112026.pdf",
+          "attached_at": "30-Nov-2026 17:25:33",
+          "source": "NSE"
+        }
+      ],
+      "news": [
+        {
+          "title": "Weekly Recap: 0.20% D-SIB buffer and tax demand of 368 million rupees",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVkdIWW5RV1dGd0lDZXdlRXJBYzJwbW9COGgyYUVUTDFLYUtDMjVDUnkxSmw1d3NRTEVQaEdaeW1uazlVSHV2eEpqUHlHODBINEpKUmFLbDlUTHhpNURBLTdmR0RyUnhsOVA3TE1ld0d5Q3RqS3J6WC10TlFDTFo0SlIzUDAwXzBwd1ZCRHhRYmI4dk40UWU1SXN5ZnF5WGotSjl0VGVrWlJxZkcxbXJzdnhSYzl6VWtiV1pySllaWi1iSlZpM1dIQQ?oc=5",
+          "published_at": "2026-11-30T01:00:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVkdIWW5RV1dGd0lDZXdlRXJBYzJwbW9COGgyYUVUTDFLYUtDMjVDUnkxSmw1d3NRTEVQaEdaeW1uazlVSHV2eEpqUHlHODBINEpKUmFLbDlUTHhpNURBLTdmR0RyUnhsOVA3TE1ld0d5Q3RqS3J6WC10TlFDTFo0SlIzUDAwXzBwd1ZCRHhRYmI4dk40UWU1SXN5ZnF5WGotSjl0VGVrWlJxZkcxbXJzdnhSYzl6VWtiV1pySllaWi1iSlZpM1dIQQ?oc=5\" target=\"_blank\">Weekly Recap: 0.20% D-SIB buffer and tax demand of 368 mi"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "Notices of Attachment of Bank and Post Office accounts and Demat Accounts and mutual Fund Folios with AP Nos. 15901 and 15902 of 2026 dated November 26, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-and-post-office-accounts-and-demat-accounts-and-mutual-fund-folios-with-ap-nos-15901-and-15902-of-2026-dated-november-26-2026-against-satyen-bhupendra-dalal-pan-aacpd-_105974.html",
+          "published_at": "26 Nov, 2026 +0530",
+          "summary": "Notices of Attachment of Bank and Post Office accounts and Demat Accounts and mutual Fund Folios with AP Nos. 15901 and 15902 of 2026 dated November 26, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026"
+        }
+      ],
+      "price_action": {
+        "date": "2026-11-30",
+        "open": 1616.8,
+        "high": 1685.1,
+        "low": 1610.3,
+        "close": 1685.1,
+        "prev_close": 1593.4,
+        "change_pct": 5.75,
+        "gap_pct": 1.47,
+        "intraday_range_pct": 4.69,
+        "volume": 20966837,
+        "avg_volume_20d": 17664066,
+        "volume_ratio": 1.19,
+        "sparkline": [
+          1389.4,
+          1397.0,
+          1381.0,
+          1385.0,
+          1398.5,
+          1394.2,
+          1403.0,
+          1386.9,
+          1377.6,
+          1386.6,
+          1398.0,
+          1387.4,
+          1424.5,
+          1424.1,
+          1500.0,
+          1571.2,
+          1589.0,
+          1571.6,
+          1590.0,
+          1583.6,
+          1585.0,
+          1598.7,
+          1601.3,
+          1608.9,
+          1640.0,
+          1585.5,
+          1640.0,
+          1611.0,
+          1593.4,
+          1685.1
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "name": "HDFC Life Insurance Company Limited",
+      "sector": "Insurance",
+      "notes": "Assumed \"HDFC Live\" was HDFC Life. Tell me if you meant HDFC Bank.",
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "General Updates",
+          "category": null,
+          "more_info": "HDFC Life Insurance Company Limited has informed the Exchange about Allotment of Non-Convertible Debenture",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCLIFE2_30112026122715_SEOutcomeNCDsAllotment.pdf",
+          "attached_at": "30-Nov-2026 12:30:01",
+          "source": "NSE"
+        }
+      ],
+      "news": [
+        {
+          "title": "Weekly Recap: HDFC Life's 10-year bond plan and AMSEC's top-pick call",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTVdRQjJJTVNKUXhNT3k2bjZMaDMyQ21vaVNsR2NYMTlEbW9uc1BiVkdscTQ2Z1lyS3dZOTBTbkIwSzNXSl9heHN0WERIMVBfUXBucXBraXFUaVhmSzZqVDRZVFFWZnNWaEluQ0hKMlgzX2tDSHRwYVZTbjBtS3BDcWIwWDUzM29fOHloQkNKSjdJWlVValBraVRfLWpLd0ZEVmhNaExhenFxTy1HTVpCTTk0Mjd6Z0FSQkw5OTNrU2VHUkxHSU5KdjRB?oc=5",
+          "published_at": "2026-11-30T01:00:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNTVdRQjJJTVNKUXhNT3k2bjZMaDMyQ21vaVNsR2NYMTlEbW9uc1BiVkdscTQ2Z1lyS3dZOTBTbkIwSzNXSl9heHN0WERIMVBfUXBucXBraXFUaVhmSzZqVDRZVFFWZnNWaEluQ0hKMlgzX2tDSHRwYVZTbjBtS3BDcWIwWDUzM29fOHloQkNKSjdJWlVValBraVRfLWpLd0ZEVmhNaExhenFxTy1HTVpCTTk0Mjd6Z0FSQkw5OTNrU2VHUkxHSU5KdjRB?oc=5\" target=\"_blank\">Weekly Recap: HDFC Life's 10-year bond plan and AMSEC's"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-11-30",
+        "open": 592.9,
+        "high": 606.1,
+        "low": 590.85,
+        "close": 599.55,
+        "prev_close": 588.45,
+        "change_pct": 1.89,
+        "gap_pct": 0.76,
+        "intraday_range_pct": 2.59,
+        "volume": 4072364,
+        "avg_volume_20d": 3372760,
+        "volume_ratio": 1.21,
+        "sparkline": [
+          550.55,
+          553.0,
+          545.5,
+          539.65,
+          528.35,
+          523.75,
+          519.0,
+          513.6,
+          514.1,
+          517.0,
+          524.9,
+          522.25,
+          525.5,
+          532.5,
+          543.8,
+          565.3,
+          565.4,
+          573.55,
+          597.8,
+          592.25,
+          604.5,
+          595.05,
+          575.5,
+          577.05,
+          588.65,
+          574.95,
+          601.3,
+          594.4,
+          588.45,
+          599.55
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "name": "Bandhan Bank Limited",
+      "sector": "Banking",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "category": null,
+          "more_info": "Bandhan Bank Limited has informed the Exchange about Schedule of Analysts / Institutional Investors Meet to be held on December 03, 2026 and the Presentation to be made thereat.",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/BANDHANBNK_30112026184620_SE_PriorIntimation_InvestorsConference_30112026_sd.pdf",
+          "attached_at": "30-Nov-2026 18:52:46",
+          "source": "NSE"
+        }
+      ],
+      "news": [
+        {
+          "title": "Bandhan Bank (NSE:BANDHANBNK): What Is the Bank Presenting at Antique's BFSI Conference 2026?",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ2lhMi1PeGlkZTR2elpFbE1KNnh5WmQ2aGR2SGxkdFAtdDFVNm5EUEJreUVJLUh1enR2MmVaeVFtM09fc2tudXZHRjNac0xXQ1NfMFB3TVNnSWxnNkdla21qRWFVQ0Vob01SUldCVi1BR19wM0NWVGNvMWplQ0MyX0h6X1FoYmJMOTVOWjRPMHZfbFd4SlNsZmliUmQ2OXdINFlSa3ZzSkU5NmVtV0N4S25EUXRHMUJWZmwtRG1ZMzl5VlRPa0tzMkt3WEVIRm0w?oc=5",
+          "published_at": "2026-11-30T13:22:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ2lhMi1PeGlkZTR2elpFbE1KNnh5WmQ2aGR2SGxkdFAtdDFVNm5EUEJreUVJLUh1enR2MmVaeVFtM09fc2tudXZHRjNac0xXQ1NfMFB3TVNnSWxnNkdla21qRWFVQ0Vob01SUldCVi1BR19wM0NWVGNvMWplQ0MyX0h6X1FoYmJMOTVOWjRPMHZfbFd4SlNsZmliUmQ2OXdINFlSa3ZzSkU5NmVtV0N4S25EUXRHMUJWZmwtRG1ZMzl5VlRPa0tzMkt3WEVIRm0w?oc=5\" target=\"_blank\">Bandhan Bank (NSE:BANDHANBNK): What Is the Bank"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "Notices of Attachment of Bank and Post Office accounts and Demat Accounts and mutual Fund Folios with AP Nos. 15901 and 15902 of 2026 dated November 26, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-and-post-office-accounts-and-demat-accounts-and-mutual-fund-folios-with-ap-nos-15901-and-15902-of-2026-dated-november-26-2026-against-satyen-bhupendra-dalal-pan-aacpd-_105974.html",
+          "published_at": "26 Nov, 2026 +0530",
+          "summary": "Notices of Attachment of Bank and Post Office accounts and Demat Accounts and mutual Fund Folios with AP Nos. 15901 and 15902 of 2026 dated November 26, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026"
+        }
+      ],
+      "price_action": {
+        "date": "2026-11-30",
+        "open": 167.5,
+        "high": 169.5,
+        "low": 166.8,
+        "close": 169.36,
+        "prev_close": 166.66,
+        "change_pct": 1.62,
+        "gap_pct": 0.5,
+        "intraday_range_pct": 1.62,
+        "volume": 4653726,
+        "avg_volume_20d": 10329489,
+        "volume_ratio": 0.45,
+        "sparkline": [
+          170.34,
+          167.5,
+          163.8,
+          159.1,
+          158.44,
+          149.89,
+          150.86,
+          151.91,
+          155.36,
+          161.84,
+          154.33,
+          155.25,
+          156.8,
+          157.86,
+          161.75,
+          165.0,
+          168.6,
+          171.55,
+          175.78,
+          172.88,
+          172.9,
+          174.62,
+          170.06,
+          175.0,
+          175.07,
+          172.4,
+          171.69,
+          169.49,
+          166.66,
+          169.36
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "name": "IDFC First Bank Limited",
+      "sector": "Banking",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [
+        {
+          "title": "IDFC First Bank Share Price Rise Streak, Valuation View",
+          "source": "Univest",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUTF6X2VFTWVneEhhUWhBWHBzb2FSd1B6dlcyR1NncmF5b2dCWmlMc3ZiNzhzSjZhZW0yaElVU01PU1h4VVVENWcwLU9rTlhBNzVsWlJHbGE1cWFDcndFU3dWNXN2MzlET2JFdmhXbmNvb2hPYWYzMXNkRFB0X2FKeHFyOEE5VXBnelE?oc=5",
+          "published_at": "2026-11-30T10:09:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQUTF6X2VFTWVneEhhUWhBWHBzb2FSd1B6dlcyR1NncmF5b2dCWmlMc3ZiNzhzSjZhZW0yaElVU01PU1h4VVVENWcwLU9rTlhBNzVsWlJHbGE1cWFDcndFU3dWNXN2MzlET2JFdmhXbmNvb2hPYWYzMXNkRFB0X2FKeHFyOEE5VXBnelE?oc=5\" target=\"_blank\">IDFC First Bank Share Price Rise Streak, Valuation View</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Univest</font>"
+        },
+        {
+          "title": "IDFC First Bank 52 Week High Streak After Second Session",
+          "source": "Univest",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNFYtUXB4ZzVkNllONUktYmF6ZWctRnBFSE9RUHZBQXNqeFg1cWZQODh2aVV5RlJNMzJidUx4OW9ibWYtUUVjZFNTdGFCOGZ5Q2p5OEpxakh0c3BUN2hoV2dvMUFmN3I2VkwtY0p3M0xVb0gwcmRncGdDc2x4MTFIQ1RvWmxzTER0ejZwNkE3NUFxTGc?oc=5",
+          "published_at": "2026-11-30T04:08:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPNFYtUXB4ZzVkNllONUktYmF6ZWctRnBFSE9RUHZBQXNqeFg1cWZQODh2aVV5RlJNMzJidUx4OW9ibWYtUUVjZFNTdGFCOGZ5Q2p5OEpxakh0c3BUN2hoV2dvMUFmN3I2VkwtY0p3M0xVb0gwcmRncGdDc2x4MTFIQ1RvWmxzTER0ejZwNkE3NUFxTGc?oc=5\" target=\"_blank\">IDFC First Bank 52 Week High Streak After Second Session</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Univest</font>"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-11-30",
+        "open": 87.01,
+        "high": 88.97,
+        "low": 87.01,
+        "close": 88.97,
+        "prev_close": 86.8,
+        "change_pct": 2.5,
+        "gap_pct": 0.24,
+        "intraday_range_pct": 2.26,
+        "volume": 34177839,
+        "avg_volume_20d": 24746801,
+        "volume_ratio": 1.38,
+        "sparkline": [
+          79.07,
+          78.08,
+          76.33,
+          75.06,
+          74.89,
+          72.3,
+          71.74,
+          71.36,
+          73.53,
+          73.38,
+          72.0,
+          73.63,
+          73.2,
+          74.73,
+          77.8,
+          77.33,
+          77.87,
+          80.23,
+          80.93,
+          79.54,
+          81.3,
+          83.59,
+          82.45,
+          86.05,
+          87.26,
+          85.4,
+          87.47,
+          86.71,
+          86.8,
+          88.97
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "CGCL",
+      "name": "Capri Global Capital Limited",
+      "sector": "NBFC",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [
+        {
+          "title": "Capri Global Capital (NSE: CGCL): Housing Finance Subsidiary Investment and Capital Allocation",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTUEteDhvci1yUDdnRHRGbUFHZS1xNWR4bXZ1b0xrYUk5dW0tV0FpMkZpVU8wNUhMbUNBTHZhNnRuVl9DU3o0eVcxbXEyS0pRaEtiWlVuZU1tRFNtanBjTThtOGV6NkppNHVsNzQxaVFJUGtsV2VYYS04UnBLSjNIWll6cUVlV1ktb2ZIWkFZU2tzTVBDSHFpU281dF9TeXVDbmlzMnRXUTZ0aWZDcUlTNnlvTWRUZHFHTUEwSGRWWFFHT3E2Si1OZnB3bTdUNjA?oc=5",
+          "published_at": "2026-11-30T12:03:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNTUEteDhvci1yUDdnRHRGbUFHZS1xNWR4bXZ1b0xrYUk5dW0tV0FpMkZpVU8wNUhMbUNBTHZhNnRuVl9DU3o0eVcxbXEyS0pRaEtiWlVuZU1tRFNtanBjTThtOGV6NkppNHVsNzQxaVFJUGtsV2VYYS04UnBLSjNIWll6cUVlV1ktb2ZIWkFZU2tzTVBDSHFpU281dF9TeXVDbmlzMnRXUTZ0aWZDcUlTNnlvTWRUZHFHTUEwSGRWWFFHT3E2Si1OZnB3bTdUNjA?oc=5\" target=\"_blank\">Capri Global Capital (NSE: CGCL): Housing Financ"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-the-matter-of-gb-global-limited-earlier-known-as-mandhana-industries-limited-_106006.html",
+          "published_at": "30 Nov, 2026 +0530",
+          "summary": "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)"
+        }
+      ],
+      "price_action": {
+        "date": "2026-11-30",
+        "open": 228.0,
+        "high": 230.0,
+        "low": 222.0,
+        "close": 223.91,
+        "prev_close": 227.59,
+        "change_pct": -1.62,
+        "gap_pct": 0.18,
+        "intraday_range_pct": 3.52,
+        "volume": 8454919,
+        "avg_volume_20d": 7662229,
+        "volume_ratio": 1.1,
+        "sparkline": [
+          247.15,
+          247.56,
+          243.69,
+          238.54,
+          237.17,
+          235.84,
+          231.05,
+          234.25,
+          231.66,
+          231.61,
+          230.24,
+          232.65,
+          240.29,
+          240.1,
+          243.79,
+          239.71,
+          245.23,
+          244.34,
+          245.62,
+          246.27,
+          241.26,
+          240.6,
+          239.88,
+          239.69,
+          234.77,
+          232.61,
+          237.17,
+          232.64,
+          227.59,
+          223.91
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "TATAPOWER",
+      "name": "Tata Power Company Limited",
+      "sector": "Power",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-11-30",
+        "open": 321.95,
+        "high": 325.0,
+        "low": 320.0,
+        "close": 323.05,
+        "prev_close": 320.05,
+        "change_pct": 0.94,
+        "gap_pct": 0.59,
+        "intraday_range_pct": 1.56,
+        "volume": 7385661,
+        "avg_volume_20d": 8108862,
+        "volume_ratio": 0.91,
+        "sparkline": [
+          349.8,
+          353.85,
+          352.25,
+          352.0,
+          353.5,
+          348.1,
+          338.5,
+          339.1,
+          335.0,
+          344.55,
+          345.05,
+          355.9,
+          356.55,
+          360.0,
+          364.55,
+          352.5,
+          360.0,
+          360.0,
+          357.0,
+          348.0,
+          345.5,
+          344.5,
+          338.0,
+          340.0,
+          339.7,
+          328.0,
+          323.0,
+          323.5,
+          320.05,
+          323.05
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "SUZLON",
+      "name": "Suzlon Energy Limited",
+      "sector": "Renewable Energy",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [
+        {
+          "title": "Suzlon Energy Limited Shares Show 44.51% Annualised Volatility",
+          "source": "Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWkE3SWg4dERMelpkTnotRzZsM0kyMGcxb0pQTmhjLUt4Z2RUTWF3SDNFNld5T0h5WjN3dENhU1hJeWtHVkd4OWtyYXZMd2NFVXFpbzN3OUhBcno0UHNjZmEzLV9QeHpEMzhweUpGVThfejgzSHIyNzNzSXpKUnBId24zeHF1elhMZEppY01FX1NzSFk0V0QtdWNMb01rSUdOSS1VSVlWcUlVOFkz?oc=5",
+          "published_at": "2026-11-30T21:24:54+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQWkE3SWg4dERMelpkTnotRzZsM0kyMGcxb0pQTmhjLUt4Z2RUTWF3SDNFNld5T0h5WjN3dENhU1hJeWtHVkd4OWtyYXZMd2NFVXFpbzN3OUhBcno0UHNjZmEzLV9QeHpEMzhweUpGVThfejgzSHIyNzNzSXpKUnBId24zeHF1elhMZEppY01FX1NzSFk0V0QtdWNMb01rSUdOSS1VSVlWcUlVOFkz?oc=5\" target=\"_blank\">Suzlon Energy Limited Shares Show 44.51% Annualised Volatility</a>&nbsp;&nbsp;<font color=\"#6f6"
+        },
+        {
+          "title": "Suzlon Energy: First Wind Repowering Order",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ2xaRThwZHFIZEFqcGl3XzdTcGVjelpPbFNVOFZoREdVQ3psN2J6cXdmMV9SaEJQTm1GWkVkdEhMWjVvdUxuM3NRZHZzeV9zeDhwWFMwQ2NMdElrU1RGWmhKdmRLTWF4MU0xOUg5R1Q5R3FnbjdPc0lKWVJLWXRrbHBHS2JaUXA1LWtMTjNJMUR3ci1WYW1Cd01sWXFfNDJsYWhsTWhucTFUc0plM3phWE5iVEhLRkxvWE9PYS0zRmxiVU5qQkdZ?oc=5",
+          "published_at": "2026-11-30T12:09:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ2xaRThwZHFIZEFqcGl3XzdTcGVjelpPbFNVOFZoREdVQ3psN2J6cXdmMV9SaEJQTm1GWkVkdEhMWjVvdUxuM3NRZHZzeV9zeDhwWFMwQ2NMdElrU1RGWmhKdmRLTWF4MU0xOUg5R1Q5R3FnbjdPc0lKWVJLWXRrbHBHS2JaUXA1LWtMTjNJMUR3ci1WYW1Cd01sWXFfNDJsYWhsTWhucTFUc0plM3phWE5iVEhLRkxvWE9PYS0zRmxiVU5qQkdZ?oc=5\" target=\"_blank\">Suzlon Energy: First Wind Repowering Order</a>&nbsp;&nbsp;<"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-11-30",
+        "open": 36.01,
+        "high": 36.8,
+        "low": 36.01,
+        "close": 36.65,
+        "prev_close": 36.38,
+        "change_pct": 0.74,
+        "gap_pct": -1.02,
+        "intraday_range_pct": 2.17,
+        "volume": 66154194,
+        "avg_volume_20d": 72565211,
+        "volume_ratio": 0.91,
+        "sparkline": [
+          40.95,
+          42.0,
+          40.38,
+          39.4,
+          38.57,
+          37.4,
+          37.12,
+          36.92,
+          37.3,
+          36.79,
+          33.9,
+          35.25,
+          35.75,
+          37.45,
+          38.59,
+          38.8,
+          38.91,
+          38.88,
+          38.86,
+          38.25,
+          37.43,
+          37.19,
+          36.13,
+          36.95,
+          36.96,
+          35.86,
+          36.13,
+          36.29,
+          36.38,
+          36.65
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "IREDA",
+      "name": "Indian Renewable Energy Development Agency Limited",
+      "sector": "Renewable Energy Finance",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [
+        {
+          "subject": null,
+          "purpose": "Fund Raising",
+          "date": "04-Dec-2026",
+          "details": "To consider and approve the proposal for raising of funds through the issuance of equity shares by way of a qualified institutions placement ( QIP )."
+        }
+      ],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-11-30",
+        "open": 125.59,
+        "high": 130.0,
+        "low": 123.3,
+        "close": 128.21,
+        "prev_close": 125.59,
+        "change_pct": 2.09,
+        "gap_pct": 0.0,
+        "intraday_range_pct": 5.33,
+        "volume": 8585827,
+        "avg_volume_20d": 17955260,
+        "volume_ratio": 0.48,
+        "sparkline": [
+          108.26,
+          108.8,
+          106.54,
+          103.6,
+          102.61,
+          100.27,
+          101.87,
+          99.7,
+          100.59,
+          101.2,
+          99.5,
+          102.24,
+          102.3,
+          106.0,
+          110.15,
+          111.46,
+          119.65,
+          120.2,
+          119.85,
+          118.3,
+          115.95,
+          117.4,
+          119.8,
+          129.8,
+          131.7,
+          132.2,
+          124.75,
+          127.0,
+          125.59,
+          128.21
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "SWSOLAR",
+      "name": "Sterling and Wilson Renewable Energy Limited",
+      "sector": "Solar EPC",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "Updates",
+          "category": null,
+          "more_info": "Sterling and Wilson Renewable Energy Limited has informed the Exchange regarding 'Update on the Indemnity Agreement entered into between Sterling and Wilson Renewable Energy Limited ( Company ), Shapoorji Pallonji and Company Private Limited, Khurshed Yazdi Daruvala and Reliance New Energy Limited  '.",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/SWSOLAR_30112026225333_Reg30IndemnityAgreementUpdate.pdf",
+          "attached_at": "30-Nov-2026 22:53:46",
+          "source": "NSE"
+        }
+      ],
+      "news": [
+        {
+          "title": "Sterling and Wilson Renewable Energy (NSE:SWSOLAR) Updates on Rs 128.08 Crore Indemnity Payment by SPCPL",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQUptY2tFMk4tVUVtcERBRExyYm9pbUVwM1pwT1NaZEg3Y05ZT25tcGRGeTFIeHBiUTVRRy1lbEI3ODU0eGt2SzdSNUN4b2YtWXh6QXZCNnZjWkZvb1FxWHR4WXRiVU50Sm0xalJtTlVNV2x2Z2tMVjUyTUN3RVg4cjN2VnExQ1hBYjdtVUxoUVlxQVdCOE51VThzMW5fdC1tQ3piLUFyNk9OeGhqMlU1NzVQWUJnVWdLanEyUnJrU2YyNzZSQmtJb3JUeEtUbnBHLVpSblVEeTV3bndFNzl3UQ?oc=5",
+          "published_at": "2026-11-30T17:23:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQUptY2tFMk4tVUVtcERBRExyYm9pbUVwM1pwT1NaZEg3Y05ZT25tcGRGeTFIeHBiUTVRRy1lbEI3ODU0eGt2SzdSNUN4b2YtWXh6QXZCNnZjWkZvb1FxWHR4WXRiVU50Sm0xalJtTlVNV2x2Z2tMVjUyTUN3RVg4cjN2VnExQ1hBYjdtVUxoUVlxQVdCOE51VThzMW5fdC1tQ3piLUFyNk9OeGhqMlU1NzVQWUJnVWdLanEyUnJrU2YyNzZSQmtJb3JUeEtUbnBHLVpSblVEeTV3bndFNzl3UQ?oc=5\" target=\"_blank\">Sterling and Wilson Renew"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-11-30",
+        "open": 168.8,
+        "high": 173.04,
+        "low": 162.81,
+        "close": 165.25,
+        "prev_close": 167.53,
+        "change_pct": -1.36,
+        "gap_pct": 0.76,
+        "intraday_range_pct": 6.11,
+        "volume": 1347338,
+        "avg_volume_20d": 1704132,
+        "volume_ratio": 0.79,
+        "sparkline": [
+          174.96,
+          165.47,
+          160.21,
+          152.44,
+          148.43,
+          142.13,
+          139.62,
+          142.41,
+          144.13,
+          144.22,
+          135.97,
+          141.69,
+          141.26,
+          150.25,
+          151.59,
+          149.13,
+          153.22,
+          163.52,
+          159.28,
+          154.99,
+          158.55,
+          157.96,
+          158.46,
+          156.7,
+          154.52,
+          161.33,
+          168.48,
+          170.5,
+          167.53,
+          165.25
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "TARIL",
+      "name": "Transformers and Rectifiers (India) Limited",
+      "sector": "Heavy Electrical Equipment",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-11-30",
+        "open": 292.0,
+        "high": 307.2,
+        "low": 292.0,
+        "close": 298.95,
+        "prev_close": 291.5,
+        "change_pct": 2.56,
+        "gap_pct": 0.17,
+        "intraday_range_pct": 5.21,
+        "volume": 2177815,
+        "avg_volume_20d": 1351291,
+        "volume_ratio": 1.61,
+        "sparkline": [
+          333.45,
+          329.1,
+          326.1,
+          320.35,
+          314.5,
+          303.9,
+          299.7,
+          314.3,
+          314.7,
+          315.8,
+          298.3,
+          308.4,
+          301.55,
+          317.55,
+          315.6,
+          306.55,
+          310.1,
+          316.25,
+          315.8,
+          314.8,
+          308.75,
+          306.65,
+          303.75,
+          305.2,
+          297.1,
+          289.45,
+          287.95,
+          291.65,
+          291.5,
+          298.95
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "ITC",
+      "name": "ITC Limited",
+      "sector": "FMCG",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [
+        {
+          "title": "ITC, Coforge: Kotak Neo's Shrikant Chouhan sees value in two stocks",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU2dlSXN4eS1PcVpQOWVlSHdtbE9TN2x0RlFnZGQ2czJiWmw2WFR2MVY4V3h4THo1SXJPUEJKUEo1OGItbE4wSXczZEVUQ25JeWFJei1IUHV2RnpVOE1BUlBpdEF5N2p0aUxWOVRFSGVodWY2UjhQQzg1djBsQThpdGFDNDVNd0RYUm00UGVyRW5RNFhwNzRlcUxDOWVGX09OUXFrXzhtbGFaTzRodFJqQTJWNUxzbTNMTFkxdU5nWlhSZVlsQ3Jsczc4M0NpMVpBMFZmVlNRbXNCbFB1UmFiUUNyV1l6VkXSAewBQVVfeXFMTm5LbUprLXRjSXRBSUZNLVFCMWxfT3FwRl9EYkp1Y1BSOGMxQ09jMDNoV0U3dDdrN2VSdlZEWGFiY3VQbll5a3FPajhzZHVzcThyODEzU0dhYnpfb2FkTFZZc2M3RGtHYkFMLS1xM3lLSTZYWnVKZEV5dUhuTGNzV3NtU3NiQXdpYU15QU1YN3dBRHYtMDBiZ1NXWXVCUklhdVJRcGt0dk5Tb3VVN0xyc1Z3LUlFYVdaSXJWdG00aWJDMGpLbXYzRUhzTC14Qk1kZU1NaktIWHRGczhodmI4MnNZbjRQcHVxT0pRWjM?oc=5",
+          "published_at": "2026-12-01T02:22:35+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU2dlSXN4eS1PcVpQOWVlSHdtbE9TN2x0RlFnZGQ2czJiWmw2WFR2MVY4V3h4THo1SXJPUEJKUEo1OGItbE4wSXczZEVUQ25JeWFJei1IUHV2RnpVOE1BUlBpdEF5N2p0aUxWOVRFSGVodWY2UjhQQzg1djBsQThpdGFDNDVNd0RYUm00UGVyRW5RNFhwNzRlcUxDOWVGX09OUXFrXzhtbGFaTzRodFJqQTJWNUxzbTNMTFkxdU5nWlhSZVlsQ3Jsczc4M0NpMVpBMFZmVlNRbXNCbFB1UmFiUUNyV1l6VkXSAewBQVVfeXFMTm5LbUprLXRjSXRBSUZNLVFCMW"
+        },
+        {
+          "title": "ITC Hotels shares surge 6.5% after Rs 2,367-crore block deal; BAT likely exits, ITC gains",
+          "source": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOS093MVBSOW1qbV8tU3lKSmFEblJwampfdl80N1VhV1l5dFprZXpPQXRzaEs1OGN2Q2xTa3NRT1E5dzhJU1R0WlhaVGtyZHVROXBUcjY4MFBGdjNqY3dIcm9SUllxeEVqQl8xYnM3Y0xPbFdBOXAydWJkbEczY0JDNUZ0UlMxNHJvYTFIZkV1SWl4clFBaVdYSmRQM0ZaaVJHYTVCYzFDWjB6ckdHNGo0UngxTEozaWN5REI3RkxDRnJzQmVBR3VfV0kzVEtULTNEbnp0TldfczM0TlUxNDJzdVg1Vmd4Z9IB6wFBVV95cUxPVWFzUEpJTW9fSTZyMWZuRW93TlBpOWw4ZUxxLUdQUjFzTzlDSDBjNHJSTmplS0JUZXluS0pUbUs5eFNDa01DaXpjbVdBT3ZLTVk3YUk0Q1FnRXZZN3pKaW5STXZ4WWQwWHVGdHpIYUpEd3BXTl9jQ0N5VkdLZW5tMFFPQkRoUUpXLUp3ZGhZbGtPZVREaTNuenJMclNVRE12SDRZWFZSdjA4N0ZRd1NpdU5aSTRHOUhHbG4taXNONE1sOUtfblZnNmR1c05vU2w4VFl2T1dXWGt6RHdiakNQZ3hSZTlFc0Y2WmFj?oc=5",
+          "published_at": "2026-11-30T03:52:31+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOS093MVBSOW1qbV8tU3lKSmFEblJwampfdl80N1VhV1l5dFprZXpPQXRzaEs1OGN2Q2xTa3NRT1E5dzhJU1R0WlhaVGtyZHVROXBUcjY4MFBGdjNqY3dIcm9SUllxeEVqQl8xYnM3Y0xPbFdBOXAydWJkbEczY0JDNUZ0UlMxNHJvYTFIZkV1SWl4clFBaVdYSmRQM0ZaaVJHYTVCYzFDWjB6ckdHNGo0UngxTEozaWN5REI3RkxDRnJzQmVBR3VfV0kzVEtULTNEbnp0TldfczM0TlUxNDJzdVg1Vmd4Z9IB6wFBVV95cUxPVWFzUEpJTW9fSTZyMWZuRW93Tl"
+        },
+        {
+          "title": "BAT exits ITC Hotels with $251M sale of final 6.3% stake",
+          "source": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTnVRQWgyaXBCaVRNVUpGT3VZamNKNUp1dkoteUJYLV9zeWxTZy1QLU1rd0w4TWMtTWprTzNZTnpSM3NGZ3FvS2RNY2dXd3VKa0oyVVdzUXQ5dmlHbDBJdXprNzI0SDg4Wjl2VUJ4LXpLd3M2Z29Kb3dyaTFMQ0F5UC1meUZrdkNpRU9mQTJvTHJadw?oc=5",
+          "published_at": "2026-11-30T13:25:54+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNTnVRQWgyaXBCaVRNVUpGT3VZamNKNUp1dkoteUJYLV9zeWxTZy1QLU1rd0w4TWMtTWprTzNZTnpSM3NGZ3FvS2RNY2dXd3VKa0oyVVdzUXQ5dmlHbDBJdXprNzI0SDg4Wjl2VUJ4LXpLd3M2Z29Kb3dyaTFMQ0F5UC1meUZrdkNpRU9mQTJvTHJadw?oc=5\" target=\"_blank\">BAT exits ITC Hotels with $251M sale of final 6.3% stake</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dealroom</font>"
+        },
+        {
+          "title": "GSTR-3B Changes from April 2027: New ITC Reclaim Table 4(AA) to Replace Existing Reporting",
+          "source": "CAclubindia",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUkxtNUgzVXpOWUNheVJCYzBMUVVnVmMyV1A1T210REJsXzl4ZjdueWhGa2FiREd1SlZTOU9McW1MdnpEQlRKUW01SzVEX3dmSHJMWFJEaDZ4YXZfY21qQ0huTUpqdS02ODZOcTB3MkQwM0RJczlHNlZ4M3gxTlVHQXpKRHZhMElTd1VuOUhlQ0ctU29zV2lONm1lMU5peEdxRWNndEdYREgtSk56cUZNMHhJT19laGxveDNDRmlpSlh6cnZGNmtfZzlqWXZFZw?oc=5",
+          "published_at": "2026-11-30T18:40:31+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNUkxtNUgzVXpOWUNheVJCYzBMUVVnVmMyV1A1T210REJsXzl4ZjdueWhGa2FiREd1SlZTOU9McW1MdnpEQlRKUW01SzVEX3dmSHJMWFJEaDZ4YXZfY21qQ0huTUpqdS02ODZOcTB3MkQwM0RJczlHNlZ4M3gxTlVHQXpKRHZhMElTd1VuOUhlQ0ctU29zV2lONm1lMU5peEdxRWNndEdYREgtSk56cUZNMHhJT19laGxveDNDRmlpSlh6cnZGNmtfZzlqWXZFZw?oc=5\" target=\"_blank\">GSTR-3B Changes from April 2027: New ITC Reclaim "
+        },
+        {
+          "title": "BAT prepares to sell entire remaining stake in ITC Hotels",
+          "source": "Indian Television Dot Com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSmJHWDVZcHlyT1lySTJfaXdCTkZlOEFYcHlYQXkzc0tULTZ3ajNucEFUUFNta3ZWVlVSVHhSRGVUTXUwekZqZ21ocm52ZGxIVmxlMGhrNUdaU28td25TZEtCSExOWEtsdFI5R1JZSHloVG0zVndEdFFVdXV0NTVrbUc1MjJTQUZnY3FhZFphLTB0ckVQNnc?oc=5",
+          "published_at": "2026-11-30T12:43:05+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPSmJHWDVZcHlyT1lySTJfaXdCTkZlOEFYcHlYQXkzc0tULTZ3ajNucEFUUFNta3ZWVlVSVHhSRGVUTXUwekZqZ21ocm52ZGxIVmxlMGhrNUdaU28td25TZEtCSExOWEtsdFI5R1JZSHloVG0zVndEdFFVdXV0NTVrbUc1MjJTQUZnY3FhZFphLTB0ckVQNnc?oc=5\" target=\"_blank\">BAT prepares to sell entire remaining stake in ITC Hotels</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Indian Television Dot Com</fo"
+        },
+        {
+          "title": "GST Refund Due to Transitional ITC Portal Failure: Revenue Withdraws SLP Before Supreme Court",
+          "source": "TaxGuru",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMzh1ekdiN2NXWUZEMGJUcnZ6bjJzZXh5eXhTYnFQaVppeE5WeXhpMVFpVzFaMlJobHJxNVpuX2h3aVdpNDFsYktydlJ2WFRLWl9nMU1leXJEaGRlLXBJdDl3LWU1R2p5a0o2cmVrOWJGaDR4MWRaTm9ZQUpCNHVzdU94VXI0V19VLWN1ajBiTDBWSTA2TGhCdVFXWE5RYVh3VGxNd0lQVHRVeXNfYlAtYW1BRVI?oc=5",
+          "published_at": "2026-12-01T02:52:03+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQMzh1ekdiN2NXWUZEMGJUcnZ6bjJzZXh5eXhTYnFQaVppeE5WeXhpMVFpVzFaMlJobHJxNVpuX2h3aVdpNDFsYktydlJ2WFRLWl9nMU1leXJEaGRlLXBJdDl3LWU1R2p5a0o2cmVrOWJGaDR4MWRaTm9ZQUpCNHVzdU94VXI0V19VLWN1ajBiTDBWSTA2TGhCdVFXWE5RYVh3VGxNd0lQVHRVeXNfYlAtYW1BRVI?oc=5\" target=\"_blank\">GST Refund Due to Transitional ITC Portal Failure: Revenue Withdraws SLP Before Supr"
+        },
+        {
+          "title": "BAT Sells Remaining Stake in India’s ITC Hotels",
+          "source": "Tobacco Reporter",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONHR3RXI1ME0teG9sbEtYaWxuYUtSREhIOHoxSW4xREVDWUlTQlpESGRKMWdjT29JZkFlTFFlWENIMWpHSVZCS0JIbmE4TmlpLWhZcEZKTFZWOU1xaF9wWkthRWNlV1BuQTQ2SE5hdEpkOXZ4LWotbkhIRVVlWHBFcVlYY2FqTkUyLTBzN25ZVQ?oc=5",
+          "published_at": "2026-11-30T21:41:43+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxONHR3RXI1ME0teG9sbEtYaWxuYUtSREhIOHoxSW4xREVDWUlTQlpESGRKMWdjT29JZkFlTFFlWENIMWpHSVZCS0JIbmE4TmlpLWhZcEZKTFZWOU1xaF9wWkthRWNlV1BuQTQ2SE5hdEpkOXZ4LWotbkhIRVVlWHBFcVlYY2FqTkUyLTBzN25ZVQ?oc=5\" target=\"_blank\">BAT Sells Remaining Stake in India’s ITC Hotels</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tobacco Reporter</font>"
+        },
+        {
+          "title": "ITC Hotels shares jump over 9% after $256 million block deal",
+          "source": "PRESS Insider",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1FCb1VyNkp0QVJmVWpmNDd1TzBwTzd0djdoclJJbFlvZU1ETFl6NE1mQjgta2ZXbGRsSUJEdUJsTm1hbmgwRVkyemZ2ZU56cE5pSm9TU2RHenFVRGdkYTgwQXFsaXBnQzJ3cHdLR3RvS3hDMkpib2l2YVlkaWhwUWR0R1h0WmpJTzJpTlVuNmdqU2EwVmx5YQ?oc=5",
+          "published_at": "2026-11-30T08:10:42+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1FCb1VyNkp0QVJmVWpmNDd1TzBwTzd0djdoclJJbFlvZU1ETFl6NE1mQjgta2ZXbGRsSUJEdUJsTm1hbmgwRVkyemZ2ZU56cE5pSm9TU2RHenFVRGdkYTgwQXFsaXBnQzJ3cHdLR3RvS3hDMkpib2l2YVlkaWhwUWR0R1h0WmpJTzJpTlVuNmdqU2EwVmx5YQ?oc=5\" target=\"_blank\">ITC Hotels shares jump over 9% after $256 million block deal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PRESS Insider</font>"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-the-matter-of-gb-global-limited-earlier-known-as-mandhana-industries-limited-_106006.html",
+          "published_at": "30 Nov, 2026 +0530",
+          "summary": "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)"
+        },
+        {
+          "title": "Adjudication Order in the matter of Lyka Labs Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-lyka-labs-limited_106002.html",
+          "published_at": "30 Nov, 2026 +0530",
+          "summary": "Adjudication Order in the matter of Lyka Labs Limited"
+        },
+        {
+          "title": "Adjudication Order in the matter of alleged front running by Kanodia Stock Broking Private Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-alleged-front-running-by-kanodia-stock-broking-private-limited_105997.html",
+          "published_at": "30 Nov, 2026 +0530",
+          "summary": "Adjudication Order in the matter of alleged front running by Kanodia Stock Broking Private Limited"
+        },
+        {
+          "title": "Release Order for Recovery Certificate No. 7696 of 2024 against S Nagarajan (PAN – ARHPN2907P) in the matter of Arvind Remedies Limited",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-for-recovery-certificate-no-7696-of-2024-against-s-nagarajan-pan-arhpn2907p-in-the-matter-of-arvind-remedies-limited_105994.html",
+          "published_at": "27 Nov, 2026 +0530",
+          "summary": "Release Order for Recovery Certificate No. 7696 of 2024 against S Nagarajan (PAN – ARHPN2907P) in the matter of Arvind Remedies Limited"
+        },
+        {
+          "title": "Release Order dated November 27, 2026 issued under RC No. 9320 of 2026 drawn against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-dated-november-27-2026-issued-under-rc-no-9320-of-2026-drawn-against-satyen-bhupendra-dalal-pan-aacpd0426f-in-the-matter-of-veerkrupa-jewellers-limited-_105976.html",
+          "published_at": "27 Nov, 2026 +0530",
+          "summary": "Release Order dated November 27, 2026 issued under RC No. 9320 of 2026 drawn against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited."
+        },
+        {
+          "title": "Order in respect of Raj Kumar Yadav in the matter of M/s Real Sunshine Corp Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-respect-of-raj-kumar-yadav-in-the-matter-of-m-s-real-sunshine-corp-limited_105972.html",
+          "published_at": "27 Nov, 2026 +0530",
+          "summary": "Order in respect of Raj Kumar Yadav in the matter of M/s Real Sunshine Corp Limited"
+        },
+        {
+          "title": "Completion Order dated November 27, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-order-dated-november-27-2026-against-satyen-bhupendra-dalal-pan-aacpd0426f-in-the-matter-of-veerkrupa-jewellers-limited-under-rc-no-9320-of-2026_105968.html",
+          "published_at": "27 Nov, 2026 +0530",
+          "summary": "Completion Order dated November 27, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026"
+        },
+        {
+          "title": "Notices of Attachment of Bank and Post Office accounts and Demat Accounts and mutual Fund Folios with AP Nos. 15901 and 15902 of 2026 dated November 26, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-and-post-office-accounts-and-demat-accounts-and-mutual-fund-folios-with-ap-nos-15901-and-15902-of-2026-dated-november-26-2026-against-satyen-bhupendra-dalal-pan-aacpd-_105974.html",
+          "published_at": "26 Nov, 2026 +0530",
+          "summary": "Notices of Attachment of Bank and Post Office accounts and Demat Accounts and mutual Fund Folios with AP Nos. 15901 and 15902 of 2026 dated November 26, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026"
+        },
+        {
+          "title": "Ex-Parte Interim Order in the matter of Le Lavoir Limited and Others",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/ex-parte-interim-order-in-the-matter-of-le-lavoir-limited-and-others_105966.html",
+          "published_at": "26 Nov, 2026 +0530",
+          "summary": "Ex-Parte Interim Order in the matter of Le Lavoir Limited and Others"
+        },
+        {
+          "title": "Adjudication Order in the matter of investigation in the Financial Statements of Lloyds Enterprises Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-investigation-in-the-financial-statements-of-lloyds-enterprises-limited_105858.html",
+          "published_at": "25 Nov, 2026 +0530",
+          "summary": "Adjudication Order in the matter of investigation in the Financial Statements of Lloyds Enterprises Limited"
+        },
+        {
+          "title": "Release Order – Unicon Securities Pvt. Ltd. [Defaulter] (PAN: AAPFS5325P) in the matter of Ashutosh Paper Mills Limited: under Certificate No. 3834 of 2021.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-unicon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-ashutosh-paper-mills-limited-under-certificate-no-3834-of-2021-_105923.html",
+          "published_at": "20 Nov, 2026 +0530",
+          "summary": "Release Order – Unicon Securities Pvt. Ltd. [Defaulter] (PAN: AAPFS5325P) in the matter of Ashutosh Paper Mills Limited: under Certificate No. 3834 of 2021."
+        }
+      ],
+      "price_action": {
+        "date": "2026-11-30",
+        "open": 304.7,
+        "high": 310.9,
+        "low": 304.1,
+        "close": 310.55,
+        "prev_close": 304.7,
+        "change_pct": 1.92,
+        "gap_pct": 0.0,
+        "intraday_range_pct": 2.23,
+        "volume": 23824870,
+        "avg_volume_20d": 23541610,
+        "volume_ratio": 1.01,
+        "sparkline": [
+          263.9,
+          263.5,
+          260.8,
+          262.0,
+          258.9,
+          257.9,
+          260.5,
+          260.0,
+          259.5,
+          265.0,
+          265.6,
+          266.4,
+          273.9,
+          280.0,
+          278.85,
+          283.15,
+          278.8,
+          285.0,
+          284.05,
+          285.0,
+          295.1,
+          293.3,
+          296.6,
+          301.0,
+          299.1,
+          301.0,
+          309.25,
+          307.0,
+          304.7,
+          310.55
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "ITCHOTELS",
+      "name": "ITC Hotels Limited",
+      "sector": "Hospitality",
+      "notes": "Demerged from ITC, listed Jan 2025.",
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-the-matter-of-gb-global-limited-earlier-known-as-mandhana-industries-limited-_106006.html",
+          "published_at": "30 Nov, 2026 +0530",
+          "summary": "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)"
+        },
+        {
+          "title": "Adjudication Order in the matter of Lyka Labs Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-lyka-labs-limited_106002.html",
+          "published_at": "30 Nov, 2026 +0530",
+          "summary": "Adjudication Order in the matter of Lyka Labs Limited"
+        },
+        {
+          "title": "Adjudication Order in the matter of alleged front running by Kanodia Stock Broking Private Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-alleged-front-running-by-kanodia-stock-broking-private-limited_105997.html",
+          "published_at": "30 Nov, 2026 +0530",
+          "summary": "Adjudication Order in the matter of alleged front running by Kanodia Stock Broking Private Limited"
+        },
+        {
+          "title": "Release Order for Recovery Certificate No. 7696 of 2024 against S Nagarajan (PAN – ARHPN2907P) in the matter of Arvind Remedies Limited",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-for-recovery-certificate-no-7696-of-2024-against-s-nagarajan-pan-arhpn2907p-in-the-matter-of-arvind-remedies-limited_105994.html",
+          "published_at": "27 Nov, 2026 +0530",
+          "summary": "Release Order for Recovery Certificate No. 7696 of 2024 against S Nagarajan (PAN – ARHPN2907P) in the matter of Arvind Remedies Limited"
+        },
+        {
+          "title": "Release Order dated November 27, 2026 issued under RC No. 9320 of 2026 drawn against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-dated-november-27-2026-issued-under-rc-no-9320-of-2026-drawn-against-satyen-bhupendra-dalal-pan-aacpd0426f-in-the-matter-of-veerkrupa-jewellers-limited-_105976.html",
+          "published_at": "27 Nov, 2026 +0530",
+          "summary": "Release Order dated November 27, 2026 issued under RC No. 9320 of 2026 drawn against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited."
+        },
+        {
+          "title": "Order in respect of Raj Kumar Yadav in the matter of M/s Real Sunshine Corp Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-respect-of-raj-kumar-yadav-in-the-matter-of-m-s-real-sunshine-corp-limited_105972.html",
+          "published_at": "27 Nov, 2026 +0530",
+          "summary": "Order in respect of Raj Kumar Yadav in the matter of M/s Real Sunshine Corp Limited"
+        },
+        {
+          "title": "Completion Order dated November 27, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-order-dated-november-27-2026-against-satyen-bhupendra-dalal-pan-aacpd0426f-in-the-matter-of-veerkrupa-jewellers-limited-under-rc-no-9320-of-2026_105968.html",
+          "published_at": "27 Nov, 2026 +0530",
+          "summary": "Completion Order dated November 27, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026"
+        },
+        {
+          "title": "Notices of Attachment of Bank and Post Office accounts and Demat Accounts and mutual Fund Folios with AP Nos. 15901 and 15902 of 2026 dated November 26, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-and-post-office-accounts-and-demat-accounts-and-mutual-fund-folios-with-ap-nos-15901-and-15902-of-2026-dated-november-26-2026-against-satyen-bhupendra-dalal-pan-aacpd-_105974.html",
+          "published_at": "26 Nov, 2026 +0530",
+          "summary": "Notices of Attachment of Bank and Post Office accounts and Demat Accounts and mutual Fund Folios with AP Nos. 15901 and 15902 of 2026 dated November 26, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026"
+        },
+        {
+          "title": "Ex-Parte Interim Order in the matter of Le Lavoir Limited and Others",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/ex-parte-interim-order-in-the-matter-of-le-lavoir-limited-and-others_105966.html",
+          "published_at": "26 Nov, 2026 +0530",
+          "summary": "Ex-Parte Interim Order in the matter of Le Lavoir Limited and Others"
+        },
+        {
+          "title": "Adjudication Order in the matter of investigation in the Financial Statements of Lloyds Enterprises Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-investigation-in-the-financial-statements-of-lloyds-enterprises-limited_105858.html",
+          "published_at": "25 Nov, 2026 +0530",
+          "summary": "Adjudication Order in the matter of investigation in the Financial Statements of Lloyds Enterprises Limited"
+        },
+        {
+          "title": "Release Order – Unicon Securities Pvt. Ltd. [Defaulter] (PAN: AAPFS5325P) in the matter of Ashutosh Paper Mills Limited: under Certificate No. 3834 of 2021.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-unicon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-ashutosh-paper-mills-limited-under-certificate-no-3834-of-2021-_105923.html",
+          "published_at": "20 Nov, 2026 +0530",
+          "summary": "Release Order – Unicon Securities Pvt. Ltd. [Defaulter] (PAN: AAPFS5325P) in the matter of Ashutosh Paper Mills Limited: under Certificate No. 3834 of 2021."
+        }
+      ],
+      "price_action": {
+        "date": "2026-11-30",
+        "open": 191.0,
+        "high": 202.42,
+        "low": 191.0,
+        "close": 196.23,
+        "prev_close": 184.66,
+        "change_pct": 6.27,
+        "gap_pct": 3.43,
+        "intraday_range_pct": 6.18,
+        "volume": 84734968,
+        "avg_volume_20d": 4629583,
+        "volume_ratio": 18.3,
+        "sparkline": [
+          158.68,
+          162.48,
+          158.5,
+          156.18,
+          161.83,
+          156.25,
+          164.31,
+          166.3,
+          165.1,
+          169.32,
+          167.17,
+          170.48,
+          171.03,
+          173.29,
+          176.53,
+          174.41,
+          176.9,
+          173.19,
+          175.39,
+          173.6,
+          174.16,
+          177.81,
+          177.16,
+          183.66,
+          184.25,
+          184.12,
+          186.5,
+          186.1,
+          184.66,
+          196.23
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "LEMONTREE",
+      "name": "Lemon Tree Hotels Limited",
+      "sector": "Hospitality",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "Press Release",
+          "category": null,
+          "more_info": "Lemon Tree Hotels Limited has informed the Exchange regarding a press release dated November 30, 2026, titled \"Signing of License Agreement for Lemon Tree Hotel, Mundra in Gujarat\".",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/LEMONTREE_30112026213223_Intimation.pdf",
+          "attached_at": "30-Nov-2026 21:32:49",
+          "source": "NSE"
+        }
+      ],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-11-30",
+        "open": 124.3,
+        "high": 126.74,
+        "low": 123.77,
+        "close": 125.44,
+        "prev_close": 123.56,
+        "change_pct": 1.52,
+        "gap_pct": 0.6,
+        "intraday_range_pct": 2.4,
+        "volume": 2585826,
+        "avg_volume_20d": 4997854,
+        "volume_ratio": 0.52,
+        "sparkline": [
+          112.5,
+          113.42,
+          111.67,
+          109.82,
+          110.95,
+          108.94,
+          110.14,
+          106.53,
+          107.15,
+          111.34,
+          109.27,
+          112.87,
+          114.26,
+          115.57,
+          117.53,
+          117.39,
+          115.92,
+          115.1,
+          120.41,
+          121.96,
+          124.18,
+          123.31,
+          123.59,
+          124.83,
+          127.54,
+          127.63,
+          124.8,
+          123.35,
+          123.56,
+          125.44
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "FINPIPE",
+      "name": "Finolex Industries Limited",
+      "sector": "Plastics / Pipes",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-the-matter-of-gb-global-limited-earlier-known-as-mandhana-industries-limited-_106006.html",
+          "published_at": "30 Nov, 2026 +0530",
+          "summary": "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)"
+        }
+      ],
+      "price_action": {
+        "date": "2026-11-30",
+        "open": 146.7,
+        "high": 147.6,
+        "low": 142.4,
+        "close": 142.76,
+        "prev_close": 145.29,
+        "change_pct": -1.74,
+        "gap_pct": 0.97,
+        "intraday_range_pct": 3.58,
+        "volume": 422606,
+        "avg_volume_20d": 571768,
+        "volume_ratio": 0.74,
+        "sparkline": [
+          154.75,
+          153.64,
+          151.3,
+          147.92,
+          148.03,
+          142.4,
+          141.91,
+          141.45,
+          141.24,
+          142.06,
+          137.16,
+          140.84,
+          138.02,
+          143.95,
+          144.78,
+          141.95,
+          144.66,
+          149.79,
+          150.34,
+          148.8,
+          147.65,
+          148.56,
+          144.42,
+          145.12,
+          143.48,
+          141.56,
+          143.44,
+          145.46,
+          145.29,
+          142.76
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "EBGNG",
+      "name": "GNG Electronics Limited",
+      "sector": "Electronics Refurbishing",
+      "notes": "Listed Jul-2025. NSE symbol is EBGNG (not GNG).",
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-the-matter-of-gb-global-limited-earlier-known-as-mandhana-industries-limited-_106006.html",
+          "published_at": "30 Nov, 2026 +0530",
+          "summary": "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)"
+        },
+        {
+          "title": "Adjudication Order in the matter of Lyka Labs Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-lyka-labs-limited_106002.html",
+          "published_at": "30 Nov, 2026 +0530",
+          "summary": "Adjudication Order in the matter of Lyka Labs Limited"
+        },
+        {
+          "title": "Adjudication Order in the matter of alleged front running by Kanodia Stock Broking Private Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-alleged-front-running-by-kanodia-stock-broking-private-limited_105997.html",
+          "published_at": "30 Nov, 2026 +0530",
+          "summary": "Adjudication Order in the matter of alleged front running by Kanodia Stock Broking Private Limited"
+        },
+        {
+          "title": "Release Order for Recovery Certificate No. 7696 of 2024 against S Nagarajan (PAN – ARHPN2907P) in the matter of Arvind Remedies Limited",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-for-recovery-certificate-no-7696-of-2024-against-s-nagarajan-pan-arhpn2907p-in-the-matter-of-arvind-remedies-limited_105994.html",
+          "published_at": "27 Nov, 2026 +0530",
+          "summary": "Release Order for Recovery Certificate No. 7696 of 2024 against S Nagarajan (PAN – ARHPN2907P) in the matter of Arvind Remedies Limited"
+        },
+        {
+          "title": "Release Order dated November 27, 2026 issued under RC No. 9320 of 2026 drawn against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-dated-november-27-2026-issued-under-rc-no-9320-of-2026-drawn-against-satyen-bhupendra-dalal-pan-aacpd0426f-in-the-matter-of-veerkrupa-jewellers-limited-_105976.html",
+          "published_at": "27 Nov, 2026 +0530",
+          "summary": "Release Order dated November 27, 2026 issued under RC No. 9320 of 2026 drawn against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited."
+        },
+        {
+          "title": "Order in respect of Raj Kumar Yadav in the matter of M/s Real Sunshine Corp Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-respect-of-raj-kumar-yadav-in-the-matter-of-m-s-real-sunshine-corp-limited_105972.html",
+          "published_at": "27 Nov, 2026 +0530",
+          "summary": "Order in respect of Raj Kumar Yadav in the matter of M/s Real Sunshine Corp Limited"
+        },
+        {
+          "title": "Completion Order dated November 27, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-order-dated-november-27-2026-against-satyen-bhupendra-dalal-pan-aacpd0426f-in-the-matter-of-veerkrupa-jewellers-limited-under-rc-no-9320-of-2026_105968.html",
+          "published_at": "27 Nov, 2026 +0530",
+          "summary": "Completion Order dated November 27, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026"
+        },
+        {
+          "title": "Notices of Attachment of Bank and Post Office accounts and Demat Accounts and mutual Fund Folios with AP Nos. 15901 and 15902 of 2026 dated November 26, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-and-post-office-accounts-and-demat-accounts-and-mutual-fund-folios-with-ap-nos-15901-and-15902-of-2026-dated-november-26-2026-against-satyen-bhupendra-dalal-pan-aacpd-_105974.html",
+          "published_at": "26 Nov, 2026 +0530",
+          "summary": "Notices of Attachment of Bank and Post Office accounts and Demat Accounts and mutual Fund Folios with AP Nos. 15901 and 15902 of 2026 dated November 26, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026"
+        },
+        {
+          "title": "Ex-Parte Interim Order in the matter of Le Lavoir Limited and Others",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/ex-parte-interim-order-in-the-matter-of-le-lavoir-limited-and-others_105966.html",
+          "published_at": "26 Nov, 2026 +0530",
+          "summary": "Ex-Parte Interim Order in the matter of Le Lavoir Limited and Others"
+        },
+        {
+          "title": "Adjudication Order in the matter of investigation in the Financial Statements of Lloyds Enterprises Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-investigation-in-the-financial-statements-of-lloyds-enterprises-limited_105858.html",
+          "published_at": "25 Nov, 2026 +0530",
+          "summary": "Adjudication Order in the matter of investigation in the Financial Statements of Lloyds Enterprises Limited"
+        },
+        {
+          "title": "Release Order – Unicon Securities Pvt. Ltd. [Defaulter] (PAN: AAPFS5325P) in the matter of Ashutosh Paper Mills Limited: under Certificate No. 3834 of 2021.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-unicon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-ashutosh-paper-mills-limited-under-certificate-no-3834-of-2021-_105923.html",
+          "published_at": "20 Nov, 2026 +0530",
+          "summary": "Release Order – Unicon Securities Pvt. Ltd. [Defaulter] (PAN: AAPFS5325P) in the matter of Ashutosh Paper Mills Limited: under Certificate No. 3834 of 2021."
+        }
+      ],
+      "price_action": {
+        "date": "2026-11-30",
+        "open": 525.0,
+        "high": 538.25,
+        "low": 523.0,
+        "close": NaN,
+        "prev_close": 521.35,
+        "change_pct": NaN,
+        "gap_pct": 0.7,
+        "intraday_range_pct": 2.93,
+        "volume": 423868,
+        "avg_volume_20d": 1295148,
+        "volume_ratio": 0.33,
+        "sparkline": [
+          692.25,
+          708.05,
+          700.2,
+          670.4,
+          673.75,
+          682.5,
+          708.6,
+          720.1,
+          723.25,
+          690.1,
+          659.45,
+          659.6,
+          687.2,
+          728.9,
+          729.55,
+          584.35,
+          551.2,
+          563.1,
+          571.85,
+          577.2,
+          553.9,
+          527.4,
+          517.2,
+          515.45,
+          470.35,
+          485.15,
+          490.85,
+          497.2,
+          521.35,
+          NaN
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "SGBJUN31I",
+      "name": "Sovereign Gold Bond 2.50% June 2031 Series I",
+      "sector": "Sovereign Gold Bond",
+      "notes": "Tracks gold spot. No filings/earnings — price-only display.",
+      "skip_catalysts": true,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "error": "insufficient_data"
+      },
+      "analysis": {
+        "classification": "price_only",
+        "primary_catalyst": null,
+        "analysis": "Price-tracking instrument (SGB/ETF). No catalyst correlation performed.",
+        "confidence": "high",
+        "flags": []
+      }
+    }
+  ]
+}
