@@ -1,0 +1,1637 @@
+{
+  "report_date": "2026-12-08",
+  "trading_day": "2026-12-07",
+  "generated_at": "2026-12-08T09:00:58.461299+05:30",
+  "stocks": [
+    {
+      "symbol": "TMCV",
+      "name": "Tata Motors Limited",
+      "sector": "Commercial Vehicles",
+      "notes": "Post-demerger CV business (trucks, buses, Iveco). Yahoo uses TMCV; NSE uses TATAMOTORS.",
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-07",
+        "open": 433.55,
+        "high": 433.55,
+        "low": 419.5,
+        "close": 424.8,
+        "prev_close": 433.55,
+        "change_pct": -2.02,
+        "gap_pct": 0.0,
+        "intraday_range_pct": 3.24,
+        "volume": 7173929,
+        "avg_volume_20d": 8950356,
+        "volume_ratio": 0.8,
+        "sparkline": [
+          396.0,
+          384.05,
+          399.2,
+          399.7,
+          400.3,
+          396.35,
+          401.4,
+          404.2,
+          402.8,
+          429.05,
+          425.5,
+          436.65,
+          446.05,
+          453.4,
+          433.55,
+          428.25,
+          445.65,
+          443.8,
+          445.85,
+          456.75,
+          453.8,
+          442.0,
+          431.0,
+          424.95,
+          429.0,
+          429.3,
+          420.25,
+          412.95,
+          433.55,
+          424.8
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "TMPV",
+      "name": "Tata Motors Passenger Vehicles Limited",
+      "sector": "Passenger Vehicles",
+      "notes": "Post-demerger PV business (cars, EVs, JLR).",
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-07",
+        "open": 259.0,
+        "high": 260.75,
+        "low": 256.75,
+        "close": 260.65,
+        "prev_close": 259.0,
+        "change_pct": 0.64,
+        "gap_pct": 0.0,
+        "intraday_range_pct": 1.54,
+        "volume": 5448262,
+        "avg_volume_20d": 13558587,
+        "volume_ratio": 0.4,
+        "sparkline": [
+          264.6,
+          263.7,
+          261.2,
+          263.6,
+          266.0,
+          265.4,
+          272.4,
+          276.7,
+          278.5,
+          293.7,
+          292.0,
+          295.0,
+          299.25,
+          297.25,
+          287.4,
+          262.4,
+          259.2,
+          252.55,
+          263.5,
+          266.35,
+          259.0,
+          262.1,
+          262.0,
+          258.0,
+          260.85,
+          269.85,
+          262.85,
+          260.1,
+          259.0,
+          260.65
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "ICICIBANK",
+      "name": "ICICI Bank Limited",
+      "sector": "Banking",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [
+        {
+          "title": "ICICIBANK Option Chain: Live NSE Option Chain Data, OI & Price",
+          "source": "Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONEYzUk9TSUNhTVVVRDBlZTdmWWJ3YkZHZVdrd2FCSlJKaEkzS3pRSm8yeFBoOGVOZ2dvUGFqQnB6ajVJNDNZTVpPQ1pDNW1ONWRQS1JVRFYyQmJDX2Y0b1c3VndfdkwtTEJDYnZTcTdwb1pRTkR6NWdfVHhsdEJ4ZWRrdDQ0RjM0SUY1VA?oc=5",
+          "published_at": "2026-12-07T04:26:14+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxONEYzUk9TSUNhTVVVRDBlZTdmWWJ3YkZHZVdrd2FCSlJKaEkzS3pRSm8yeFBoOGVOZ2dvUGFqQnB6ajVJNDNZTVpPQ1pDNW1ONWRQS1JVRFYyQmJDX2Y0b1c3VndfdkwtTEJDYnZTcTdwb1pRTkR6NWdfVHhsdEJ4ZWRrdDQ0RjM0SUY1VA?oc=5\" target=\"_blank\">ICICIBANK Option Chain: Live NSE Option Chain Data, OI & Price</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kotak Neo</font>"
+        },
+        {
+          "title": "Weekly Recap: Goldman Sachs top pick and ₹500 crore cancer hospital funding",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPODhUTW5fVHJ2Y0hkNjd0UXUweGlObzhiM2dxWFJGZmJtQ2pRVFp0cWQxUm0tSTNNNGhhMjlEWnYwYThQQnVMRXlqWW5CVGNlcGI1bXRiUnFZamJoTlllN2FnY2cwclpZYzhQWnRTREZpdWZXSDM5UGc5aUs3S1p0YXpDSE52czhPVWdlcDB1b0dZX2JEaDlXRng0VWVLa056NEZVbFF2RGNkd3lSVjBWWVlGUlJsMHlKeFkwRlZDdENvQzF5YndTdVhwTFRQMUdp?oc=5",
+          "published_at": "2026-12-07T01:00:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPODhUTW5fVHJ2Y0hkNjd0UXUweGlObzhiM2dxWFJGZmJtQ2pRVFp0cWQxUm0tSTNNNGhhMjlEWnYwYThQQnVMRXlqWW5CVGNlcGI1bXRiUnFZamJoTlllN2FnY2cwclpZYzhQWnRTREZpdWZXSDM5UGc5aUs3S1p0YXpDSE52czhPVWdlcDB1b0dZX2JEaDlXRng0VWVLa056NEZVbFF2RGNkd3lSVjBWWVlGUlJsMHlKeFkwRlZDdENvQzF5YndTdVhwTFRQMUdp?oc=5\" target=\"_blank\">Weekly Recap: Goldman Sachs top pick and ₹500 c"
+        },
+        {
+          "title": "ICICI Bank (NSE: ICICIBANK) : social responsibility funding",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaFE4LU52d1hxNk42ZV9BanVWTHNVbGJwTVN2aXR6TEFiX2wwcFg1enlSOXdUa0RyZ2JjUW05ZmhVR05IallUM2pTdFpGWndmNUFYNEc4WkJtWjNvWFpKcnBfeFFxU2s1dGhNS0NmNkdwcDRuUDFKMUJjLWd0MkFjc2lPU1pQcWNxUFlJWl9JVTgtUUNQa1lseGpmbzFVbC1SSmFrdVNBSjVJaVk?oc=5",
+          "published_at": "2026-12-07T09:35:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaFE4LU52d1hxNk42ZV9BanVWTHNVbGJwTVN2aXR6TEFiX2wwcFg1enlSOXdUa0RyZ2JjUW05ZmhVR05IallUM2pTdFpGWndmNUFYNEc4WkJtWjNvWFpKcnBfeFFxU2s1dGhNS0NmNkdwcDRuUDFKMUJjLWd0MkFjc2lPU1pQcWNxUFlJWl9JVTgtUUNQa1lseGpmbzFVbC1SSmFrdVNBSjVJaVk?oc=5\" target=\"_blank\">ICICI Bank (NSE: ICICIBANK) : social responsibility funding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\""
+        },
+        {
+          "title": "ICICI Bank: Bank Lending and Deposit Costs",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQjdZRHl3Z2x0R3ZLTkhOdlcyZHZPbnd0MDlibDZsczVVTEFJWjY3VS1SMktYMkJFanM0MVJQcVh1akN4SUc0Z0FaWXdJa0ttSk5LcHZWOGw4Sk5GOG5qUWpMT0xpYk03NXlXM3k1LXhzblJSb0ZtSmg2SlpnYktzbU5UYzRDcTNhc3pWbWdrVDFsb3Y5eVpUSlRLRTNZd253LUE?oc=5",
+          "published_at": "2026-12-07T09:17:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPQjdZRHl3Z2x0R3ZLTkhOdlcyZHZPbnd0MDlibDZsczVVTEFJWjY3VS1SMktYMkJFanM0MVJQcVh1akN4SUc0Z0FaWXdJa0ttSk5LcHZWOGw4Sk5GOG5qUWpMT0xpYk03NXlXM3k1LXhzblJSb0ZtSmg2SlpnYktzbU5UYzRDcTNhc3pWbWdrVDFsb3Y5eVpUSlRLRTNZd253LUE?oc=5\" target=\"_blank\">ICICI Bank: Bank Lending and Deposit Costs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kalkine India</font>"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "SEBI Order for Compliance - Notice of Attachment of Bank/Post office Account for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-bank-post-office-account-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106108.html",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "SEBI Order for Compliance - Notice of Attachment of Bank/Post office Account for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd."
+        }
+      ],
+      "price_action": {
+        "date": "2026-12-07",
+        "open": 1663.0,
+        "high": 1668.0,
+        "low": 1645.1,
+        "close": 1652.2,
+        "prev_close": 1663.0,
+        "change_pct": -0.65,
+        "gap_pct": 0.0,
+        "intraday_range_pct": 1.38,
+        "volume": 7661366,
+        "avg_volume_20d": 18734363,
+        "volume_ratio": 0.41,
+        "sparkline": [
+          1394.2,
+          1403.0,
+          1386.9,
+          1377.6,
+          1386.6,
+          1398.0,
+          1387.4,
+          1424.5,
+          1424.1,
+          1500.0,
+          1571.2,
+          1589.0,
+          1571.6,
+          1590.0,
+          1583.6,
+          1585.0,
+          1598.7,
+          1601.3,
+          1608.9,
+          1640.0,
+          1585.5,
+          1640.0,
+          1611.0,
+          1593.4,
+          1685.1,
+          1646.0,
+          1650.0,
+          1643.0,
+          1663.0,
+          1652.2
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "name": "HDFC Life Insurance Company Limited",
+      "sector": "Insurance",
+      "notes": "Assumed \"HDFC Live\" was HDFC Life. Tell me if you meant HDFC Bank.",
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "ESOP/ESOS/ESPS",
+          "category": null,
+          "more_info": "HDFC Life Insurance Company Limited has informed the Exchange regarding allotment of ESOP/PRSU of 170474 equity shares on December 7, 2026.",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCLIFE2_07122026210133_SE_Intimation_-_ESOP_PRSU_Allotment.pdf",
+          "attached_at": "07-Dec-2026 21:02:18",
+          "source": "NSE"
+        }
+      ],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "error": "insufficient_data"
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "name": "Bandhan Bank Limited",
+      "sector": "Banking",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "SEBI Order for Compliance - Notice of Attachment of Bank/Post office Account for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-bank-post-office-account-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106108.html",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "SEBI Order for Compliance - Notice of Attachment of Bank/Post office Account for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd."
+        }
+      ],
+      "price_action": {
+        "date": "2026-12-07",
+        "open": 158.01,
+        "high": 159.38,
+        "low": 155.81,
+        "close": 158.9,
+        "prev_close": 157.15,
+        "change_pct": 1.11,
+        "gap_pct": 0.55,
+        "intraday_range_pct": 2.27,
+        "volume": 7402233,
+        "avg_volume_20d": 9484773,
+        "volume_ratio": 0.78,
+        "sparkline": [
+          149.89,
+          150.86,
+          151.91,
+          155.36,
+          161.84,
+          154.33,
+          155.25,
+          156.8,
+          157.86,
+          161.75,
+          165.0,
+          168.6,
+          171.55,
+          175.78,
+          172.88,
+          172.9,
+          174.62,
+          170.06,
+          175.0,
+          175.07,
+          172.4,
+          171.69,
+          169.49,
+          166.66,
+          169.36,
+          165.67,
+          165.45,
+          161.5,
+          157.15,
+          158.9
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "name": "IDFC First Bank Limited",
+      "sector": "Banking",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "General Updates",
+          "category": null,
+          "more_info": "IDFC First Bank Limited has informed the Exchange about Schedule of Analysts/ Institutional Investors meet - Intimation",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/IDFCFIRSTB_07122026064406_IDFCFIRSTB_Investor_Meetings_Dec2026.pdf",
+          "attached_at": "07-Dec-2026 06:44:32",
+          "source": "NSE"
+        }
+      ],
+      "news": [
+        {
+          "title": "IDFC First Bank Ltd – Share Price, Fundamentals & Ratios",
+          "source": "Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBocEJFVm1mZkdKblJKakhrOXVTdVo1TDZWLUo3Q2UyVEVkYTJWUllIaHNCLUFxNzhYUkVoWHZidUdXMXhBblJZS2FpN1F4UjdDT29IZTNCMFptQnZuWGNXTFpqZUtmbDZRWEhjNFFB?oc=5",
+          "published_at": "2026-12-07T01:13:13+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBocEJFVm1mZkdKblJKakhrOXVTdVo1TDZWLUo3Q2UyVEVkYTJWUllIaHNCLUFxNzhYUkVoWHZidUdXMXhBblJZS2FpN1F4UjdDT29IZTNCMFptQnZuWGNXTFpqZUtmbDZRWEhjNFFB?oc=5\" target=\"_blank\">IDFC First Bank Ltd – Share Price, Fundamentals & Ratios</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Multibagg AI</font>"
+        }
+      ],
+      "events": [
+        {
+          "subject": null,
+          "purpose": "Fund Raising",
+          "date": "04-Dec-2026",
+          "details": "To consider Fund Raising by way of issue of eligible securities of the Bank."
+        }
+      ],
+      "sebi_mentions": [
+        {
+          "title": "Release Order dated December 07, 2026 issued under RC No. 9322 of 2026 drawn against First Overseas Capital Limited (PAN: AAACL4737A) in the matter of Veerkrupa Jewellers Limited.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-9322-of-2026-drawn-against-first-overseas-capital-limited-pan-aaacl4737a-in-the-matter-of-veerkrupa-jewellers-limited-_106121.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "Release Order dated December 07, 2026 issued under RC No. 9322 of 2026 drawn against First Overseas Capital Limited (PAN: AAACL4737A) in the matter of Veerkrupa Jewellers Limited."
+        }
+      ],
+      "price_action": {
+        "date": "2026-12-07",
+        "open": 86.63,
+        "high": 86.89,
+        "low": 82.62,
+        "close": 83.98,
+        "prev_close": 86.5,
+        "change_pct": -2.91,
+        "gap_pct": 0.15,
+        "intraday_range_pct": 4.94,
+        "volume": 32433436,
+        "avg_volume_20d": 28089494,
+        "volume_ratio": 1.15,
+        "sparkline": [
+          72.3,
+          71.74,
+          71.36,
+          73.53,
+          73.38,
+          72.0,
+          73.63,
+          73.2,
+          74.73,
+          77.8,
+          77.33,
+          77.87,
+          80.23,
+          80.93,
+          79.54,
+          81.3,
+          83.59,
+          82.45,
+          86.05,
+          87.26,
+          85.4,
+          87.47,
+          86.71,
+          86.8,
+          88.97,
+          87.91,
+          87.59,
+          85.43,
+          86.5,
+          83.98
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "CGCL",
+      "name": "Capri Global Capital Limited",
+      "sector": "NBFC",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "Updates",
+          "category": null,
+          "more_info": "Capri Global Capital Limited has informed the Exchange regarding 'Intimation of Record Date for redemption of Commercial Paper (CP) issued by the Company (BSE Listed)'.",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/CGCL_07122026164523_CP_-_Record_Date_04122026.pdf",
+          "attached_at": "07-Dec-2026 16:45:57",
+          "source": "NSE"
+        }
+      ],
+      "news": [
+        {
+          "title": "Capri Global Capital CGCL CP Redemption March 2027 Record Date",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRW54R0FoM25EY1VnRS0tRWUwa0x0Y3ItZjFiNy00eElJMlFkX1ZZRFR2NGtuSm1aT2pLd3Z3aDY4cGwxR1EyTkZHSFRpVExyNFJJMDMwNGFwRm1IMkVPNkJNbXNtTElnd0lNZHZfOUczTVZPWFh1eTR0NERORG9SdjZpSTJLMnNJRnZuM2tZQW5sazFXTzJyV3ZiUEhaRGpscmdpVFU3OGxva0dudWtTVHRDcWJKMmh3dmtjN1VhSWkwYTVqOFhZ?oc=5",
+          "published_at": "2026-12-07T11:15:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNRW54R0FoM25EY1VnRS0tRWUwa0x0Y3ItZjFiNy00eElJMlFkX1ZZRFR2NGtuSm1aT2pLd3Z3aDY4cGwxR1EyTkZHSFRpVExyNFJJMDMwNGFwRm1IMkVPNkJNbXNtTElnd0lNZHZfOUczTVZPWFh1eTR0NERORG9SdjZpSTJLMnNJRnZuM2tZQW5sazFXTzJyV3ZiUEhaRGpscmdpVFU3OGxva0dudWtTVHRDcWJKMmh3dmtjN1VhSWkwYTVqOFhZ?oc=5\" target=\"_blank\">Capri Global Capital CGCL CP Redemption March 2027 Record D"
+        },
+        {
+          "title": "Capri Global Capital (NSE:CGCL) Announces Commercial Paper Maturity Date for March 2027",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTTZQQWNobXVlVnhwRW15V0tHV3JjcGlvYVhrMEN5UGtBM2VZRlZqRUJiYldzVVVXVElaZ0pxVUhpYm5DdFF2a0h5YndSNERGOV9zWDlIM3FqM283Uk5uNHhfVUZRdVdCUnE3TDlYQ0o3RFViQlFQUmZfZXQ2OE5KclZ2WjlONlZWbnU4VHF2TklZMHVZbVpGekhfelJxSmktc0ZQS0E1QTd6ejNTWkJMUDJ5MFdIYjlBelc2dzcxTWVOcHhSS0JhdTg5NA?oc=5",
+          "published_at": "2026-12-07T11:15:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNTTZQQWNobXVlVnhwRW15V0tHV3JjcGlvYVhrMEN5UGtBM2VZRlZqRUJiYldzVVVXVElaZ0pxVUhpYm5DdFF2a0h5YndSNERGOV9zWDlIM3FqM283Uk5uNHhfVUZRdVdCUnE3TDlYQ0o3RFViQlFQUmZfZXQ2OE5KclZ2WjlONlZWbnU4VHF2TklZMHVZbVpGekhfelJxSmktc0ZQS0E1QTd6ejNTWkJMUDJ5MFdIYjlBelc2dzcxTWVOcHhSS0JhdTg5NA?oc=5\" target=\"_blank\">Capri Global Capital (NSE:CGCL) Announces Commercial "
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "SEBI Order for Compliance - Notice of Attachment of Demat Account and Mutual Fund Folios for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-demat-account-and-mutual-fund-folios-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106110.html",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "SEBI Order for Compliance - Notice of Attachment of Demat Account and Mutual Fund Folios for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd."
+        },
+        {
+          "title": "SEBI Order for Compliance - Notice of Attachment of Bank/Post office Account for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-bank-post-office-account-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106108.html",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "SEBI Order for Compliance - Notice of Attachment of Bank/Post office Account for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd."
+        }
+      ],
+      "price_action": {
+        "date": "2026-12-07",
+        "open": 214.98,
+        "high": 216.3,
+        "low": 212.05,
+        "close": NaN,
+        "prev_close": 215.18,
+        "change_pct": NaN,
+        "gap_pct": -0.09,
+        "intraday_range_pct": 1.98,
+        "volume": 5306642,
+        "avg_volume_20d": 7348752,
+        "volume_ratio": 0.72,
+        "sparkline": [
+          235.84,
+          231.05,
+          234.25,
+          231.66,
+          231.61,
+          230.24,
+          232.65,
+          240.29,
+          240.1,
+          243.79,
+          239.71,
+          245.23,
+          244.34,
+          245.62,
+          246.27,
+          241.26,
+          240.6,
+          239.88,
+          239.69,
+          234.77,
+          232.61,
+          237.17,
+          232.64,
+          227.59,
+          223.91,
+          224.53,
+          215.68,
+          215.52,
+          215.18,
+          NaN
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "TATAPOWER",
+      "name": "Tata Power Company Limited",
+      "sector": "Power",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "category": "Power",
+          "more_info": "Tata Power Company Limited has informed the Exchange about Schedule of meet",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/KSTPCL_07122026162949_Intimation_SE_-Institutional_Investors_10_Dec_2026__002_.pdf",
+          "attached_at": "07-Dec-2026 16:30:10",
+          "source": "NSE"
+        }
+      ],
+      "news": [
+        {
+          "title": "Tata Power Company: Integrated Power and Renewable Projects",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZHRmWHV4ZExSTlVBNHhSNHFZSFZYMktnaHVzbUx4ekE5WWFpbEtsbTNHTkVlQjA4c2t3VEVOTXhPS0xrM0MyMEU3YmloQ29NRVBjUXBGaG9EYUllMGE4N0hKcmFvS1lfOTJ4bjNPcUJXQllDMmVnMll1b2xJaEJrbjhKQ0JlTi0xbDhfS3NLRkhlU21JUFVYcGlJZnM5NVlGd1BibXVNNUV1YklTM0JSNUhDZ29kR1k?oc=5",
+          "published_at": "2026-12-07T09:29:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOZHRmWHV4ZExSTlVBNHhSNHFZSFZYMktnaHVzbUx4ekE5WWFpbEtsbTNHTkVlQjA4c2t3VEVOTXhPS0xrM0MyMEU3YmloQ29NRVBjUXBGaG9EYUllMGE4N0hKcmFvS1lfOTJ4bjNPcUJXQllDMmVnMll1b2xJaEJrbjhKQ0JlTi0xbDhfS3NLRkhlU21JUFVYcGlJZnM5NVlGd1BibXVNNUV1YklTM0JSNUhDZ29kR1k?oc=5\" target=\"_blank\">Tata Power Company: Integrated Power and Renewable Projects</a>&nbsp;&nbsp;<font"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-07",
+        "open": 324.5,
+        "high": 329.0,
+        "low": 322.8,
+        "close": 329.0,
+        "prev_close": 323.0,
+        "change_pct": 1.86,
+        "gap_pct": 0.46,
+        "intraday_range_pct": 1.92,
+        "volume": 4429341,
+        "avg_volume_20d": 8618634,
+        "volume_ratio": 0.51,
+        "sparkline": [
+          348.1,
+          338.5,
+          339.1,
+          335.0,
+          344.55,
+          345.05,
+          355.9,
+          356.55,
+          360.0,
+          364.55,
+          352.5,
+          360.0,
+          360.0,
+          357.0,
+          348.0,
+          345.5,
+          344.5,
+          338.0,
+          340.0,
+          339.7,
+          328.0,
+          323.0,
+          323.5,
+          320.05,
+          323.05,
+          330.1,
+          326.6,
+          327.0,
+          323.0,
+          329.0
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "SUZLON",
+      "name": "Suzlon Energy Limited",
+      "sector": "Renewable Energy",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [
+        {
+          "title": "Grasim and Suzlon enter into pact for India’s first wind turbines with recyclable blades",
+          "source": "Powerline Magazine",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOODZfNWJYUDJ5WUh3LUhHUmpka3RKWG1odWhtMWdkWWJ6Nk1FdGZLQXZ3YUs2eFFJUHJicnl1MFMyQ2JEQzRJeEpEQURlS1VjNDN5ZjRHWWgxbklCRF84QV9xeDJGRHNsTENCQ2ZBUVRSbkNmRnpNdlFWNzZ1ME1iZjV3c3FyRVltcngyLWg0Q2tQVFpqTEozVnA4dWJUcjFlWm9FeTdLNTlOeDRIOGdHU0p4YmlmX1Yxa3pIZWFlSGZXZmoyZmtjOVVScVVxMU9NLVVn?oc=5",
+          "published_at": "2026-12-07T19:12:37+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOODZfNWJYUDJ5WUh3LUhHUmpka3RKWG1odWhtMWdkWWJ6Nk1FdGZLQXZ3YUs2eFFJUHJicnl1MFMyQ2JEQzRJeEpEQURlS1VjNDN5ZjRHWWgxbklCRF84QV9xeDJGRHNsTENCQ2ZBUVRSbkNmRnpNdlFWNzZ1ME1iZjV3c3FyRVltcngyLWg0Q2tQVFpqTEozVnA4dWJUcjFlWm9FeTdLNTlOeDRIOGdHU0p4YmlmX1Yxa3pIZWFlSGZXZmoyZmtjOVVScVVxMU9NLVVn?oc=5\" target=\"_blank\">Grasim and Suzlon enter into pact for India"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-07",
+        "open": 35.1,
+        "high": 35.2,
+        "low": 34.72,
+        "close": 34.85,
+        "prev_close": 35.2,
+        "change_pct": -0.99,
+        "gap_pct": -0.28,
+        "intraday_range_pct": 1.36,
+        "volume": 34865463,
+        "avg_volume_20d": 49680477,
+        "volume_ratio": 0.7,
+        "sparkline": [
+          37.4,
+          37.12,
+          36.92,
+          37.3,
+          36.79,
+          33.9,
+          35.25,
+          35.75,
+          37.45,
+          38.59,
+          38.8,
+          38.91,
+          38.88,
+          38.86,
+          38.25,
+          37.43,
+          37.19,
+          36.13,
+          36.95,
+          36.96,
+          35.86,
+          36.13,
+          36.29,
+          36.38,
+          36.65,
+          36.58,
+          35.63,
+          35.66,
+          35.2,
+          34.85
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "IREDA",
+      "name": "Indian Renewable Energy Development Agency Limited",
+      "sector": "Renewable Energy Finance",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [
+        {
+          "title": "IREDA Clears Rs 2,994 Crore QIP, Secures $100 Mn Loan",
+          "source": "BW Businessworld",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHpZSUZndzZqbmRIQ2dwRVJyQmVYN0g5NDQ0T3hSX2tWY3duSTZhdUpoM0Z3bC1RaWU0UThMREpzUXhHNmpybnBUb1RVTm80akZiQVgyVzM1S0s1RG56UlVxa0dqeGwtMHB2S25fdGV5c2NXZTZrek9hSDJPazkzQmJhS1k0RE5PXzFNaG1CWmdwMThyOUVHVzZoZw?oc=5",
+          "published_at": "2026-12-08T02:58:17+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHpZSUZndzZqbmRIQ2dwRVJyQmVYN0g5NDQ0T3hSX2tWY3duSTZhdUpoM0Z3bC1RaWU0UThMREpzUXhHNmpybnBUb1RVTm80akZiQVgyVzM1S0s1RG56UlVxa0dqeGwtMHB2S25fdGV5c2NXZTZrek9hSDJPazkzQmJhS1k0RE5PXzFNaG1CWmdwMThyOUVHVzZoZw?oc=5\" target=\"_blank\">IREDA Clears Rs 2,994 Crore QIP, Secures $100 Mn Loan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BW Businessworld</font>"
+        },
+        {
+          "title": "IREDA to raise Rs 29.94 billion through QIP",
+          "source": "Renewable Watch",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeEhtT2NaWk1OenJldi1aY2ZyQkhYVzdXd2haRzM5MV8zTXoyU29kNmV4azFOTlNxcElFS2txdkprYlFtQU5weXZqSkdmVjNLNm8tVi1hNGF3RUdNQVdxRVJKOElpNFJNSUU4N1VCZDJnREVRazlqYnlqdnU0T21JWTdXVEZyMmlld0E?oc=5",
+          "published_at": "2026-12-07T08:45:55+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPeEhtT2NaWk1OenJldi1aY2ZyQkhYVzdXd2haRzM5MV8zTXoyU29kNmV4azFOTlNxcElFS2txdkprYlFtQU5weXZqSkdmVjNLNm8tVi1hNGF3RUdNQVdxRVJKOElpNFJNSUU4N1VCZDJnREVRazlqYnlqdnU0T21JWTdXVEZyMmlld0E?oc=5\" target=\"_blank\">IREDA to raise Rs 29.94 billion through QIP</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Renewable Watch</font>"
+        },
+        {
+          "title": "Vikran Engineering Completes 100 MW Solar Capacity Under ₹2,941 Crore IREDA-Backed Maharashtra Project",
+          "source": "Sahi",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZEw5eVIwREJtOXVTZHRtaWdmZThHTzMya2JJSmhjdUQxX2wxSFNkQVIzcG10bm9WSnRGbmdPU2tZZDFJd0JyWjhobUJrYm9fLUFaRjJXeHo3eGFiaDlERlViR2pyeEpwek9CV2hmbGlJYThUMTVEQWw3dkV0WlJqN0l0SWxMRlVqYTVjV1h5T0EwUFpLbklNZ1lQMGlsTDRHclk0bW9HNXhycGU0aG5VUW9MaTFvcFc0bktueFlrZk4xMmN2YXc?oc=5",
+          "published_at": "2026-12-07T15:16:05+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNZEw5eVIwREJtOXVTZHRtaWdmZThHTzMya2JJSmhjdUQxX2wxSFNkQVIzcG10bm9WSnRGbmdPU2tZZDFJd0JyWjhobUJrYm9fLUFaRjJXeHo3eGFiaDlERlViR2pyeEpwek9CV2hmbGlJYThUMTVEQWw3dkV0WlJqN0l0SWxMRlVqYTVjV1h5T0EwUFpLbklNZ1lQMGlsTDRHclk0bW9HNXhycGU0aG5VUW9MaTFvcFc0bktueFlrZk4xMmN2YXc?oc=5\" target=\"_blank\">Vikran Engineering Completes 100 MW Solar Capacity Under ₹2,"
+        },
+        {
+          "title": "IREDA secures $100 million debt financing from SBI",
+          "source": "Renewable Watch",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeXM4YkV5dFl3bVc0eUh6ZzBad0xHdmZrcndITGI0Tlg2YnNVQkF5QnFOV1Zvc2xPZEdPOTFUZl96d3lEb2tCYWxTZUYzYlU2dW1DbEgtb1J1RGxDbXVld1RHbmxnbjMza1N1T3MtdWZXTi1qMVJucWEycWZ6c1BvSEdGVjFtM2tNYUwtNHkwekJPSmM?oc=5",
+          "published_at": "2026-12-07T08:43:28+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOeXM4YkV5dFl3bVc0eUh6ZzBad0xHdmZrcndITGI0Tlg2YnNVQkF5QnFOV1Zvc2xPZEdPOTFUZl96d3lEb2tCYWxTZUYzYlU2dW1DbEgtb1J1RGxDbXVld1RHbmxnbjMza1N1T3MtdWZXTi1qMVJucWEycWZ6c1BvSEdGVjFtM2tNYUwtNHkwekJPSmM?oc=5\" target=\"_blank\">IREDA secures $100 million debt financing from SBI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Renewable Watch</font>"
+        }
+      ],
+      "events": [
+        {
+          "subject": null,
+          "purpose": "Fund Raising",
+          "date": "04-Dec-2026",
+          "details": "To consider and approve the proposal for raising of funds through the issuance of equity shares by way of a qualified institutions placement ( QIP )."
+        }
+      ],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-07",
+        "open": 123.93,
+        "high": 124.0,
+        "low": 121.8,
+        "close": 122.27,
+        "prev_close": 124.54,
+        "change_pct": -1.82,
+        "gap_pct": -0.49,
+        "intraday_range_pct": 1.77,
+        "volume": 3916058,
+        "avg_volume_20d": 18734167,
+        "volume_ratio": 0.21,
+        "sparkline": [
+          100.27,
+          101.87,
+          99.7,
+          100.59,
+          101.2,
+          99.5,
+          102.24,
+          102.3,
+          106.0,
+          110.15,
+          111.46,
+          119.65,
+          120.2,
+          119.85,
+          118.3,
+          115.95,
+          117.4,
+          119.8,
+          129.8,
+          131.7,
+          132.2,
+          124.75,
+          127.0,
+          125.59,
+          128.21,
+          126.61,
+          123.34,
+          121.39,
+          124.54,
+          122.27
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "SWSOLAR",
+      "name": "Sterling and Wilson Renewable Energy Limited",
+      "sector": "Solar EPC",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-07",
+        "open": 167.0,
+        "high": 168.9,
+        "low": 163.6,
+        "close": 164.84,
+        "prev_close": 164.49,
+        "change_pct": 0.21,
+        "gap_pct": 1.53,
+        "intraday_range_pct": 3.22,
+        "volume": 1414342,
+        "avg_volume_20d": 1761569,
+        "volume_ratio": 0.8,
+        "sparkline": [
+          142.13,
+          139.62,
+          142.41,
+          144.13,
+          144.22,
+          135.97,
+          141.69,
+          141.26,
+          150.25,
+          151.59,
+          149.13,
+          153.22,
+          163.52,
+          159.28,
+          154.99,
+          158.55,
+          157.96,
+          158.46,
+          156.7,
+          154.52,
+          161.33,
+          168.48,
+          170.5,
+          167.53,
+          165.25,
+          164.46,
+          171.12,
+          166.9,
+          164.49,
+          164.84
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "TARIL",
+      "name": "Transformers and Rectifiers (India) Limited",
+      "sector": "Heavy Electrical Equipment",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-07",
+        "open": 298.7,
+        "high": 298.7,
+        "low": 294.1,
+        "close": 295.2,
+        "prev_close": 298.9,
+        "change_pct": -1.24,
+        "gap_pct": -0.07,
+        "intraday_range_pct": 1.54,
+        "volume": 593069,
+        "avg_volume_20d": 1182801,
+        "volume_ratio": 0.5,
+        "sparkline": [
+          303.9,
+          299.7,
+          314.3,
+          314.7,
+          315.8,
+          298.3,
+          308.4,
+          301.55,
+          317.55,
+          315.6,
+          306.55,
+          310.1,
+          316.25,
+          315.8,
+          314.8,
+          308.75,
+          306.65,
+          303.75,
+          305.2,
+          297.1,
+          289.45,
+          287.95,
+          291.65,
+          291.5,
+          298.95,
+          299.7,
+          299.95,
+          302.75,
+          298.9,
+          295.2
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "ITC",
+      "name": "ITC Limited",
+      "sector": "FMCG",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [
+        {
+          "title": "Here's why Keo Neo has 'Buy' call on ITC Hotels; 'Add' on Poonawala Fincorp",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOblljZjFnb0J1amN5ZDVDUi1SVjhiTVRMZzJrbGp2aG5SS2N3U2QzekVNUmFvcDZ6WHpUWjJkSzZ4RUY3QWdpWnY5Snp2U0JzX21TaVdxVXNaU2RnWW5WMnRSTldwbk5XTGo3a2JBVVpwOVd1WkpId1dONWg2LS1CVFVXYS1CT1FFWGM2YnBURGpDOFNxNm5SeHhKV1NNaWotNzVKZnRld1dzS1NWeWQ0elk0bFlVUER4dWNkaXVybXA5V016dzBIdFhJdG1YQnZyQkNv0gHYAUFVX3lxTFBjQ2ozZ2h0eWlOUjFDYWwzaEhfUm9DZlhQWFIzd1phT0RzUXhpZkVrQzJKbWJsZlpBdk5wcXh1dGpmMjhxZ1JJS05QcjZnZU1CQk1WbWZqeGR4RFNEUWhXQVc5aEZLcE1CYXZyQ2dHYzRkOG5zT1F0RzJPMzNQNXFfWHdObVJ2RlZSOC1IQnhZNVNSY0ZTMG8tczRfMndYbFVfVkdHMndpZlpGcnJOTmxYM0RNRnZLWVYwV3d0eTNJWlZiVFNhc1dyUTltZU5XZkF5WDlrd01IZA?oc=5",
+          "published_at": "2026-12-08T02:45:14+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOblljZjFnb0J1amN5ZDVDUi1SVjhiTVRMZzJrbGp2aG5SS2N3U2QzekVNUmFvcDZ6WHpUWjJkSzZ4RUY3QWdpWnY5Snp2U0JzX21TaVdxVXNaU2RnWW5WMnRSTldwbk5XTGo3a2JBVVpwOVd1WkpId1dONWg2LS1CVFVXYS1CT1FFWGM2YnBURGpDOFNxNm5SeHhKV1NNaWotNzVKZnRld1dzS1NWeWQ0elk0bFlVUER4dWNkaXVybXA5V016dzBIdFhJdG1YQnZyQkNv0gHYAUFVX3lxTFBjQ2ozZ2h0eWlOUjFDYWwzaEhfUm9DZlhQWFIzd1phT0RzUXhpZk"
+        },
+        {
+          "title": "(ITC) Inland Transport Committee (89th session)",
+          "source": "UNECE",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80cEg5UjJRdHZTWnVFMk5TWnFCbklQc1JTOVhwcjZ6enlmcVVkSWNqaC1SenRuZWNOOU9zNElmNlQ4aEdSZlVOSWw3ZnhQT2V3V0c5cUNMeVA5dw?oc=5",
+          "published_at": "2026-12-07T02:31:46+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE80cEg5UjJRdHZTWnVFMk5TWnFCbklQc1JTOVhwcjZ6enlmcVVkSWNqaC1SenRuZWNOOU9zNElmNlQ4aEdSZlVOSWw3ZnhQT2V3V0c5cUNMeVA5dw?oc=5\" target=\"_blank\">(ITC) Inland Transport Committee (89th session)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UNECE</font>"
+        },
+        {
+          "title": "ITC Maratha appoints Mohammed Farhan as Senior Master Chef at Dum Pukht",
+          "source": "MediaBrief",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNHkzMXV4aFllMGM0dl8xNFo0Qm9VVnp6bzdIR2REZkRJLWRuaWxWMU1LcldkMm1YVG9TMDFERXpyUkRURlgwU1JPTVAzOUg3TVViaDVLZFR0TENyUHFUUExKMmNndl9mRUs3VUFxVk1waXBtMDhweVpBbDNhb202cFNIUWdCS1p0NnRCN1VGcTJBLThxczRSZnYxcw?oc=5",
+          "published_at": "2026-12-07T14:38:27+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPNHkzMXV4aFllMGM0dl8xNFo0Qm9VVnp6bzdIR2REZkRJLWRuaWxWMU1LcldkMm1YVG9TMDFERXpyUkRURlgwU1JPTVAzOUg3TVViaDVLZFR0TENyUHFUUExKMmNndl9mRUs3VUFxVk1waXBtMDhweVpBbDNhb202cFNIUWdCS1p0NnRCN1VGcTJBLThxczRSZnYxcw?oc=5\" target=\"_blank\">ITC Maratha appoints Mohammed Farhan as Senior Master Chef at Dum Pukht</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MediaBri"
+        },
+        {
+          "title": "Economic Analysis of Trade is Focus of ITC Inquiry",
+          "source": "Sandler, Travis & Rosenberg, P.A.",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdURoLWQ3eU1QTjI1MXNhT1NhWndVcDZIa0VwTGYzTWVMMkQ1bXpIQ2FxS1J4MFg1YTJKWjVrYUVuUlBBQkF1azEtYlFkMmI0ZVo4VVZ3M194Y2xnc19reDRtQ0JTTmtEdlhNNW5wbndVTGstLUZsTXE3UUdqVWZhbmRFSU5GcE4td3podHpCbjNaMFdMc3Jwcldfdlp2b283aExSVVF6cnRURGdLWUh3elloZkxHVmk3Vm94a3pERQ?oc=5",
+          "published_at": "2026-12-07T21:23:02+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPdURoLWQ3eU1QTjI1MXNhT1NhWndVcDZIa0VwTGYzTWVMMkQ1bXpIQ2FxS1J4MFg1YTJKWjVrYUVuUlBBQkF1azEtYlFkMmI0ZVo4VVZ3M194Y2xnc19reDRtQ0JTTmtEdlhNNW5wbndVTGstLUZsTXE3UUdqVWZhbmRFSU5GcE4td3podHpCbjNaMFdMc3Jwcldfdlp2b283aExSVVF6cnRURGdLWUh3elloZkxHVmk3Vm94a3pERQ?oc=5\" target=\"_blank\">Economic Analysis of Trade is Focus of ITC Inquiry</a>&nbsp;&nbsp;<fo"
+        },
+        {
+          "title": "GSTR-9 FY 2025-26: Table 8A vs 8B – ITC Reconciliation & Key Issues",
+          "source": "TaxGuru",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeUxsZURjYllkRElSY2E2Mzh5WjlhRmlaQm0yZzlPTjN1b1ZfRlFBdndZdGd0aGZWRnowaWZJbVVabi14MDBCMmlzdUJTN1Eza2NtVFV1U2ZhczBxc0x0RUlQcFVTek9oQmh1SVFjT1U5WjNGR3dZQmhlREpxVE5yS2N1aElfajBRQ0Qxb1BFb1B6anRzbVlFaVlvOUZERXp5OUJqbUNEWHB6YzNK?oc=5",
+          "published_at": "2026-12-07T10:03:51+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNeUxsZURjYllkRElSY2E2Mzh5WjlhRmlaQm0yZzlPTjN1b1ZfRlFBdndZdGd0aGZWRnowaWZJbVVabi14MDBCMmlzdUJTN1Eza2NtVFV1U2ZhczBxc0x0RUlQcFVTek9oQmh1SVFjT1U5WjNGR3dZQmhlREpxVE5yS2N1aElfajBRQ0Qxb1BFb1B6anRzbVlFaVlvOUZERXp5OUJqbUNEWHB6YzNK?oc=5\" target=\"_blank\">GSTR-9 FY 2025-26: Table 8A vs 8B – ITC Reconciliation & Key Issues</a>&nbsp;&nbsp;<font color="
+        },
+        {
+          "title": "Weekly Recap: ITC Hotels stake sale to cut debt and Velo UK marketing push",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNDg4djhDeFpOOUZKYnBmcW5BUmhMenVnaXBoWVNKdDZFUmRZRGx5dmpSb0pUR25uTHpEaW8yRTlkZ0E0cWJFZTdOOXY1bjBOTEEzVkxheVFncndNN2hFSUFPSFgwVnhDRE9TWk5nOGZCV2RKdlh6YUtXUDdscFBLRnA1TWFyU2N4YTdYM0xqTzJOdnA2UHRGWWUwaDM2azl4MERmTktfV1N1SE5tcFpRa1JBbzYzMlVjaDlHaHY0NDg4bktBY29PWlFPRFVnRkFp?oc=5",
+          "published_at": "2026-12-07T05:00:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNDg4djhDeFpOOUZKYnBmcW5BUmhMenVnaXBoWVNKdDZFUmRZRGx5dmpSb0pUR25uTHpEaW8yRTlkZ0E0cWJFZTdOOXY1bjBOTEEzVkxheVFncndNN2hFSUFPSFgwVnhDRE9TWk5nOGZCV2RKdlh6YUtXUDdscFBLRnA1TWFyU2N4YTdYM0xqTzJOdnA2UHRGWWUwaDM2azl4MERmTktfV1N1SE5tcFpRa1JBbzYzMlVjaDlHaHY0NDg4bktBY29PWlFPRFVnRkFp?oc=5\" target=\"_blank\">Weekly Recap: ITC Hotels stake sale to cut debt"
+        },
+        {
+          "title": "Mismatch Between ITC Claimed And Supplier-Reported Purchases Alone Cannot Prove Tax Evasion: GSTAT Pune",
+          "source": "LiveLawBiz",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTFUyMC1QbWU1UGt3THVNMWducTNfOHo0cjdLOUNlMHliajBYN3BKa1JiUktIY0VxRFRnSUg4SVptTlZUX3JtaTdpZnJONXFYRUVGUmRqbGRMR0F1NnZlZmVwMWE2MGtrLW5OeGpTMlU5djdnTGtydFdDMjl5SkF6UXlxeUZtcldDc2VmMGtNM1RnN1ZHdFNac3htU2dyQUhCSXRDRWNSZ3h2TlZuRlh6d2lnQnZBa3Q2Rlg1MkUyVEdYMUJia0k0RjZLcUtaTDNjMVhnN19YZHpxd9IB3wFBVV95cUxPdVpQb29tdVJaVzBRdU9Lcy1SMGxncHVTVEg3VlNkTXJ4VjMwNGVBR3Uxa0Q2dkx5aU40Tmx4c0xobVQ0VTJtQldfUExOUTBVVTQ0RG5NTS1PQ3YtM18zc1pJNkRoWTAtWVNRbEpuSGRWbjh2YkFfMFhKWE5IQjNGSDgtU2xpT0U3dXU2SU1WOVVDMTRkbk85aW4za0FxcTN4aTFyM3NIMUVoOXdlVzhmbS1VcHowaVdwU0Z5SU4xaXd5YlVLa1lmYjZHanJQak9yY3R6U3kxUXRId3BReVY0?oc=5",
+          "published_at": "2026-12-07T14:42:29+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTFUyMC1QbWU1UGt3THVNMWducTNfOHo0cjdLOUNlMHliajBYN3BKa1JiUktIY0VxRFRnSUg4SVptTlZUX3JtaTdpZnJONXFYRUVGUmRqbGRMR0F1NnZlZmVwMWE2MGtrLW5OeGpTMlU5djdnTGtydFdDMjl5SkF6UXlxeUZtcldDc2VmMGtNM1RnN1ZHdFNac3htU2dyQUhCSXRDRWNSZ3h2TlZuRlh6d2lnQnZBa3Q2Rlg1MkUyVEdYMUJia0k0RjZLcUtaTDNjMVhnN19YZHpxd9IB3wFBVV95cUxPdVpQb29tdVJaVzBRdU9Lcy1SMGxncHVTVEg3VlNkTX"
+        },
+        {
+          "title": "GSTAT Chandigarh Quashes Entire ITC Demand and Remands Matter for Fresh Adjudication",
+          "source": "TaxCorp AI",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPemNTZnpYdjltU2xNc1NwZ0dRa0xnNXZBemZJYS1uNUIyOVdHa19hcWlPeTRiN2xKVHJIV2tYdlltSVp1enRBdXR3NWNRcklhOEIwRjhZWjBSYjhQUXE4M3BOYktHZV9mRmY1dl8tN3BjUTZsRDBIdUlkdVVId3lTRzB5Z0Z0U3ZlLXkxTkFPTGNuTm41SUtXbXprclZaaHZDUFU0?oc=5",
+          "published_at": "2026-12-07T12:57:50+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPemNTZnpYdjltU2xNc1NwZ0dRa0xnNXZBemZJYS1uNUIyOVdHa19hcWlPeTRiN2xKVHJIV2tYdlltSVp1enRBdXR3NWNRcklhOEIwRjhZWjBSYjhQUXE4M3BOYktHZV9mRmY1dl8tN3BjUTZsRDBIdUlkdVVId3lTRzB5Z0Z0U3ZlLXkxTkFPTGNuTm41SUtXbXprclZaaHZDUFU0?oc=5\" target=\"_blank\">GSTAT Chandigarh Quashes Entire ITC Demand and Remands Matter for Fresh Adjudication</a>&nbsp;&nbsp;<font c"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025."
+        },
+        {
+          "title": "Release Order dated December 07, 2026 issued under RC No. 9322 of 2026 drawn against First Overseas Capital Limited (PAN: AAACL4737A) in the matter of Veerkrupa Jewellers Limited.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-9322-of-2026-drawn-against-first-overseas-capital-limited-pan-aaacl4737a-in-the-matter-of-veerkrupa-jewellers-limited-_106121.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "Release Order dated December 07, 2026 issued under RC No. 9322 of 2026 drawn against First Overseas Capital Limited (PAN: AAACL4737A) in the matter of Veerkrupa Jewellers Limited."
+        },
+        {
+          "title": "General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9302 of 2026.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-arvind-shukla-defaulter-pan-iszps7481g-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-certificate-_106119.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9302 of 2026."
+        },
+        {
+          "title": "Ex-Parte Interim Order-cum-Show Cause Notice in the matter of Spice Islands Industries Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-cum-show-cause-notice-in-the-matter-of-spice-islands-industries-limited_106115.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "Ex-Parte Interim Order-cum-Show Cause Notice in the matter of Spice Islands Industries Limited"
+        },
+        {
+          "title": "Release Order dated December 07, 2026 issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106112.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "Release Order dated December 07, 2026 issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances."
+        },
+        {
+          "title": "Certificate of Completion issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-of-completion-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106106.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "Certificate of Completion issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances."
+        },
+        {
+          "title": "Exemption Order in the matter of Centum Electronics Limited",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_centrum.pdf",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Exemption Order in the matter of Centum Electronics Limited"
+        },
+        {
+          "title": "Exemption Order in the matter of Kirloskar Industries Limited",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kil.pdf",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Exemption Order in the matter of Kirloskar Industries Limited"
+        },
+        {
+          "title": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kpcl.pdf",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited"
+        },
+        {
+          "title": "Exemption Order in the matter of Kirloskar Ferrous Industries Limited",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kfil.pdf",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Exemption Order in the matter of Kirloskar Ferrous Industries Limited"
+        },
+        {
+          "title": "Order in respect of Ms. Manju Shivkrishna Damani in the matter of Brightcom Group Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-ms-manju-shivkrishna-damani-in-the-matter-of-brightcom-group-limited_106050.html",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Order in respect of Ms. Manju Shivkrishna Damani in the matter of Brightcom Group Limited"
+        },
+        {
+          "title": "Exemption Order in the matter of Kirloskar Oil Engines Limited",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_koel.pdf",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Exemption Order in the matter of Kirloskar Oil Engines Limited"
+        },
+        {
+          "title": "General Remittance Order dated December 03, 2026 against Jalaj Agrawal (PAN: AUDPA0226H) in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited under RC No. 9304 of 2026",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-jalaj-agrawal-pan-audpa0226h-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-rc-no-93-_106046.html",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "General Remittance Order dated December 03, 2026 against Jalaj Agrawal (PAN: AUDPA0226H) in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited under RC No. 9304 of 2026"
+        },
+        {
+          "title": "General Remittance Order dated December 03, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: AMPPM6823L) jointly and severally in the matter of Sadhna Broadcast Limited under RC No. 9300 of 2026",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "General Remittance Order dated December 03, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: AMPPM6823L) jointly and severally in the matter of Sadhna Broadcast Limited under RC No. 9300 of 2026"
+        },
+        {
+          "title": "Settlement Order in the matter of irregularities in the IPO of V-Marc India Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-irregularities-in-the-ipo-of-v-marc-india-limited_106043.html",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Settlement Order in the matter of irregularities in the IPO of V-Marc India Limited"
+        }
+      ],
+      "price_action": {
+        "date": "2026-12-07",
+        "open": 303.0,
+        "high": 304.5,
+        "low": 301.25,
+        "close": 304.5,
+        "prev_close": 302.15,
+        "change_pct": 0.78,
+        "gap_pct": 0.28,
+        "intraday_range_pct": 1.08,
+        "volume": 6385534,
+        "avg_volume_20d": 21424052,
+        "volume_ratio": 0.3,
+        "sparkline": [
+          257.9,
+          260.5,
+          260.0,
+          259.5,
+          265.0,
+          265.6,
+          266.4,
+          273.9,
+          280.0,
+          278.85,
+          283.15,
+          278.8,
+          285.0,
+          284.05,
+          285.0,
+          295.1,
+          293.3,
+          296.6,
+          301.0,
+          299.1,
+          301.0,
+          309.25,
+          307.0,
+          304.7,
+          310.55,
+          308.25,
+          303.5,
+          299.0,
+          302.15,
+          304.5
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "ITCHOTELS",
+      "name": "ITC Hotels Limited",
+      "sector": "Hospitality",
+      "notes": "Demerged from ITC, listed Jan 2025.",
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [
+        {
+          "title": "ITC Hotels (NSE: ITCHOTELS): Hotel Portfolio and Premium Travel Demand",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVVg2cjRHYXhEeUpGekUySldCVkZoNGw1WExzS0QtUzhKbFNBMFZEUkdVazNnRWpqVi1VWFdYZGFaRFV5WklUSVl3dklwXzlaSGcya1VtdlpGVjlvazhDcWlhQUkwNnJlQmhMSU4waTZQdm93MTZEZUszZlA1YXAyWE9vSC1EVW8wcGR0RnhWSFBoc2NFRzNFRUhvdnJZa053UGpsd2RLS0hvbzhu?oc=5",
+          "published_at": "2026-12-07T09:17:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOVVg2cjRHYXhEeUpGekUySldCVkZoNGw1WExzS0QtUzhKbFNBMFZEUkdVazNnRWpqVi1VWFdYZGFaRFV5WklUSVl3dklwXzlaSGcya1VtdlpGVjlvazhDcWlhQUkwNnJlQmhMSU4waTZQdm93MTZEZUszZlA1YXAyWE9vSC1EVW8wcGR0RnhWSFBoc2NFRzNFRUhvdnJZa053UGpsd2RLS0hvbzhu?oc=5\" target=\"_blank\">ITC Hotels (NSE: ITCHOTELS): Hotel Portfolio and Premium Travel Demand</a>&nbsp;&nbsp;<font col"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025."
+        },
+        {
+          "title": "Release Order dated December 07, 2026 issued under RC No. 9322 of 2026 drawn against First Overseas Capital Limited (PAN: AAACL4737A) in the matter of Veerkrupa Jewellers Limited.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-9322-of-2026-drawn-against-first-overseas-capital-limited-pan-aaacl4737a-in-the-matter-of-veerkrupa-jewellers-limited-_106121.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "Release Order dated December 07, 2026 issued under RC No. 9322 of 2026 drawn against First Overseas Capital Limited (PAN: AAACL4737A) in the matter of Veerkrupa Jewellers Limited."
+        },
+        {
+          "title": "General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9302 of 2026.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-arvind-shukla-defaulter-pan-iszps7481g-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-certificate-_106119.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9302 of 2026."
+        },
+        {
+          "title": "Ex-Parte Interim Order-cum-Show Cause Notice in the matter of Spice Islands Industries Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-cum-show-cause-notice-in-the-matter-of-spice-islands-industries-limited_106115.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "Ex-Parte Interim Order-cum-Show Cause Notice in the matter of Spice Islands Industries Limited"
+        },
+        {
+          "title": "Release Order dated December 07, 2026 issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106112.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "Release Order dated December 07, 2026 issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances."
+        },
+        {
+          "title": "Certificate of Completion issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-of-completion-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106106.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "Certificate of Completion issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances."
+        },
+        {
+          "title": "Exemption Order in the matter of Centum Electronics Limited",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_centrum.pdf",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Exemption Order in the matter of Centum Electronics Limited"
+        },
+        {
+          "title": "Exemption Order in the matter of Kirloskar Industries Limited",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kil.pdf",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Exemption Order in the matter of Kirloskar Industries Limited"
+        },
+        {
+          "title": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kpcl.pdf",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited"
+        },
+        {
+          "title": "Exemption Order in the matter of Kirloskar Ferrous Industries Limited",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kfil.pdf",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Exemption Order in the matter of Kirloskar Ferrous Industries Limited"
+        },
+        {
+          "title": "Order in respect of Ms. Manju Shivkrishna Damani in the matter of Brightcom Group Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-ms-manju-shivkrishna-damani-in-the-matter-of-brightcom-group-limited_106050.html",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Order in respect of Ms. Manju Shivkrishna Damani in the matter of Brightcom Group Limited"
+        },
+        {
+          "title": "Exemption Order in the matter of Kirloskar Oil Engines Limited",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_koel.pdf",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Exemption Order in the matter of Kirloskar Oil Engines Limited"
+        },
+        {
+          "title": "General Remittance Order dated December 03, 2026 against Jalaj Agrawal (PAN: AUDPA0226H) in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited under RC No. 9304 of 2026",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-jalaj-agrawal-pan-audpa0226h-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-rc-no-93-_106046.html",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "General Remittance Order dated December 03, 2026 against Jalaj Agrawal (PAN: AUDPA0226H) in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited under RC No. 9304 of 2026"
+        },
+        {
+          "title": "General Remittance Order dated December 03, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: AMPPM6823L) jointly and severally in the matter of Sadhna Broadcast Limited under RC No. 9300 of 2026",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "General Remittance Order dated December 03, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: AMPPM6823L) jointly and severally in the matter of Sadhna Broadcast Limited under RC No. 9300 of 2026"
+        },
+        {
+          "title": "Settlement Order in the matter of irregularities in the IPO of V-Marc India Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-irregularities-in-the-ipo-of-v-marc-india-limited_106043.html",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Settlement Order in the matter of irregularities in the IPO of V-Marc India Limited"
+        }
+      ],
+      "price_action": {
+        "date": "2026-12-07",
+        "open": 199.0,
+        "high": 203.15,
+        "low": 196.5,
+        "close": 196.99,
+        "prev_close": 198.64,
+        "change_pct": -0.83,
+        "gap_pct": 0.18,
+        "intraday_range_pct": 3.35,
+        "volume": 3594017,
+        "avg_volume_20d": 11022391,
+        "volume_ratio": 0.33,
+        "sparkline": [
+          156.25,
+          164.31,
+          166.3,
+          165.1,
+          169.32,
+          167.17,
+          170.48,
+          171.03,
+          173.29,
+          176.53,
+          174.41,
+          176.9,
+          173.19,
+          175.39,
+          173.6,
+          174.16,
+          177.81,
+          177.16,
+          183.66,
+          184.25,
+          184.12,
+          186.5,
+          186.1,
+          184.66,
+          196.23,
+          201.03,
+          197.08,
+          198.74,
+          198.64,
+          196.99
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "LEMONTREE",
+      "name": "Lemon Tree Hotels Limited",
+      "sector": "Hospitality",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [
+        {
+          "title": "Lemontree Healthcare Slammed with Wage and Hour Lawsuit",
+          "source": "LawyersandSettlements.com",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSHB5NXFsSGdXQ0lMNExOdXg2enJTMkY4cC01eGxrNjljX0ZCbUlNbW5YT0hYRXAtLUxZLTRCRi1VY1dxdFpfcDBMWWlqcDNvRmw4ZGp4dmtXYXkxd2ktSjQ2OUFMeFdUWTAxeExyRVlNdlR3dmVDWTFtNFQ4LWFZbV94Q3ZGZEJrdE83cHBnQWN2bHo1NlEwZl9QS1BFRHE3NkJTWkhrelNkNkhQckVOTzhfRjFkV3NVT1luVFlTZjcyVWNxT3RjNFIxTDI?oc=5",
+          "published_at": "2026-12-07T07:30:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOSHB5NXFsSGdXQ0lMNExOdXg2enJTMkY4cC01eGxrNjljX0ZCbUlNbW5YT0hYRXAtLUxZLTRCRi1VY1dxdFpfcDBMWWlqcDNvRmw4ZGp4dmtXYXkxd2ktSjQ2OUFMeFdUWTAxeExyRVlNdlR3dmVDWTFtNFQ4LWFZbV94Q3ZGZEJrdE83cHBnQWN2bHo1NlEwZl9QS1BFRHE3NkJTWkhrelNkNkhQckVOTzhfRjFkV3NVT1luVFlTZjcyVWNxT3RjNFIxTDI?oc=5\" target=\"_blank\">Lemontree Healthcare Slammed with Wage and Hour Laws"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-07",
+        "open": 124.04,
+        "high": 125.98,
+        "low": 123.65,
+        "close": 125.07,
+        "prev_close": 124.04,
+        "change_pct": 0.83,
+        "gap_pct": 0.0,
+        "intraday_range_pct": 1.88,
+        "volume": 3149177,
+        "avg_volume_20d": 4876764,
+        "volume_ratio": 0.65,
+        "sparkline": [
+          108.94,
+          110.14,
+          106.53,
+          107.15,
+          111.34,
+          109.27,
+          112.87,
+          114.26,
+          115.57,
+          117.53,
+          117.39,
+          115.92,
+          115.1,
+          120.41,
+          121.96,
+          124.18,
+          123.31,
+          123.59,
+          124.83,
+          127.54,
+          127.63,
+          124.8,
+          123.35,
+          123.56,
+          125.44,
+          127.87,
+          126.62,
+          125.41,
+          124.04,
+          125.07
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "FINPIPE",
+      "name": "Finolex Industries Limited",
+      "sector": "Plastics / Pipes",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "Ex-Parte Interim Order-cum-Show Cause Notice in the matter of Spice Islands Industries Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-cum-show-cause-notice-in-the-matter-of-spice-islands-industries-limited_106115.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "Ex-Parte Interim Order-cum-Show Cause Notice in the matter of Spice Islands Industries Limited"
+        },
+        {
+          "title": "Exemption Order in the matter of Kirloskar Industries Limited",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kil.pdf",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Exemption Order in the matter of Kirloskar Industries Limited"
+        },
+        {
+          "title": "Exemption Order in the matter of Kirloskar Ferrous Industries Limited",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kfil.pdf",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Exemption Order in the matter of Kirloskar Ferrous Industries Limited"
+        }
+      ],
+      "price_action": {
+        "date": "2026-12-07",
+        "open": 140.85,
+        "high": 143.8,
+        "low": 140.43,
+        "close": 143.39,
+        "prev_close": 140.82,
+        "change_pct": 1.83,
+        "gap_pct": 0.02,
+        "intraday_range_pct": 2.39,
+        "volume": 290075,
+        "avg_volume_20d": 483085,
+        "volume_ratio": 0.6,
+        "sparkline": [
+          142.4,
+          141.91,
+          141.45,
+          141.24,
+          142.06,
+          137.16,
+          140.84,
+          138.02,
+          143.95,
+          144.78,
+          141.95,
+          144.66,
+          149.79,
+          150.34,
+          148.8,
+          147.65,
+          148.56,
+          144.42,
+          145.12,
+          143.48,
+          141.56,
+          143.44,
+          145.46,
+          145.29,
+          142.76,
+          144.22,
+          143.06,
+          141.63,
+          140.82,
+          143.39
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "EBGNG",
+      "name": "GNG Electronics Limited",
+      "sector": "Electronics Refurbishing",
+      "notes": "Listed Jul-2025. NSE symbol is EBGNG (not GNG).",
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025."
+        },
+        {
+          "title": "Release Order dated December 07, 2026 issued under RC No. 9322 of 2026 drawn against First Overseas Capital Limited (PAN: AAACL4737A) in the matter of Veerkrupa Jewellers Limited.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-9322-of-2026-drawn-against-first-overseas-capital-limited-pan-aaacl4737a-in-the-matter-of-veerkrupa-jewellers-limited-_106121.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "Release Order dated December 07, 2026 issued under RC No. 9322 of 2026 drawn against First Overseas Capital Limited (PAN: AAACL4737A) in the matter of Veerkrupa Jewellers Limited."
+        },
+        {
+          "title": "General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9302 of 2026.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-arvind-shukla-defaulter-pan-iszps7481g-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-certificate-_106119.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9302 of 2026."
+        },
+        {
+          "title": "Ex-Parte Interim Order-cum-Show Cause Notice in the matter of Spice Islands Industries Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-cum-show-cause-notice-in-the-matter-of-spice-islands-industries-limited_106115.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "Ex-Parte Interim Order-cum-Show Cause Notice in the matter of Spice Islands Industries Limited"
+        },
+        {
+          "title": "Release Order dated December 07, 2026 issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106112.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "Release Order dated December 07, 2026 issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances."
+        },
+        {
+          "title": "Certificate of Completion issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-of-completion-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106106.html",
+          "published_at": "07 Dec, 2026 +0530",
+          "summary": "Certificate of Completion issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances."
+        },
+        {
+          "title": "Exemption Order in the matter of Centum Electronics Limited",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_centrum.pdf",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Exemption Order in the matter of Centum Electronics Limited"
+        },
+        {
+          "title": "Exemption Order in the matter of Kirloskar Industries Limited",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kil.pdf",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Exemption Order in the matter of Kirloskar Industries Limited"
+        },
+        {
+          "title": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kpcl.pdf",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited"
+        },
+        {
+          "title": "Exemption Order in the matter of Kirloskar Ferrous Industries Limited",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kfil.pdf",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Exemption Order in the matter of Kirloskar Ferrous Industries Limited"
+        },
+        {
+          "title": "Order in respect of Ms. Manju Shivkrishna Damani in the matter of Brightcom Group Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-ms-manju-shivkrishna-damani-in-the-matter-of-brightcom-group-limited_106050.html",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Order in respect of Ms. Manju Shivkrishna Damani in the matter of Brightcom Group Limited"
+        },
+        {
+          "title": "Exemption Order in the matter of Kirloskar Oil Engines Limited",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_koel.pdf",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Exemption Order in the matter of Kirloskar Oil Engines Limited"
+        },
+        {
+          "title": "General Remittance Order dated December 03, 2026 against Jalaj Agrawal (PAN: AUDPA0226H) in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited under RC No. 9304 of 2026",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-jalaj-agrawal-pan-audpa0226h-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-rc-no-93-_106046.html",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "General Remittance Order dated December 03, 2026 against Jalaj Agrawal (PAN: AUDPA0226H) in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited under RC No. 9304 of 2026"
+        },
+        {
+          "title": "General Remittance Order dated December 03, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: AMPPM6823L) jointly and severally in the matter of Sadhna Broadcast Limited under RC No. 9300 of 2026",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "General Remittance Order dated December 03, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: AMPPM6823L) jointly and severally in the matter of Sadhna Broadcast Limited under RC No. 9300 of 2026"
+        },
+        {
+          "title": "Settlement Order in the matter of irregularities in the IPO of V-Marc India Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-irregularities-in-the-ipo-of-v-marc-india-limited_106043.html",
+          "published_at": "03 Dec, 2026 +0530",
+          "summary": "Settlement Order in the matter of irregularities in the IPO of V-Marc India Limited"
+        }
+      ],
+      "price_action": {
+        "date": "2026-12-07",
+        "open": 516.0,
+        "high": 521.8,
+        "low": 511.5,
+        "close": 514.25,
+        "prev_close": 521.25,
+        "change_pct": -1.34,
+        "gap_pct": -1.01,
+        "intraday_range_pct": 1.98,
+        "volume": 173929,
+        "avg_volume_20d": 862860,
+        "volume_ratio": 0.2,
+        "sparkline": [
+          682.5,
+          708.6,
+          720.1,
+          723.25,
+          690.1,
+          659.45,
+          659.6,
+          687.2,
+          728.9,
+          729.55,
+          584.35,
+          551.2,
+          563.1,
+          571.85,
+          577.2,
+          553.9,
+          527.4,
+          517.2,
+          515.45,
+          470.35,
+          485.15,
+          490.85,
+          497.2,
+          521.35,
+          531.4,
+          519.1,
+          519.05,
+          524.65,
+          521.25,
+          514.25
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "SGBJUN31I",
+      "name": "Sovereign Gold Bond 2.50% June 2031 Series I",
+      "sector": "Sovereign Gold Bond",
+      "notes": "Tracks gold spot. No filings/earnings — price-only display.",
+      "skip_catalysts": true,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "error": "insufficient_data"
+      },
+      "analysis": {
+        "classification": "price_only",
+        "primary_catalyst": null,
+        "analysis": "Price-tracking instrument (SGB/ETF). No catalyst correlation performed.",
+        "confidence": "high",
+        "flags": []
+      }
+    }
+  ]
+}
