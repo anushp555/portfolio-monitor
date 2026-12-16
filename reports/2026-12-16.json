@@ -1,0 +1,1663 @@
+{
+  "report_date": "2026-12-16",
+  "trading_day": "2026-12-15",
+  "generated_at": "2026-12-16T09:00:54.456858+05:30",
+  "stocks": [
+    {
+      "symbol": "TMCV",
+      "name": "Tata Motors Limited",
+      "sector": "Commercial Vehicles",
+      "notes": "Post-demerger CV business (trucks, buses, Iveco). Yahoo uses TMCV; NSE uses TATAMOTORS.",
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-15",
+        "open": 417.1,
+        "high": 420.2,
+        "low": 407.1,
+        "close": 410.3,
+        "prev_close": 413.0,
+        "change_pct": -0.65,
+        "gap_pct": 0.99,
+        "intraday_range_pct": 3.17,
+        "volume": 9521248,
+        "avg_volume_20d": 7435581,
+        "volume_ratio": 1.28,
+        "sparkline": [
+          401.4,
+          404.2,
+          402.8,
+          429.05,
+          425.5,
+          436.65,
+          446.05,
+          453.4,
+          433.55,
+          428.25,
+          445.65,
+          443.8,
+          445.85,
+          456.75,
+          453.8,
+          442.0,
+          431.0,
+          424.95,
+          429.0,
+          429.3,
+          420.25,
+          412.95,
+          433.55,
+          424.8,
+          419.55,
+          421.6,
+          416.6,
+          426.4,
+          413.0,
+          410.3
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "TMPV",
+      "name": "Tata Motors Passenger Vehicles Limited",
+      "sector": "Passenger Vehicles",
+      "notes": "Post-demerger PV business (cars, EVs, JLR).",
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-15",
+        "open": 264.0,
+        "high": 265.35,
+        "low": 259.8,
+        "close": 261.6,
+        "prev_close": 262.8,
+        "change_pct": -0.46,
+        "gap_pct": 0.46,
+        "intraday_range_pct": 2.11,
+        "volume": 7113518,
+        "avg_volume_20d": 14156302,
+        "volume_ratio": 0.5,
+        "sparkline": [
+          272.4,
+          276.7,
+          278.5,
+          293.7,
+          292.0,
+          295.0,
+          299.25,
+          297.25,
+          287.4,
+          262.4,
+          259.2,
+          252.55,
+          263.5,
+          266.35,
+          259.0,
+          262.1,
+          262.0,
+          258.0,
+          260.85,
+          269.85,
+          262.85,
+          260.1,
+          259.0,
+          260.65,
+          262.15,
+          260.75,
+          258.0,
+          266.65,
+          262.8,
+          261.6
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "ICICIBANK",
+      "name": "ICICI Bank Limited",
+      "sector": "Banking",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "Credit Rating",
+          "category": "Banks",
+          "more_info": "ICICI Bank Limited has informed the Exchange about Credit Rating",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026213500_NSEBSE_15122026.pdf",
+          "attached_at": "15-Dec-2026 21:35:28",
+          "source": "NSE"
+        },
+        {
+          "headline": "Credit Rating",
+          "category": "Banks",
+          "more_info": "ICICI Bank Limited has informed the Exchange about Credit Rating",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026204203_NSEBSE_15122026.pdf",
+          "attached_at": "15-Dec-2026 20:42:59",
+          "source": "NSE"
+        },
+        {
+          "headline": "ESOP/ESOS/ESPS",
+          "category": "Banks",
+          "more_info": "ICICI Bank Limited has informed the Exchange regarding Allotment of 174181  Shares.",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_15122026104313_Lettertoexchange.pdf",
+          "attached_at": "15-Dec-2026 10:43:29",
+          "source": "NSE"
+        }
+      ],
+      "news": [
+        {
+          "title": "ICICI Bank Limited Reports Credit Rating Assignment for Senior Unsecured Floating Rate Notes",
+          "source": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSkw3UVNuWm11ZVVBSml1OTVqbGQ3QzZrYVk3QklZNVg0RzNoa2tNYTdUNEZFbGMxZnB4SmY1dFVwVGJsYTJBRHZFa2NURXhMU3k5X0FvRV9yRU1VajZVbE1Ua0FnbC1rcm9rdWkycEoyM3pLY3RXTFUwUk13QkE4dHdMOFh5MmRLZTlTWWsxMHNRaENsNTBfWHBNNEtzdGd0RGlpcVptdmN1UmNCeWN0Q0Z3dHNmeDNpcEhFTg?oc=5",
+          "published_at": "2026-12-16T02:48:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOSkw3UVNuWm11ZVVBSml1OTVqbGQ3QzZrYVk3QklZNVg0RzNoa2tNYTdUNEZFbGMxZnB4SmY1dFVwVGJsYTJBRHZFa2NURXhMU3k5X0FvRV9yRU1VajZVbE1Ua0FnbC1rcm9rdWkycEoyM3pLY3RXTFUwUk13QkE4dHdMOFh5MmRLZTlTWWsxMHNRaENsNTBfWHBNNEtzdGd0RGlpcVptdmN1UmNCeWN0Q0Z3dHNmeDNpcEhFTg?oc=5\" target=\"_blank\">ICICI Bank Limited Reports Credit Rating Assignment for Senior Unsecured "
+        },
+        {
+          "title": "ICICI Bank Share Price, ICICI Bank Stock Price, ICICI Bank Ltd. Stock Price, Share Price, Live BSE/NSE, ICICI Bank Ltd. Bids Offers. Buy/Sell ICICI Bank Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
+          "source": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbTJJNG9Cdm9JcGMySjJpMnQ3dm1hTVd1STMwLWtUeUVVa3JiV1ZFQmM0dl9icDFodUZFT1diUm9WU2JDb1BDYVVBS3IwNjlhRjVlWnVoandKaG00UEFXc1J1TGd6Q3ZFRDNyRzdvSGV0NFZWbFo0S193SmJGN2liQXk4OHloQ1dFUmhkZUR4eFY?oc=5",
+          "published_at": "2026-12-15T18:15:58+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNbTJJNG9Cdm9JcGMySjJpMnQ3dm1hTVd1STMwLWtUeUVVa3JiV1ZFQmM0dl9icDFodUZFT1diUm9WU2JDb1BDYVVBS3IwNjlhRjVlWnVoandKaG00UEFXc1J1TGd6Q3ZFRDNyRzdvSGV0NFZWbFo0S193SmJGN2liQXk4OHloQ1dFUmhkZUR4eFY?oc=5\" target=\"_blank\">ICICI Bank Share Price, ICICI Bank Stock Price, ICICI Bank Ltd. Stock Price, Share Price, Live BSE/NSE, ICICI Bank Ltd. Bids Offers."
+        },
+        {
+          "title": "ICICI Bank Limited (IBN) Stock Price and Data",
+          "source": "Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpekxKSHhxMmVFeW10eGFnelducXR0eEdUTDMxdnpxVmFqMTU2M0RvQ0puSHYwRkdIVW14OVk3NVF4RFdzYm5pWDZjRVZwaFNRVXBtSlZKdmFEZXprNWpRcVFyX2hYdGc?oc=5",
+          "published_at": "2026-12-15T02:35:23+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpekxKSHhxMmVFeW10eGFnelducXR0eEdUTDMxdnpxVmFqMTU2M0RvQ0puSHYwRkdIVW14OVk3NVF4RFdzYm5pWDZjRVZwaFNRVXBtSlZKdmFEZXprNWpRcVFyX2hYdGc?oc=5\" target=\"_blank\">ICICI Bank Limited (IBN) Stock Price and Data</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider</font>"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-09-2026-against-sarang-wadhawan-defaulter-pan-aaapw2530r-in-the-matter-of-dewan-housing-finance-corporation-lt-_106234.html",
+          "published_at": "09 Dec, 2026 +0530",
+          "summary": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026."
+        },
+        {
+          "title": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-09-2026-against-sarang-wadhawan-defaulter-pan-aaapw2530r-in-the-matter-of-dewan-housing-finance-corporation-lt-_106232.html",
+          "published_at": "09 Dec, 2026 +0530",
+          "summary": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026."
+        }
+      ],
+      "price_action": {
+        "date": "2026-12-15",
+        "open": 1678.4,
+        "high": 1683.0,
+        "low": 1655.2,
+        "close": 1667.5,
+        "prev_close": 1678.4,
+        "change_pct": -0.65,
+        "gap_pct": 0.0,
+        "intraday_range_pct": 1.66,
+        "volume": 13580607,
+        "avg_volume_20d": 13727848,
+        "volume_ratio": 0.99,
+        "sparkline": [
+          1387.4,
+          1424.5,
+          1424.1,
+          1500.0,
+          1571.2,
+          1589.0,
+          1571.6,
+          1590.0,
+          1583.6,
+          1585.0,
+          1598.7,
+          1601.3,
+          1608.9,
+          1640.0,
+          1585.5,
+          1640.0,
+          1611.0,
+          1593.4,
+          1685.1,
+          1646.0,
+          1650.0,
+          1643.0,
+          1663.0,
+          1652.2,
+          1666.5,
+          1665.3,
+          1660.0,
+          1674.0,
+          1678.4,
+          1667.5
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "name": "HDFC Life Insurance Company Limited",
+      "sector": "Insurance",
+      "notes": "Assumed \"HDFC Live\" was HDFC Life. Tell me if you meant HDFC Bank.",
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [
+        {
+          "title": "HDFC Life Insurance Share Price - Live NSE: HDFCLIFE Stock Price & Chart",
+          "source": "Upstox",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rbmpVWmJiOEVqYWFGbHNBdFhudURwc01vMGRrM3lYdFZYRkNlRTc2cThBbXNDZ3pFVDhjUVEzOGQ3ZVl0dGhmUG8zSWlJZGlHZE0yNURUTUFtN1ZzNXlQQ1ZXUkxpb3Bjd3dj?oc=5",
+          "published_at": "2026-12-15T00:42:20+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9rbmpVWmJiOEVqYWFGbHNBdFhudURwc01vMGRrM3lYdFZYRkNlRTc2cThBbXNDZ3pFVDhjUVEzOGQ3ZVl0dGhmUG8zSWlJZGlHZE0yNURUTUFtN1ZzNXlQQ1ZXUkxpb3Bjd3dj?oc=5\" target=\"_blank\">HDFC Life Insurance Share Price - Live NSE: HDFCLIFE Stock Price & Chart</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Upstox</font>"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-15",
+        "open": 608.3,
+        "high": 616.7,
+        "low": 598.2,
+        "close": 609.3,
+        "prev_close": 602.2,
+        "change_pct": 1.18,
+        "gap_pct": 1.01,
+        "intraday_range_pct": 3.07,
+        "volume": 4465701,
+        "avg_volume_20d": 3119510,
+        "volume_ratio": 1.43,
+        "sparkline": [
+          522.25,
+          525.5,
+          532.5,
+          543.8,
+          565.3,
+          565.4,
+          573.55,
+          597.8,
+          592.25,
+          604.5,
+          595.05,
+          575.5,
+          577.05,
+          588.65,
+          574.95,
+          601.3,
+          594.4,
+          588.45,
+          599.55,
+          592.25,
+          585.45,
+          574.4,
+          575.9,
+          586.15,
+          582.7,
+          576.95,
+          580.75,
+          591.85,
+          602.2,
+          609.3
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "name": "Bandhan Bank Limited",
+      "sector": "Banking",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-09-2026-against-sarang-wadhawan-defaulter-pan-aaapw2530r-in-the-matter-of-dewan-housing-finance-corporation-lt-_106234.html",
+          "published_at": "09 Dec, 2026 +0530",
+          "summary": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026."
+        },
+        {
+          "title": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-09-2026-against-sarang-wadhawan-defaulter-pan-aaapw2530r-in-the-matter-of-dewan-housing-finance-corporation-lt-_106232.html",
+          "published_at": "09 Dec, 2026 +0530",
+          "summary": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026."
+        }
+      ],
+      "price_action": {
+        "date": "2026-12-15",
+        "open": 158.6,
+        "high": 161.99,
+        "low": 153.5,
+        "close": 154.6,
+        "prev_close": 157.71,
+        "change_pct": -1.97,
+        "gap_pct": 0.56,
+        "intraday_range_pct": 5.38,
+        "volume": 12770108,
+        "avg_volume_20d": 7934924,
+        "volume_ratio": 1.61,
+        "sparkline": [
+          155.25,
+          156.8,
+          157.86,
+          161.75,
+          165.0,
+          168.6,
+          171.55,
+          175.78,
+          172.88,
+          172.9,
+          174.62,
+          170.06,
+          175.0,
+          175.07,
+          172.4,
+          171.69,
+          169.49,
+          166.66,
+          169.36,
+          165.67,
+          165.45,
+          161.5,
+          157.15,
+          158.9,
+          157.9,
+          160.25,
+          156.71,
+          157.51,
+          157.71,
+          154.6
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "name": "IDFC First Bank Limited",
+      "sector": "Banking",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "General Remittance Order against Chennai Commodities [Defaulter] PAN: AGOPG2342M in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7470 of 2023",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-chennai-commodities-defaulter-pan-agopg2342m-in-the-matter-of-first-futures-and-stocks-private-limited-under-recovery-certificate-no-7470-of-2023_106240.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "General Remittance Order against Chennai Commodities [Defaulter] PAN: AGOPG2342M in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7470 of 2023"
+        },
+        {
+          "title": "General Remittance Order against First Futures and Stocks Private Limited [Defaulter] PAN: AABCF1127B in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7469 of 2023",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-first-futures-and-stocks-private-limited-defaulter-pan-aabcf1127b-in-the-matter-of-first-futures-and-stocks-private-limited-under-recovery-certificate-no-7469-of-2-_106238.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "General Remittance Order against First Futures and Stocks Private Limited [Defaulter] PAN: AABCF1127B in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7469 of 2023"
+        }
+      ],
+      "price_action": {
+        "date": "2026-12-15",
+        "open": 83.5,
+        "high": 83.85,
+        "low": 81.91,
+        "close": 82.2,
+        "prev_close": 83.44,
+        "change_pct": -1.49,
+        "gap_pct": 0.07,
+        "intraday_range_pct": 2.33,
+        "volume": 11979593,
+        "avg_volume_20d": 26426505,
+        "volume_ratio": 0.45,
+        "sparkline": [
+          73.63,
+          73.2,
+          74.73,
+          77.8,
+          77.33,
+          77.87,
+          80.23,
+          80.93,
+          79.54,
+          81.3,
+          83.59,
+          82.45,
+          86.05,
+          87.26,
+          85.4,
+          87.47,
+          86.71,
+          86.8,
+          88.97,
+          87.91,
+          87.59,
+          85.43,
+          86.5,
+          83.98,
+          83.69,
+          83.45,
+          83.49,
+          83.83,
+          83.44,
+          82.2
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "CGCL",
+      "name": "Capri Global Capital Limited",
+      "sector": "NBFC",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "Updates",
+          "category": null,
+          "more_info": "Capri Global Capital Limited has informed the Exchange regarding 'ALM Statement of the Company as on November 30, 2026 (BSE Listed)'.",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/CGCL_15122026195606_CP_ALM_Nov26_FINAL.pdf",
+          "attached_at": "15-Dec-2026 19:56:16",
+          "source": "NSE"
+        }
+      ],
+      "news": [
+        {
+          "title": "Capri Global Capital (NSE:CGCL): What Does Its November 2026 ALM Filing Reveal?",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM2ZOSDhrSFBRRGZBb3VDYmZfaEMwYkdtNXE0Vk5wR0JfV091SWx1ZHAySXRFcFFZRkNydmVfcnlPOHJjdXRIdERQLVFCelpvaGZkUjJhX2thSENQaElJNDM1cFpneExhSW9SbWRKZ2ZYU1NIMnRFUWNJdzdzLVkycGI3QmtYT1VDOVZLU0FCelMzRzBOZzZYVkZTaGItdEU1Tm9HSjhQLWVzSlQ1WnZPZ0VyQzY1cEpIaHZseUE1cw?oc=5",
+          "published_at": "2026-12-15T14:26:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPM2ZOSDhrSFBRRGZBb3VDYmZfaEMwYkdtNXE0Vk5wR0JfV091SWx1ZHAySXRFcFFZRkNydmVfcnlPOHJjdXRIdERQLVFCelpvaGZkUjJhX2thSENQaElJNDM1cFpneExhSW9SbWRKZ2ZYU1NIMnRFUWNJdzdzLVkycGI3QmtYT1VDOVZLU0FCelMzRzBOZzZYVkZTaGItdEU1Tm9HSjhQLWVzSlQ1WnZPZ0VyQzY1cEpIaHZseUE1cw?oc=5\" target=\"_blank\">Capri Global Capital (NSE:CGCL): What Does Its November 2026 ALM Fili"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-15",
+        "open": 253.0,
+        "high": 253.0,
+        "low": 244.6,
+        "close": NaN,
+        "prev_close": 251.19,
+        "change_pct": NaN,
+        "gap_pct": 0.72,
+        "intraday_range_pct": 3.34,
+        "volume": 7528759,
+        "avg_volume_20d": 6460456,
+        "volume_ratio": 1.17,
+        "sparkline": [
+          232.65,
+          240.29,
+          240.1,
+          243.79,
+          239.71,
+          245.23,
+          244.34,
+          245.62,
+          246.27,
+          241.26,
+          240.6,
+          239.88,
+          239.69,
+          234.77,
+          232.61,
+          237.17,
+          232.64,
+          227.59,
+          223.91,
+          224.53,
+          215.68,
+          215.52,
+          215.18,
+          215.41,
+          222.35,
+          230.37,
+          239.97,
+          247.25,
+          251.19,
+          NaN
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "TATAPOWER",
+      "name": "Tata Power Company Limited",
+      "sector": "Power",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [
+        {
+          "title": "Tata Power Institutional Shareholding Change Explained",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWkxkX3R5WFhhdnNGR0t6bFBCTmtOWTRJZWJyaVdUei04TVBqSXR1a3lEbFVNSFhfcmp5TV9odk9PNXUxdlZVM2E3R2xZSnA4VzQxQ3NzQTVwMHRoRWxxcjRTYnVkNjhIdWlrdzlkSlB4NFFoX1VMc2o2cGQyLWxLYV9RWnRGNlBwaXlpR3FPTXBvUFRWb093WWJGb0hPVFplX1ZPWmEtRXUtdGdVNDZOTTlTbTE3ZnBILTR0MXZZTmtrS0k?oc=5",
+          "published_at": "2026-12-15T12:19:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWkxkX3R5WFhhdnNGR0t6bFBCTmtOWTRJZWJyaVdUei04TVBqSXR1a3lEbFVNSFhfcmp5TV9odk9PNXUxdlZVM2E3R2xZSnA4VzQxQ3NzQTVwMHRoRWxxcjRTYnVkNjhIdWlrdzlkSlB4NFFoX1VMc2o2cGQyLWxLYV9RWnRGNlBwaXlpR3FPTXBvUFRWb093WWJGb0hPVFplX1ZPWmEtRXUtdGdVNDZOTTlTbTE3ZnBILTR0MXZZTmtrS0k?oc=5\" target=\"_blank\">Tata Power Institutional Shareholding Change Explained</a>&nbsp;"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-15",
+        "open": 328.7,
+        "high": 330.6,
+        "low": 324.8,
+        "close": 324.8,
+        "prev_close": 328.5,
+        "change_pct": -1.13,
+        "gap_pct": 0.06,
+        "intraday_range_pct": 1.77,
+        "volume": 4334571,
+        "avg_volume_20d": 6975988,
+        "volume_ratio": 0.62,
+        "sparkline": [
+          355.9,
+          356.55,
+          360.0,
+          364.55,
+          352.5,
+          360.0,
+          360.0,
+          357.0,
+          348.0,
+          345.5,
+          344.5,
+          338.0,
+          340.0,
+          339.7,
+          328.0,
+          323.0,
+          323.5,
+          320.05,
+          323.05,
+          330.1,
+          326.6,
+          327.0,
+          323.0,
+          329.0,
+          327.7,
+          324.75,
+          325.75,
+          328.3,
+          328.5,
+          324.8
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "SUZLON",
+      "name": "Suzlon Energy Limited",
+      "sector": "Renewable Energy",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [
+        {
+          "title": "Buy, Sell Or Hold: Milky Mist, Suzlon, PC Jeweller, ONGC, Ather Energy, Bharti Airtel — Ask Profit",
+          "source": "NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaEhZZy1wanlud3BEc0htWHUxOFZuRFk2SG1ObnQ1NlAySzY1R0xvYXB1MHVaYTZXcllEeEFnU1NPS0tVM1MtNkZBWTlBcEpsRzMtTWZfQk4zLXFSdWhmdFAtQmdJZGpObEJCZkd6QVNOMzJtRHJ4REQ1V25pUEVsdUZvSHdHLU9JRmhheHdvcEZiZVlITlV2c2lDMjhqMF8tNkNkRXVpZFBfc2FTc1dHeHF3eHMzdVVxeHFEdHB3RThoSm8xWDNHaS1kbDkyd9IB1gFBVV95cUxNczlEeV9hN2FpdFZiSmhVSFhPNWpBWUQ4RjlkQjRXTHJTYS1TVUc5RDRCbGlZeUJMNkJBdExkclE0bTlWNk9UWFp3Y0prOGFLTzJYX2ZsUmp6bjNJYVhacWFDZ2pHbTcxNVM0d2ZfMDBJd0dBcEhrQU5XQVFNaFJrU25JMV9uNGJXUmo5N2t2NHZnbVFLS3hKa0Z1LWFjNXJBVTJxUFlCbW5pem1wOGU2NjItTTdDUGQteHM2Vy1WbnFTVVJnc2JwcmcwQmNvVnhjZ2M3T1BB?oc=5",
+          "published_at": "2026-12-15T09:38:30+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPaEhZZy1wanlud3BEc0htWHUxOFZuRFk2SG1ObnQ1NlAySzY1R0xvYXB1MHVaYTZXcllEeEFnU1NPS0tVM1MtNkZBWTlBcEpsRzMtTWZfQk4zLXFSdWhmdFAtQmdJZGpObEJCZkd6QVNOMzJtRHJ4REQ1V25pUEVsdUZvSHdHLU9JRmhheHdvcEZiZVlITlV2c2lDMjhqMF8tNkNkRXVpZFBfc2FTc1dHeHF3eHMzdVVxeHFEdHB3RThoSm8xWDNHaS1kbDkyd9IB1gFBVV95cUxNczlEeV9hN2FpdFZiSmhVSFhPNWpBWUQ4RjlkQjRXTHJTYS1TVUc5RDRCbG"
+        },
+        {
+          "title": "Compare SUZLON ENERGY with AUTOPAL IND.",
+          "source": "Equitymaster",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUlRyV2owbV9YM2NDYlBTdTRBYXN0bE9YMk9zdFNjbXFjYmt1RElnOVhzcG5DTnBxb1hGQ2VJdHIzY25DTWNWRVJVeTNtQ0NBVzFLQ213UEtCUy1ZUHNBbzZCOGFyQ0djSmpvSF96R0pWdFVGQVlpanppQ2NLaFBoMDlBcE5rQXBnRjVMOUtGOUtET1YxX2ZDbi1iTFBmYVR5VEJDZ0tIMGM?oc=5",
+          "published_at": "2026-12-15T13:40:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUlRyV2owbV9YM2NDYlBTdTRBYXN0bE9YMk9zdFNjbXFjYmt1RElnOVhzcG5DTnBxb1hGQ2VJdHIzY25DTWNWRVJVeTNtQ0NBVzFLQ213UEtCUy1ZUHNBbzZCOGFyQ0djSmpvSF96R0pWdFVGQVlpanppQ2NLaFBoMDlBcE5rQXBnRjVMOUtGOUtET1YxX2ZDbi1iTFBmYVR5VEJDZ0tIMGM?oc=5\" target=\"_blank\">Compare SUZLON ENERGY with AUTOPAL IND.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Equitymaster</font>"
+        },
+        {
+          "title": "Suzlon Energy - 10 fastest wealth creating smallcap multibagger stocks that delivered up to 99% return CAGR in 5 years. Do you own any?",
+          "source": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOQ0pMWFhvTFE1a0JuUHY1UnlXZTU4Nl9vUEEwdmNhX3V1eEhqMEIzV2NGQjBlRjFHc0Z1V1dHNGFLT0stZVRNT25MeGVSdlI3MmE5eHhDc0stemlMVGRjWlpnM1l2MTlNbmxzX1NLdzVvUnhFb3JySWVKZzBCOG9oNWJweGFQVkg2QzFvN2ZMSEl4ZG5sTFpSMGxvdGpxc2REZ19rRUwtZlRXazFWTndXdWltQ0NWQWNDTTFNa2xJQW95SExYMjhaaXEyQmtYczllSk1DVVF6OFVXVmxDbUVDdjJpMG1KU19OQnhIdGpZMG1EOUstcnkzUWtsSlNfU192eDlYaGIzRmdkcE56ZUtXXzNxcG5QdGZKc2hfMHNVdlZ1b0lDMkF0a19B?oc=5",
+          "published_at": "2026-12-15T08:42:54+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgJBVV95cUxOQ0pMWFhvTFE1a0JuUHY1UnlXZTU4Nl9vUEEwdmNhX3V1eEhqMEIzV2NGQjBlRjFHc0Z1V1dHNGFLT0stZVRNT25MeGVSdlI3MmE5eHhDc0stemlMVGRjWlpnM1l2MTlNbmxzX1NLdzVvUnhFb3JySWVKZzBCOG9oNWJweGFQVkg2QzFvN2ZMSEl4ZG5sTFpSMGxvdGpxc2REZ19rRUwtZlRXazFWTndXdWltQ0NWQWNDTTFNa2xJQW95SExYMjhaaXEyQmtYczllSk1DVVF6OFVXVmxDbUVDdjJpMG1KU19OQnhIdGpZMG1EOUstcnkzUWtsSlNfU192eDlYaG"
+        },
+        {
+          "title": "Compare AUTOPAL IND. with SUZLON ENERGY",
+          "source": "Equitymaster",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObF9Eejl6M2I3VlF1Ql9kQ2h6YkZEMjQtU2lnQUg2M1JSUWd2enVkVnFHZlU4eFdZLUMxRk9HbHFFVHNpa3ZFeWRVMnlURXdIRHBZN1R5WkhCTG0yaFNwVFpsLU9NdnFlUGNaMzJjcTVqUERaUXFRY3M0dEtTTEhOTVA5ZWttTlN0QzRadnFvN0V3ZWZodmYxYmNxRVdFSFBsekRZM21WVUo?oc=5",
+          "published_at": "2026-12-15T13:42:16+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxObF9Eejl6M2I3VlF1Ql9kQ2h6YkZEMjQtU2lnQUg2M1JSUWd2enVkVnFHZlU4eFdZLUMxRk9HbHFFVHNpa3ZFeWRVMnlURXdIRHBZN1R5WkhCTG0yaFNwVFpsLU9NdnFlUGNaMzJjcTVqUERaUXFRY3M0dEtTTEhOTVA5ZWttTlN0QzRadnFvN0V3ZWZodmYxYmNxRVdFSFBsekRZM21WVUo?oc=5\" target=\"_blank\">Compare AUTOPAL IND. with SUZLON ENERGY</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Equitymaster</font>"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-15",
+        "open": 33.9,
+        "high": 34.24,
+        "low": 33.43,
+        "close": 33.9,
+        "prev_close": 33.64,
+        "change_pct": 0.77,
+        "gap_pct": 0.77,
+        "intraday_range_pct": 2.41,
+        "volume": 54735165,
+        "avg_volume_20d": 45548508,
+        "volume_ratio": 1.2,
+        "sparkline": [
+          35.25,
+          35.75,
+          37.45,
+          38.59,
+          38.8,
+          38.91,
+          38.88,
+          38.86,
+          38.25,
+          37.43,
+          37.19,
+          36.13,
+          36.95,
+          36.96,
+          35.86,
+          36.13,
+          36.29,
+          36.38,
+          36.65,
+          36.58,
+          35.63,
+          35.66,
+          35.2,
+          34.85,
+          34.88,
+          34.52,
+          34.39,
+          34.0,
+          33.64,
+          33.9
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "IREDA",
+      "name": "Indian Renewable Energy Development Agency Limited",
+      "sector": "Renewable Energy Finance",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [
+        {
+          "title": "IREDA schedules 39th AGM for September 29 to approve FY26 final dividend",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZWcwN3ZJUW9xdndHZ0lGZmpvTDBaUTZWQVJnWTZBcERnZDRKZ1RBWkZNaUp3OXFlYmNjXy1MTDM1aW00Zkp4b3FINmhhT1NLVmhVOWRJUlBTY2lMYTZqZmtNbUhuaDNpclZNc2JuVy11bU5LenBvdXFUYnJEak5FMHBkNFYzNkRtdlpwTTcycllHUTlzekNWeE5EWlpxWVZUeDB5LWtZMTdyRUJzU3ZReFFTd01Yd1dXTXNtS2ctQQ?oc=5",
+          "published_at": "2026-12-15T04:30:34+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQZWcwN3ZJUW9xdndHZ0lGZmpvTDBaUTZWQVJnWTZBcERnZDRKZ1RBWkZNaUp3OXFlYmNjXy1MTDM1aW00Zkp4b3FINmhhT1NLVmhVOWRJUlBTY2lMYTZqZmtNbUhuaDNpclZNc2JuVy11bU5LenBvdXFUYnJEak5FMHBkNFYzNkRtdlpwTTcycllHUTlzekNWeE5EWlpxWVZUeDB5LWtZMTdyRUJzU3ZReFFTd01Yd1dXTXNtS2ctQQ?oc=5\" target=\"_blank\">IREDA schedules 39th AGM for September 29 to approve FY26 final divid"
+        },
+        {
+          "title": "IREDA to issue 10-year subordinated bonds, bankers say",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaFA4a2tjSW5QXzdEZkh4VFczNFh5dHVlOFhqSTdfTW5rX1R3eFpjbmFqcWFhaFNOdWVKMC1mUl85WEdadlEzMXRBVWJwbU5HMlVsdFFVV0lHeFBkLUFBTlpUVjdOZEZ5MjUzcV95Q1NWLWVHcWl6bi1aaTNYMm5LQWlSUXlzM0ZCSTZ4eWxKdmF2X1BqNE14S2ZKZ3JnUGhFUVZpMV9KZVlxcHJuSVJJSmVqcUJTY3NYQmhzUEhyMUM?oc=5",
+          "published_at": "2026-12-15T11:11:37+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaFA4a2tjSW5QXzdEZkh4VFczNFh5dHVlOFhqSTdfTW5rX1R3eFpjbmFqcWFhaFNOdWVKMC1mUl85WEdadlEzMXRBVWJwbU5HMlVsdFFVV0lHeFBkLUFBTlpUVjdOZEZ5MjUzcV95Q1NWLWVHcWl6bi1aaTNYMm5LQWlSUXlzM0ZCSTZ4eWxKdmF2X1BqNE14S2ZKZ3JnUGhFUVZpMV9KZVlxcHJuSVJJSmVqcUJTY3NYQmhzUEhyMUM?oc=5\" target=\"_blank\">IREDA to issue 10-year subordinated bonds, bankers say</a>&nbsp;&nbs"
+        },
+        {
+          "title": "IREDA Lines Up A 10-Year Bond Sale In India",
+          "source": "Finimize",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wYXhySWFmRnJfX1AwTmdTRUtpdmI2NFJkY2kyRnFJMHYtWWdDZU5aaDl4dFV6dHZnTnJQWlhiRFVxdzgtT1UzdFBpb3czeWpzXzJ4ZUUyQk95RHQ5VWJacWZ5Q2xxVGtfaEF4eUxaOTRxS0NtRElULTNLMzA?oc=5",
+          "published_at": "2026-12-15T11:20:37+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1wYXhySWFmRnJfX1AwTmdTRUtpdmI2NFJkY2kyRnFJMHYtWWdDZU5aaDl4dFV6dHZnTnJQWlhiRFVxdzgtT1UzdFBpb3czeWpzXzJ4ZUUyQk95RHQ5VWJacWZ5Q2xxVGtfaEF4eUxaOTRxS0NtRElULTNLMzA?oc=5\" target=\"_blank\">IREDA Lines Up A 10-Year Bond Sale In India</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Finimize</font>"
+        },
+        {
+          "title": "Power Grid Shares Trade Lower; NTPC, NHPC, IREDA Also Decline",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOEhuZmd1UEFwRkx0OV9LNkNCX0NRaURXNkExQU1uWUdieHdmT0VsSnFkdXc3dFI5Ykl6aE5tY2V0TkQyWS1zRFU0U3djcWxoXzBNa0o0N1kxczZ5NW9ncGVzejZ2bkNmMzZ4UWFLNnRNdmE4M3lVOXBuWGdKRDZpalZoVDFGc0Q3Sl9Qc29ZQjhnZUs5c3o0eDFLZVcyNS12NlZPVko0Ri0waEhRdTQ0Zm85cmpnSk03em9ZNjlzcDdTdS0xcHNjU0FFR3pGUQ?oc=5",
+          "published_at": "2026-12-15T12:24:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNOEhuZmd1UEFwRkx0OV9LNkNCX0NRaURXNkExQU1uWUdieHdmT0VsSnFkdXc3dFI5Ykl6aE5tY2V0TkQyWS1zRFU0U3djcWxoXzBNa0o0N1kxczZ5NW9ncGVzejZ2bkNmMzZ4UWFLNnRNdmE4M3lVOXBuWGdKRDZpalZoVDFGc0Q3Sl9Qc29ZQjhnZUs5c3o0eDFLZVcyNS12NlZPVko0Ri0waEhRdTQ0Zm85cmpnSk03em9ZNjlzcDdTdS0xcHNjU0FFR3pGUQ?oc=5\" target=\"_blank\">Power Grid Shares Trade Lower; NTPC, NHPC, IREDA "
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-15",
+        "open": 122.0,
+        "high": 122.0,
+        "low": 118.55,
+        "close": 118.87,
+        "prev_close": 121.3,
+        "change_pct": -2.0,
+        "gap_pct": 0.58,
+        "intraday_range_pct": 2.84,
+        "volume": 2363824,
+        "avg_volume_20d": 15395292,
+        "volume_ratio": 0.15,
+        "sparkline": [
+          102.24,
+          102.3,
+          106.0,
+          110.15,
+          111.46,
+          119.65,
+          120.2,
+          119.85,
+          118.3,
+          115.95,
+          117.4,
+          119.8,
+          129.8,
+          131.7,
+          132.2,
+          124.75,
+          127.0,
+          125.59,
+          128.21,
+          126.61,
+          123.34,
+          121.39,
+          124.54,
+          122.27,
+          122.46,
+          121.33,
+          120.48,
+          118.03,
+          121.3,
+          118.87
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "SWSOLAR",
+      "name": "Sterling and Wilson Renewable Energy Limited",
+      "sector": "Solar EPC",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "Copy of Newspaper Publication",
+          "category": null,
+          "more_info": "Sterling and Wilson Renewable Energy Limited has informed the Exchange about Copy of Newspaper Publication",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/SWSOLAR_15122026121824_NewspaperPublication.pdf",
+          "attached_at": "15-Dec-2026 12:18:47",
+          "source": "NSE"
+        }
+      ],
+      "news": [
+        {
+          "title": "Sterling and Wilson SWSOLAR IEPF Share Transfer Notice Dec 2026",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNW5NOG5vbFA0UnZQVVlyVWsyU0NFLWlVRFMwZk5ONkdadjByYmd4WVgyT3htQ3FSWG55VnZNNzZxN01MQmJPczlFZ3JSeDNLTndlYkJBS3VNb0QzNkdhZm5IVk9yR1hWQy13bzZSaWJBZ3VOX2RQRGRpVXJnb0s2U29oLXRKaE8zTjNNZnNzNWRkTHYxSy1JcW5aMy11R3Y0YXk2c2l1Zm43dTROTzI4MDdLNVNYNm1aS0pmYWlZNmRjcFRKTTg5SUR4dHFvRVVBUjRnSkZOTS1ENjg?oc=5",
+          "published_at": "2026-12-15T06:48:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNW5NOG5vbFA0UnZQVVlyVWsyU0NFLWlVRFMwZk5ONkdadjByYmd4WVgyT3htQ3FSWG55VnZNNzZxN01MQmJPczlFZ3JSeDNLTndlYkJBS3VNb0QzNkdhZm5IVk9yR1hWQy13bzZSaWJBZ3VOX2RQRGRpVXJnb0s2U29oLXRKaE8zTjNNZnNzNWRkTHYxSy1JcW5aMy11R3Y0YXk2c2l1Zm43dTROTzI4MDdLNVNYNm1aS0pmYWlZNmRjcFRKTTg5SUR4dHFvRVVBUjRnSkZOTS1ENjg?oc=5\" target=\"_blank\">Sterling and Wilson SWSOLAR IEPF"
+        },
+        {
+          "title": "Sterling and Wilson (NSE:SWSOLAR) Issues IEPF Share Transfer Notice: What Equity Investors Should Know",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSnZ6XzNfT2VaaW1PbUktZG1xVXgzMEQzSjFCV0hYVDUwUUVvd0ZDVEljbWx2TFRDQUFEaGtqSzJSd1hhMVUtTWdwNHlkWWlEakRyc0wxOEMya0djQVlEdjBYZjIxd05OZ1JzdTk4Yk1fZjJTdHpYWEVoYzNnQkUyWUhQWUNaQTc2QlNOUDF6WVVZb2x5Qk1rNVJIbE51czgwTWRWQmZaNFZJYzlvTHlCd2YyZm1WeERnaVQzVlRjaGExNGpwOUZiSXNKYkpBeDRHd3M5Q3cycU1qSFJaWGc?oc=5",
+          "published_at": "2026-12-15T06:48:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSnZ6XzNfT2VaaW1PbUktZG1xVXgzMEQzSjFCV0hYVDUwUUVvd0ZDVEljbWx2TFRDQUFEaGtqSzJSd1hhMVUtTWdwNHlkWWlEakRyc0wxOEMya0djQVlEdjBYZjIxd05OZ1JzdTk4Yk1fZjJTdHpYWEVoYzNnQkUyWUhQWUNaQTc2QlNOUDF6WVVZb2x5Qk1rNVJIbE51czgwTWRWQmZaNFZJYzlvTHlCd2YyZm1WeERnaVQzVlRjaGExNGpwOUZiSXNKYkpBeDRHd3M5Q3cycU1qSFJaWGc?oc=5\" target=\"_blank\">Sterling and Wilson (NSE:SWS"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-15",
+        "open": 155.39,
+        "high": 157.78,
+        "low": 152.55,
+        "close": 153.31,
+        "prev_close": 155.13,
+        "change_pct": -1.17,
+        "gap_pct": 0.17,
+        "intraday_range_pct": 3.37,
+        "volume": 960657,
+        "avg_volume_20d": 1361430,
+        "volume_ratio": 0.71,
+        "sparkline": [
+          141.69,
+          141.26,
+          150.25,
+          151.59,
+          149.13,
+          153.22,
+          163.52,
+          159.28,
+          154.99,
+          158.55,
+          157.96,
+          158.46,
+          156.7,
+          154.52,
+          161.33,
+          168.48,
+          170.5,
+          167.53,
+          165.25,
+          164.46,
+          171.12,
+          166.9,
+          164.49,
+          164.84,
+          164.07,
+          165.03,
+          162.48,
+          159.81,
+          155.13,
+          153.31
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "TARIL",
+      "name": "Transformers and Rectifiers (India) Limited",
+      "sector": "Heavy Electrical Equipment",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-15",
+        "open": 288.9,
+        "high": 291.0,
+        "low": 283.6,
+        "close": NaN,
+        "prev_close": 287.65,
+        "change_pct": NaN,
+        "gap_pct": 0.43,
+        "intraday_range_pct": 2.57,
+        "volume": 642939,
+        "avg_volume_20d": 936374,
+        "volume_ratio": 0.69,
+        "sparkline": [
+          308.4,
+          301.55,
+          317.55,
+          315.6,
+          306.55,
+          310.1,
+          316.25,
+          315.8,
+          314.8,
+          308.75,
+          306.65,
+          303.75,
+          305.2,
+          297.1,
+          289.45,
+          287.95,
+          291.65,
+          291.5,
+          298.95,
+          299.7,
+          299.95,
+          302.75,
+          298.9,
+          295.2,
+          297.4,
+          294.45,
+          292.65,
+          289.9,
+          287.65,
+          NaN
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "ITC",
+      "name": "ITC Limited",
+      "sector": "FMCG",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [
+        {
+          "title": "ITC Share Price Falls as ITC Infotech Acquires 11% Stake in Happiest Minds Ahead of Merger and Listing",
+          "source": "Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVkxIRlRXVFdCQVZCMHdWVG9CQjRFNDZYZ05qT2M0UkJzQ1UzSzd1QUhlZUlDck1wY1lPR3Q2cnFScm5tX3l5Y0hkOUEyaU8wQkNnOVp6bTVQZ2EwdUI3MUNqZTYxcERpNGtEZmx4VmNNcTl2dVllelB6MmNsakFkT0FSQzg1NXN1SkNOQ1FuMVpqSGJPS21uVEdQQmRrNWw5NjhYSEYwclFkVnpjR0stR1FYaHBtaUoyaGE5ckwzaHlnUElIYWJuT0ljSHR5UHdjSzZWSWlXdUFjY2FNdU1TbQ?oc=5",
+          "published_at": "2026-12-15T10:00:16+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVkxIRlRXVFdCQVZCMHdWVG9CQjRFNDZYZ05qT2M0UkJzQ1UzSzd1QUhlZUlDck1wY1lPR3Q2cnFScm5tX3l5Y0hkOUEyaU8wQkNnOVp6bTVQZ2EwdUI3MUNqZTYxcERpNGtEZmx4VmNNcTl2dVllelB6MmNsakFkT0FSQzg1NXN1SkNOQ1FuMVpqSGJPS21uVEdQQmRrNWw5NjhYSEYwclFkVnpjR0stR1FYaHBtaUoyaGE5ckwzaHlnUElIYWJuT0ljSHR5UHdjSzZWSWlXdUFjY2FNdU1TbQ?oc=5\" target=\"_blank\">ITC Share Price Falls as "
+        },
+        {
+          "title": "ITC Hotels marks 50 years with celebrations across India",
+          "source": "BW Hotelier",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWllKNUNJMmVLLXY1SW4xa2N0eVY5bl82WDc0VWRmN2FGSDZWeUxlMzBMaWNhMWZ4YXNUVk5RbDA4U3FZOGlrOWJWQ0xqSDJJYnMwNmJlbzVDekhDVl9YQzlhejFiQ3dqU1JyazZmM2pDcmZtRmhQcU1sSEF2Z1ZidlBIUWVkZTR1bVdtaHpOUmdZMVRsQ3l6MmZPMS1yVlU?oc=5",
+          "published_at": "2026-12-15T17:52:38+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPWllKNUNJMmVLLXY1SW4xa2N0eVY5bl82WDc0VWRmN2FGSDZWeUxlMzBMaWNhMWZ4YXNUVk5RbDA4U3FZOGlrOWJWQ0xqSDJJYnMwNmJlbzVDekhDVl9YQzlhejFiQ3dqU1JyazZmM2pDcmZtRmhQcU1sSEF2Z1ZidlBIUWVkZTR1bVdtaHpOUmdZMVRsQ3l6MmZPMS1yVlU?oc=5\" target=\"_blank\">ITC Hotels marks 50 years with celebrations across India</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BW Hotelier</font>"
+        },
+        {
+          "title": "ITC Hotels Turns 50: Its Journey From One Hotel In 1975 To 160 Properties In 95 Destinations",
+          "source": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYjlEWmtxdi1BS3p4aWxHNjlxSWZlUTIzR2h0VTJMZTlVbkNBQXdrZ28taWQ0R1FmdE5abnNWUHpKMmlhdGQtdnJPekpiMlJZa0NlMjNsbkNKVnZXN0hUakpXUGhfdFIydk1qQVdHaWwxVHVlbUp6N2FrUVV4M3dsd203WXlCaWJKVC1oalI5aEVPeUIyck9MRzIxWWM3Yk8xV0ZQX3VvUFB5SFVjcmJ4WW9RejF6V2JDRi1SYVMxX29LWVJkYzFR0gHPAUFVX3lxTE1JU0pVMGtWdjhnY2hrSVJRdlFVUWFlcDVaRWpEeC1RSXFmMmRDcl9LWlVJa0lnSHdiRnA4TllSYWE3cGVsR3BuV1JLZ0luSVNzbWlCa3h3Y21GS3I2Ykh4ek8xbWpfNmc2UTBZUW9TVUFRVnFGVm53NmNJU0F3MGlYYnBJR29wM0I3MVdzcFcwU1dHd2tPMm00NG4zbF9FQ1dKeHBXa2ZIMTdtRnFDM2NPTnd3bW53YkVZR1lUU3VGcEJORWUzN3NiTnNzWDBGaw?oc=5",
+          "published_at": "2026-12-15T08:27:46+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPYjlEWmtxdi1BS3p4aWxHNjlxSWZlUTIzR2h0VTJMZTlVbkNBQXdrZ28taWQ0R1FmdE5abnNWUHpKMmlhdGQtdnJPekpiMlJZa0NlMjNsbkNKVnZXN0hUakpXUGhfdFIydk1qQVdHaWwxVHVlbUp6N2FrUVV4M3dsd203WXlCaWJKVC1oalI5aEVPeUIyck9MRzIxWWM3Yk8xV0ZQX3VvUFB5SFVjcmJ4WW9RejF6V2JDRi1SYVMxX29LWVJkYzFR0gHPAUFVX3lxTE1JU0pVMGtWdjhnY2hrSVJRdlFVUWFlcDVaRWpEeC1RSXFmMmRDcl9LWlVJa0lnSHdiRn"
+        },
+        {
+          "title": "ITC Dark Fantasy turns Gurugram billboard into cookie dispenser with Tribes",
+          "source": "afaqs!",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWHk4UldwaXJBSHpyODYtZmljbUlsYjJtTXY3WFJMZmt6aUtudFNGWlNIR191VWFIVEZNbkJEekVjOHFGcUVPeXVxel8xNlE2OWJlN3VLR2JuV2VidXJiN19uMGtSMmNueDRfbEpDaEc3SmszTERYMzQza0JqX3VMTENEdVZ0eWtPaDF5eDFiZkV1LWdzSVV3U1VPVDlzZGFMNHZyYzVETktJUkpGVHBqMWxQbjhEUQ?oc=5",
+          "published_at": "2026-12-15T08:24:54+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPWHk4UldwaXJBSHpyODYtZmljbUlsYjJtTXY3WFJMZmt6aUtudFNGWlNIR191VWFIVEZNbkJEekVjOHFGcUVPeXVxel8xNlE2OWJlN3VLR2JuV2VidXJiN19uMGtSMmNueDRfbEpDaEc3SmszTERYMzQza0JqX3VMTENEdVZ0eWtPaDF5eDFiZkV1LWdzSVV3U1VPVDlzZGFMNHZyYzVETktJUkpGVHBqMWxQbjhEUQ?oc=5\" target=\"_blank\">ITC Dark Fantasy turns Gurugram billboard into cookie dispenser with Tribes</a>&n"
+        },
+        {
+          "title": "ITC, Adani Defence and Aerospace among winners at ET Global Manufacturing Awards 2026",
+          "source": "ET Manufacturing",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOek5uYXBGbGU5Mi1UdElkdTZXSUtRS1pGSUQ3WUNMRk55bGk5ZFhQam9nUzZ3dVpwRE8zQ1IxWDlyQ3p1TVRuUzRmYThKUUxqTG03RklCOUN3UXZVNjJJVG42Mlhfc281NGhPUGdIeHN6X19kdk5SeVIwbWY1UzNrTWZwZG85LVZTQjAwdldDRnlrV0d6RkdBS1kwblZ5eTR2bGJCaEU4aFhKbHAxaGlyMWFmZWtmMGF5MXFqRlNMVURPc0poTklVWVQwd0l4ak1HTFpySDlJdFNNQWhWWFQxNlc0VmdUcGUzelljV0Vlc3jSAfYBQVVfeXFMT21Cc2lwR2didTVDeFlNdkt1YmZ4dHdwc0M5eXBJNWtBLTFxZldXQzdkS3c3WlEwSlFEV0x2Tk5GYkpCQ1ZpaG5MRl96WjdsekE4X2FVMy1Vcm9LYVphYW01V3IxMlc3S1lYczVBQ3BHb2tkcmdwdkxOWWEzd3NIS2daR195a3FnRkM4TGlrYUxqOFZkVWRnb2szWUcydWs0djdyclp3bUpuclotWE5UeUlCZDhsS0RpRUtxcG44TnNNZ28wTDVrbEZ0RGVYUzFLdFY5VmhlSFFrall2ZEpBencweFRKUWMwNm5CWnN4R19nZjZUb1dn?oc=5",
+          "published_at": "2026-12-15T15:36:05+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxOek5uYXBGbGU5Mi1UdElkdTZXSUtRS1pGSUQ3WUNMRk55bGk5ZFhQam9nUzZ3dVpwRE8zQ1IxWDlyQ3p1TVRuUzRmYThKUUxqTG03RklCOUN3UXZVNjJJVG42Mlhfc281NGhPUGdIeHN6X19kdk5SeVIwbWY1UzNrTWZwZG85LVZTQjAwdldDRnlrV0d6RkdBS1kwblZ5eTR2bGJCaEU4aFhKbHAxaGlyMWFmZWtmMGF5MXFqRlNMVURPc0poTklVWVQwd0l4ak1HTFpySDlJdFNNQWhWWFQxNlc0VmdUcGUzelljV0Vlc3jSAfYBQVVfeXFMT21Cc2lwR2didT"
+        },
+        {
+          "title": "Tribes Turns ITC Dark Fantasy Billboard Into Interactive Cookie Sampling Experience In Gurugram",
+          "source": "Everything Experiential",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRGN4QUVFYXZ2ejRTRDg0LWZjNnlrLWQ5elVGVzBFRTRfZVllckpHdDhfc3JLQkhPanlncWs0OEdwWUhhelRRbHBvS2d3ckN5WkYwcFhMeFpNc21KLTJFY2ljeUVVNXdXMnFYOXFpZGlDUjNmUWJsX1JFSEFyOTMybDUwLXI0aWZnUnVtcTZXMmZCZjV2MVJZb3lvZGJrcXJxVVZxZUV2RmpUNlkxRGNtUjJmTk1xcFdOQWpYSnhiajlMVXhRdy1Jb09WLTVkVzFmUE50NUVvV2ZSNUdvbUE?oc=5",
+          "published_at": "2026-12-15T09:17:50+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRGN4QUVFYXZ2ejRTRDg0LWZjNnlrLWQ5elVGVzBFRTRfZVllckpHdDhfc3JLQkhPanlncWs0OEdwWUhhelRRbHBvS2d3ckN5WkYwcFhMeFpNc21KLTJFY2ljeUVVNXdXMnFYOXFpZGlDUjNmUWJsX1JFSEFyOTMybDUwLXI0aWZnUnVtcTZXMmZCZjV2MVJZb3lvZGJrcXJxVVZxZUV2RmpUNlkxRGNtUjJmTk1xcFdOQWpYSnhiajlMVXhRdy1Jb09WLTVkVzFmUE50NUVvV2ZSNUdvbUE?oc=5\" target=\"_blank\">Tribes Turns ITC Dark Fantas"
+        },
+        {
+          "title": "ITC Infotech completes 11% Happiest Minds share purchase",
+          "source": "Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObGtZVmJrS0hrWkl3LVhsb3N0UGlmVVpCRll0T1NCX0Z1LTBEbkF2M3BLTy1ESGFQTFU2Q3lkeVBwcm51YWxoaXpXNUdCNnFEUDI3NkVDNlNaa3NBR3JPVGQxVkZZTWUyd2ZzYkw3NEpJbzQzU0cxOW8tSEVfTU5HM2daYjlHYzJ1cFJ2bU1UZG1xMXBsbHpUbUdtTkl1QQ?oc=5",
+          "published_at": "2026-12-15T12:02:04+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxObGtZVmJrS0hrWkl3LVhsb3N0UGlmVVpCRll0T1NCX0Z1LTBEbkF2M3BLTy1ESGFQTFU2Q3lkeVBwcm51YWxoaXpXNUdCNnFEUDI3NkVDNlNaa3NBR3JPVGQxVkZZTWUyd2ZzYkw3NEpJbzQzU0cxOW8tSEVfTU5HM2daYjlHYzJ1cFJ2bU1UZG1xMXBsbHpUbUdtTkl1QQ?oc=5\" target=\"_blank\">ITC Infotech completes 11% Happiest Minds share purchase</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Multibagg AI</font>"
+        },
+        {
+          "title": "ITC Infotech acquires 11% stake in Happiest Minds from promoter group",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSHNPc0RoeGZDNzhnY3QtVGxNTG40dnN4S1JCRW9JcFJ3MjNWSnMyaXNRdHpnaEJQc0dueWdMLW15WFRTZkVLUW43QzEzS2xfM1JNUHpLZXU3SENFNnFqMkthRmlWRWZ2S1JfdV81RmdPeFp0MWN1ZWtDd1J2bmhMWF9TamNFTGg3QnZXZlB6azJzNFBJbTh3NmR3S2Zfd3dHNFV1WGgzWkNXd0dYT1pXdUs3YUFLV29Y?oc=5",
+          "published_at": "2026-12-15T12:25:01+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSHNPc0RoeGZDNzhnY3QtVGxNTG40dnN4S1JCRW9JcFJ3MjNWSnMyaXNRdHpnaEJQc0dueWdMLW15WFRTZkVLUW43QzEzS2xfM1JNUHpLZXU3SENFNnFqMkthRmlWRWZ2S1JfdV81RmdPeFp0MWN1ZWtDd1J2bmhMWF9TamNFTGg3QnZXZlB6azJzNFBJbTh3NmR3S2Zfd3dHNFV1WGgzWkNXd0dYT1pXdUs3YUFLV29Y?oc=5\" target=\"_blank\">ITC Infotech acquires 11% stake in Happiest Minds from promoter group</a>&nbsp;"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "Notice of Demand Issued under RC No. 9338 of 2026 drawn against- Avadhut Dinkar Sathe (BCSPS7915K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9338-of-2026-drawn-against-avadhut-dinkar-sathe-bcsps7915k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106291.html",
+          "published_at": "15 Dec, 2026 +0530",
+          "summary": "Notice of Demand Issued under RC No. 9338 of 2026 drawn against- Avadhut Dinkar Sathe (BCSPS7915K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited"
+        },
+        {
+          "title": "Notice of Demand Issued under RC No. 9337 of 2026 drawn against- Avadhut Sathe Trading Academy Private Limited (AATCA1675K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9337-of-2026-drawn-against-avadhut-sathe-trading-academy-private-limited-aatca1675k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limite-_106289.html",
+          "published_at": "15 Dec, 2026 +0530",
+          "summary": "Notice of Demand Issued under RC No. 9337 of 2026 drawn against- Avadhut Sathe Trading Academy Private Limited (AATCA1675K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited"
+        },
+        {
+          "title": "Settlement Order in the matter of Axis Securities Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
+          "published_at": "14 Dec, 2026 +0530",
+          "summary": "Settlement Order in the matter of Axis Securities Limited"
+        },
+        {
+          "title": "Settlement Order in the matter of PL Capital Markets Private Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106259.html",
+          "published_at": "14 Dec, 2026 +0530",
+          "summary": "Settlement Order in the matter of PL Capital Markets Private Limited"
+        },
+        {
+          "title": "Final Order in respect of Oro Financial Consultants Private Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
+          "published_at": "11 Dec, 2026 +0530",
+          "summary": "Final Order in respect of Oro Financial Consultants Private Limited"
+        },
+        {
+          "title": "General Remittance Order against Secunderabad Healthcare Limited [Defaulter] PAN: AACCS8246B in the matter of Secunderabad Healthcare Limited under Recovery Certificate No. 7734 of 2024",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-secunderabad-healthcare-limited-defaulter-pan-aaccs8246b-in-the-matter-of-secunderabad-healthcare-limited-under-recovery-certificate-no-7734-of-2024_106242.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "General Remittance Order against Secunderabad Healthcare Limited [Defaulter] PAN: AACCS8246B in the matter of Secunderabad Healthcare Limited under Recovery Certificate No. 7734 of 2024"
+        },
+        {
+          "title": "General Remittance Order against Chennai Commodities [Defaulter] PAN: AGOPG2342M in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7470 of 2023",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-chennai-commodities-defaulter-pan-agopg2342m-in-the-matter-of-first-futures-and-stocks-private-limited-under-recovery-certificate-no-7470-of-2023_106240.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "General Remittance Order against Chennai Commodities [Defaulter] PAN: AGOPG2342M in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7470 of 2023"
+        },
+        {
+          "title": "General Remittance Order against First Futures and Stocks Private Limited [Defaulter] PAN: AABCF1127B in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7469 of 2023",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-first-futures-and-stocks-private-limited-defaulter-pan-aabcf1127b-in-the-matter-of-first-futures-and-stocks-private-limited-under-recovery-certificate-no-7469-of-2-_106238.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "General Remittance Order against First Futures and Stocks Private Limited [Defaulter] PAN: AABCF1127B in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7469 of 2023"
+        },
+        {
+          "title": "General Remittance Order against R Ravichandran [Defaulter] PAN: AHJPR6079C in the matter of Teledata Technology Solutions Limited under Recovery Certificate No. 6735 of 2023",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-r-ravichandran-defaulter-pan-ahjpr6079c-in-the-matter-of-teledata-technology-solutions-limited-under-recovery-certificate-no-6735-of-2023_106236.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "General Remittance Order against R Ravichandran [Defaulter] PAN: AHJPR6079C in the matter of Teledata Technology Solutions Limited under Recovery Certificate No. 6735 of 2023"
+        },
+        {
+          "title": "Notice of Demand issued under RC No. 9335 of 2026 drawn against- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9335-of-2026-drawn-against-shares-bazaar-private-limited-abecs9026n-defaulter-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106198.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "Notice of Demand issued under RC No. 9335 of 2026 drawn against- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst"
+        },
+        {
+          "title": "List of Properties of Pancard Clubs Limited group",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/list%20of%20properties%20of%20Pancard_p.pdf",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "List of Properties of Pancard Clubs Limited group"
+        },
+        {
+          "title": "Release Order dated December 10, 2026 issued under RC No. 9219 of 2026 drawn against Jitendra Surendra Gupta (PAN: AEJPG1171R) in the matter of Oriental Trimex Limited",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-10-2026-issued-under-rc-no-9219-of-2026-drawn-against-jitendra-surendra-gupta-pan-aejpg1171r-in-the-matter-of-oriental-trimex-limited_106187.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "Release Order dated December 10, 2026 issued under RC No. 9219 of 2026 drawn against Jitendra Surendra Gupta (PAN: AEJPG1171R) in the matter of Oriental Trimex Limited"
+        },
+        {
+          "title": "Completion of Recovery Certificate No. 9219 of 2026 issued against Jitendra Surendra Gupta (PAN – AEJPG1171R) in the matter of Oriental Trimex Limited",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9219-of-2026-issued-against-jitendra-surendra-gupta-pan-aejpg1171r-in-the-matter-of-oriental-trimex-limited_106185.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "Completion of Recovery Certificate No. 9219 of 2026 issued against Jitendra Surendra Gupta (PAN – AEJPG1171R) in the matter of Oriental Trimex Limited"
+        }
+      ],
+      "price_action": {
+        "date": "2026-12-15",
+        "open": 302.0,
+        "high": 302.5,
+        "low": 296.95,
+        "close": 299.1,
+        "prev_close": 300.6,
+        "change_pct": -0.5,
+        "gap_pct": 0.47,
+        "intraday_range_pct": 1.85,
+        "volume": 12510544,
+        "avg_volume_20d": 18967885,
+        "volume_ratio": 0.66,
+        "sparkline": [
+          266.4,
+          273.9,
+          280.0,
+          278.85,
+          283.15,
+          278.8,
+          285.0,
+          284.05,
+          285.0,
+          295.1,
+          293.3,
+          296.6,
+          301.0,
+          299.1,
+          301.0,
+          309.25,
+          307.0,
+          304.7,
+          310.55,
+          308.25,
+          303.5,
+          299.0,
+          302.15,
+          304.5,
+          301.8,
+          300.5,
+          301.1,
+          305.5,
+          300.6,
+          299.1
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "ITCHOTELS",
+      "name": "ITC Hotels Limited",
+      "sector": "Hospitality",
+      "notes": "Demerged from ITC, listed Jan 2025.",
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "Notice of Demand Issued under RC No. 9338 of 2026 drawn against- Avadhut Dinkar Sathe (BCSPS7915K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9338-of-2026-drawn-against-avadhut-dinkar-sathe-bcsps7915k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106291.html",
+          "published_at": "15 Dec, 2026 +0530",
+          "summary": "Notice of Demand Issued under RC No. 9338 of 2026 drawn against- Avadhut Dinkar Sathe (BCSPS7915K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited"
+        },
+        {
+          "title": "Notice of Demand Issued under RC No. 9337 of 2026 drawn against- Avadhut Sathe Trading Academy Private Limited (AATCA1675K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9337-of-2026-drawn-against-avadhut-sathe-trading-academy-private-limited-aatca1675k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limite-_106289.html",
+          "published_at": "15 Dec, 2026 +0530",
+          "summary": "Notice of Demand Issued under RC No. 9337 of 2026 drawn against- Avadhut Sathe Trading Academy Private Limited (AATCA1675K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited"
+        },
+        {
+          "title": "Settlement Order in the matter of Axis Securities Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
+          "published_at": "14 Dec, 2026 +0530",
+          "summary": "Settlement Order in the matter of Axis Securities Limited"
+        },
+        {
+          "title": "Settlement Order in the matter of PL Capital Markets Private Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106259.html",
+          "published_at": "14 Dec, 2026 +0530",
+          "summary": "Settlement Order in the matter of PL Capital Markets Private Limited"
+        },
+        {
+          "title": "Final Order in respect of Oro Financial Consultants Private Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
+          "published_at": "11 Dec, 2026 +0530",
+          "summary": "Final Order in respect of Oro Financial Consultants Private Limited"
+        },
+        {
+          "title": "General Remittance Order against Secunderabad Healthcare Limited [Defaulter] PAN: AACCS8246B in the matter of Secunderabad Healthcare Limited under Recovery Certificate No. 7734 of 2024",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-secunderabad-healthcare-limited-defaulter-pan-aaccs8246b-in-the-matter-of-secunderabad-healthcare-limited-under-recovery-certificate-no-7734-of-2024_106242.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "General Remittance Order against Secunderabad Healthcare Limited [Defaulter] PAN: AACCS8246B in the matter of Secunderabad Healthcare Limited under Recovery Certificate No. 7734 of 2024"
+        },
+        {
+          "title": "General Remittance Order against Chennai Commodities [Defaulter] PAN: AGOPG2342M in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7470 of 2023",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-chennai-commodities-defaulter-pan-agopg2342m-in-the-matter-of-first-futures-and-stocks-private-limited-under-recovery-certificate-no-7470-of-2023_106240.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "General Remittance Order against Chennai Commodities [Defaulter] PAN: AGOPG2342M in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7470 of 2023"
+        },
+        {
+          "title": "General Remittance Order against First Futures and Stocks Private Limited [Defaulter] PAN: AABCF1127B in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7469 of 2023",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-first-futures-and-stocks-private-limited-defaulter-pan-aabcf1127b-in-the-matter-of-first-futures-and-stocks-private-limited-under-recovery-certificate-no-7469-of-2-_106238.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "General Remittance Order against First Futures and Stocks Private Limited [Defaulter] PAN: AABCF1127B in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7469 of 2023"
+        },
+        {
+          "title": "General Remittance Order against R Ravichandran [Defaulter] PAN: AHJPR6079C in the matter of Teledata Technology Solutions Limited under Recovery Certificate No. 6735 of 2023",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-r-ravichandran-defaulter-pan-ahjpr6079c-in-the-matter-of-teledata-technology-solutions-limited-under-recovery-certificate-no-6735-of-2023_106236.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "General Remittance Order against R Ravichandran [Defaulter] PAN: AHJPR6079C in the matter of Teledata Technology Solutions Limited under Recovery Certificate No. 6735 of 2023"
+        },
+        {
+          "title": "Notice of Demand issued under RC No. 9335 of 2026 drawn against- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9335-of-2026-drawn-against-shares-bazaar-private-limited-abecs9026n-defaulter-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106198.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "Notice of Demand issued under RC No. 9335 of 2026 drawn against- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst"
+        },
+        {
+          "title": "List of Properties of Pancard Clubs Limited group",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/list%20of%20properties%20of%20Pancard_p.pdf",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "List of Properties of Pancard Clubs Limited group"
+        },
+        {
+          "title": "Release Order dated December 10, 2026 issued under RC No. 9219 of 2026 drawn against Jitendra Surendra Gupta (PAN: AEJPG1171R) in the matter of Oriental Trimex Limited",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-10-2026-issued-under-rc-no-9219-of-2026-drawn-against-jitendra-surendra-gupta-pan-aejpg1171r-in-the-matter-of-oriental-trimex-limited_106187.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "Release Order dated December 10, 2026 issued under RC No. 9219 of 2026 drawn against Jitendra Surendra Gupta (PAN: AEJPG1171R) in the matter of Oriental Trimex Limited"
+        },
+        {
+          "title": "Completion of Recovery Certificate No. 9219 of 2026 issued against Jitendra Surendra Gupta (PAN – AEJPG1171R) in the matter of Oriental Trimex Limited",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9219-of-2026-issued-against-jitendra-surendra-gupta-pan-aejpg1171r-in-the-matter-of-oriental-trimex-limited_106185.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "Completion of Recovery Certificate No. 9219 of 2026 issued against Jitendra Surendra Gupta (PAN – AEJPG1171R) in the matter of Oriental Trimex Limited"
+        }
+      ],
+      "price_action": {
+        "date": "2026-12-15",
+        "open": 203.78,
+        "high": 203.78,
+        "low": 199.1,
+        "close": 201.17,
+        "prev_close": 202.83,
+        "change_pct": -0.82,
+        "gap_pct": 0.47,
+        "intraday_range_pct": 2.31,
+        "volume": 4066949,
+        "avg_volume_20d": 11529849,
+        "volume_ratio": 0.35,
+        "sparkline": [
+          170.48,
+          171.03,
+          173.29,
+          176.53,
+          174.41,
+          176.9,
+          173.19,
+          175.39,
+          173.6,
+          174.16,
+          177.81,
+          177.16,
+          183.66,
+          184.25,
+          184.12,
+          186.5,
+          186.1,
+          184.66,
+          196.23,
+          201.03,
+          197.08,
+          198.74,
+          198.64,
+          196.99,
+          198.58,
+          199.63,
+          202.65,
+          202.66,
+          202.83,
+          201.17
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "LEMONTREE",
+      "name": "Lemon Tree Hotels Limited",
+      "sector": "Hospitality",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "Press Release",
+          "category": null,
+          "more_info": "Lemon Tree Hotels Limited has informed the Exchange regarding a press release dated December 15, 2026, titled \"Signing of License Agreement for Lemon Tree Hotel, Chandrapur in Maharashtra.\"",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/LEMONTREE_15122026223446_Disclosure_Chandrapur__1_.pdf",
+          "attached_at": "15-Dec-2026 22:35:47",
+          "source": "NSE"
+        }
+      ],
+      "news": [
+        {
+          "title": "Lemon Tree Hotels Ltd signs new hotel at Chandrapur in Maharashtra | EquityBulls",
+          "source": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FRWhXVE80X29ZZjBBb19nR0pUa3dqd3p0d1F3VWdaOGUxOWVWeFdNVllpR3NpMzlqLXQw?oc=5",
+          "published_at": "2026-12-15T17:15:10+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FRWhXVE80X29ZZjBBb19nR0pUa3dqd3p0d1F3VWdaOGUxOWVWeFdNVllpR3NpMzlqLXQw?oc=5\" target=\"_blank\">Lemon Tree Hotels Ltd signs new hotel at Chandrapur in Maharashtra | EquityBulls</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Link</font>"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-15",
+        "open": 124.95,
+        "high": 124.95,
+        "low": 123.1,
+        "close": NaN,
+        "prev_close": 124.05,
+        "change_pct": NaN,
+        "gap_pct": 0.73,
+        "intraday_range_pct": 1.49,
+        "volume": 1227890,
+        "avg_volume_20d": 3589876,
+        "volume_ratio": 0.34,
+        "sparkline": [
+          112.87,
+          114.26,
+          115.57,
+          117.53,
+          117.39,
+          115.92,
+          115.1,
+          120.41,
+          121.96,
+          124.18,
+          123.31,
+          123.59,
+          124.83,
+          127.54,
+          127.63,
+          124.8,
+          123.35,
+          123.56,
+          125.44,
+          127.87,
+          126.62,
+          125.41,
+          124.04,
+          125.07,
+          123.43,
+          123.17,
+          123.58,
+          124.12,
+          124.05,
+          NaN
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "FINPIPE",
+      "name": "Finolex Industries Limited",
+      "sector": "Plastics / Pipes",
+      "notes": null,
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "date": "2026-12-15",
+        "open": 140.21,
+        "high": 141.07,
+        "low": 138.1,
+        "close": NaN,
+        "prev_close": 140.02,
+        "change_pct": NaN,
+        "gap_pct": 0.14,
+        "intraday_range_pct": 2.12,
+        "volume": 422803,
+        "avg_volume_20d": 365651,
+        "volume_ratio": 1.16,
+        "sparkline": [
+          140.84,
+          138.02,
+          143.95,
+          144.78,
+          141.95,
+          144.66,
+          149.79,
+          150.34,
+          148.8,
+          147.65,
+          148.56,
+          144.42,
+          145.12,
+          143.48,
+          141.56,
+          143.44,
+          145.46,
+          145.29,
+          142.76,
+          144.22,
+          143.06,
+          141.63,
+          140.82,
+          143.39,
+          142.92,
+          142.63,
+          140.93,
+          140.73,
+          140.02,
+          NaN
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "EBGNG",
+      "name": "GNG Electronics Limited",
+      "sector": "Electronics Refurbishing",
+      "notes": "Listed Jul-2025. NSE symbol is EBGNG (not GNG).",
+      "skip_catalysts": false,
+      "bse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "Action(s) initiated or orders passed",
+          "category": null,
+          "more_info": "GNG Electronics Limited has informed the Exchange about Action(s) initiated or orders passed",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/GNGNSE_15122026135147_Reg_30_Intimation.pdf",
+          "attached_at": "15-Dec-2026 13:52:24",
+          "source": "NSE"
+        }
+      ],
+      "news": [
+        {
+          "title": "GNG Electronics Share Price Fall Streak: Second Drop",
+          "source": "Univest",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMzByOF9YWlVtajNIdDFCT2h6bm9PUjl1ek9sbGZqSjBWS3lGRHJZTl9ta3paRGpiSFV1ZkJxTWIxM19RZU9BQl9SVW1OS1hvMGh3VlR1VEJudjBydDF4S2g2dUNRUXI0bW53UzY0bmxRT0NGNnNwRDBzekVGaGNLaWs5SjE?oc=5",
+          "published_at": "2026-12-15T08:56:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPMzByOF9YWlVtajNIdDFCT2h6bm9PUjl1ek9sbGZqSjBWS3lGRHJZTl9ta3paRGpiSFV1ZkJxTWIxM19RZU9BQl9SVW1OS1hvMGh3VlR1VEJudjBydDF4S2g2dUNRUXI0bW53UzY0bmxRT0NGNnNwRDBzekVGaGNLaWs5SjE?oc=5\" target=\"_blank\">GNG Electronics Share Price Fall Streak: Second Drop</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Univest</font>"
+        }
+      ],
+      "events": [],
+      "sebi_mentions": [
+        {
+          "title": "Notice of Demand Issued under RC No. 9338 of 2026 drawn against- Avadhut Dinkar Sathe (BCSPS7915K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9338-of-2026-drawn-against-avadhut-dinkar-sathe-bcsps7915k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106291.html",
+          "published_at": "15 Dec, 2026 +0530",
+          "summary": "Notice of Demand Issued under RC No. 9338 of 2026 drawn against- Avadhut Dinkar Sathe (BCSPS7915K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited"
+        },
+        {
+          "title": "Notice of Demand Issued under RC No. 9337 of 2026 drawn against- Avadhut Sathe Trading Academy Private Limited (AATCA1675K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9337-of-2026-drawn-against-avadhut-sathe-trading-academy-private-limited-aatca1675k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limite-_106289.html",
+          "published_at": "15 Dec, 2026 +0530",
+          "summary": "Notice of Demand Issued under RC No. 9337 of 2026 drawn against- Avadhut Sathe Trading Academy Private Limited (AATCA1675K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited"
+        },
+        {
+          "title": "Settlement Order in the matter of Axis Securities Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
+          "published_at": "14 Dec, 2026 +0530",
+          "summary": "Settlement Order in the matter of Axis Securities Limited"
+        },
+        {
+          "title": "Settlement Order in the matter of PL Capital Markets Private Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106259.html",
+          "published_at": "14 Dec, 2026 +0530",
+          "summary": "Settlement Order in the matter of PL Capital Markets Private Limited"
+        },
+        {
+          "title": "Final Order in respect of Oro Financial Consultants Private Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
+          "published_at": "11 Dec, 2026 +0530",
+          "summary": "Final Order in respect of Oro Financial Consultants Private Limited"
+        },
+        {
+          "title": "General Remittance Order against Secunderabad Healthcare Limited [Defaulter] PAN: AACCS8246B in the matter of Secunderabad Healthcare Limited under Recovery Certificate No. 7734 of 2024",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-secunderabad-healthcare-limited-defaulter-pan-aaccs8246b-in-the-matter-of-secunderabad-healthcare-limited-under-recovery-certificate-no-7734-of-2024_106242.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "General Remittance Order against Secunderabad Healthcare Limited [Defaulter] PAN: AACCS8246B in the matter of Secunderabad Healthcare Limited under Recovery Certificate No. 7734 of 2024"
+        },
+        {
+          "title": "General Remittance Order against Chennai Commodities [Defaulter] PAN: AGOPG2342M in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7470 of 2023",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-chennai-commodities-defaulter-pan-agopg2342m-in-the-matter-of-first-futures-and-stocks-private-limited-under-recovery-certificate-no-7470-of-2023_106240.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "General Remittance Order against Chennai Commodities [Defaulter] PAN: AGOPG2342M in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7470 of 2023"
+        },
+        {
+          "title": "General Remittance Order against First Futures and Stocks Private Limited [Defaulter] PAN: AABCF1127B in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7469 of 2023",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-first-futures-and-stocks-private-limited-defaulter-pan-aabcf1127b-in-the-matter-of-first-futures-and-stocks-private-limited-under-recovery-certificate-no-7469-of-2-_106238.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "General Remittance Order against First Futures and Stocks Private Limited [Defaulter] PAN: AABCF1127B in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7469 of 2023"
+        },
+        {
+          "title": "General Remittance Order against R Ravichandran [Defaulter] PAN: AHJPR6079C in the matter of Teledata Technology Solutions Limited under Recovery Certificate No. 6735 of 2023",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-r-ravichandran-defaulter-pan-ahjpr6079c-in-the-matter-of-teledata-technology-solutions-limited-under-recovery-certificate-no-6735-of-2023_106236.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "General Remittance Order against R Ravichandran [Defaulter] PAN: AHJPR6079C in the matter of Teledata Technology Solutions Limited under Recovery Certificate No. 6735 of 2023"
+        },
+        {
+          "title": "Notice of Demand issued under RC No. 9335 of 2026 drawn against- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9335-of-2026-drawn-against-shares-bazaar-private-limited-abecs9026n-defaulter-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106198.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "Notice of Demand issued under RC No. 9335 of 2026 drawn against- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst"
+        },
+        {
+          "title": "List of Properties of Pancard Clubs Limited group",
+          "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/list%20of%20properties%20of%20Pancard_p.pdf",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "List of Properties of Pancard Clubs Limited group"
+        },
+        {
+          "title": "Release Order dated December 10, 2026 issued under RC No. 9219 of 2026 drawn against Jitendra Surendra Gupta (PAN: AEJPG1171R) in the matter of Oriental Trimex Limited",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-10-2026-issued-under-rc-no-9219-of-2026-drawn-against-jitendra-surendra-gupta-pan-aejpg1171r-in-the-matter-of-oriental-trimex-limited_106187.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "Release Order dated December 10, 2026 issued under RC No. 9219 of 2026 drawn against Jitendra Surendra Gupta (PAN: AEJPG1171R) in the matter of Oriental Trimex Limited"
+        },
+        {
+          "title": "Completion of Recovery Certificate No. 9219 of 2026 issued against Jitendra Surendra Gupta (PAN – AEJPG1171R) in the matter of Oriental Trimex Limited",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9219-of-2026-issued-against-jitendra-surendra-gupta-pan-aejpg1171r-in-the-matter-of-oriental-trimex-limited_106185.html",
+          "published_at": "10 Dec, 2026 +0530",
+          "summary": "Completion of Recovery Certificate No. 9219 of 2026 issued against Jitendra Surendra Gupta (PAN – AEJPG1171R) in the matter of Oriental Trimex Limited"
+        }
+      ],
+      "price_action": {
+        "date": "2026-12-15",
+        "open": 446.0,
+        "high": 451.2,
+        "low": 418.0,
+        "close": 422.3,
+        "prev_close": 446.45,
+        "change_pct": -5.41,
+        "gap_pct": -0.1,
+        "intraday_range_pct": 7.44,
+        "volume": 802976,
+        "avg_volume_20d": 464666,
+        "volume_ratio": 1.73,
+        "sparkline": [
+          659.6,
+          687.2,
+          728.9,
+          729.55,
+          584.35,
+          551.2,
+          563.1,
+          571.85,
+          577.2,
+          553.9,
+          527.4,
+          517.2,
+          515.45,
+          470.35,
+          485.15,
+          490.85,
+          497.2,
+          521.35,
+          531.4,
+          519.1,
+          519.05,
+          524.65,
+          521.25,
+          514.25,
+          515.55,
+          502.65,
+          493.6,
+          480.8,
+          446.45,
+          422.3
+        ]
+      },
+      "analysis": {
+        "classification": "no_signal",
+        "primary_catalyst": null,
+        "analysis": "Automated analysis unavailable; review raw catalysts below.",
+        "confidence": "low",
+        "flags": []
+      }
+    },
+    {
+      "symbol": "SGBJUN31I",
+      "name": "Sovereign Gold Bond 2.50% June 2031 Series I",
+      "sector": "Sovereign Gold Bond",
+      "notes": "Tracks gold spot. No filings/earnings — price-only display.",
+      "skip_catalysts": true,
+      "bse_announcements": [],
+      "nse_announcements": [],
+      "news": [],
+      "events": [],
+      "sebi_mentions": [],
+      "price_action": {
+        "error": "insufficient_data"
+      },
+      "analysis": {
+        "classification": "price_only",
+        "primary_catalyst": null,
+        "analysis": "Price-tracking instrument (SGB/ETF). No catalyst correlation performed.",
+        "confidence": "high",
+        "flags": []
+      }
+    }
+  ]
+}
