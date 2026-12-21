@@ -1,7 +1,7 @@
 {
-  "report_date": "2026-12-18",
-  "trading_day": "2026-12-17",
-  "generated_at": "2026-12-18T09:00:56.560950+05:30",
+  "report_date": "2026-12-19",
+  "trading_day": "2026-12-18",
+  "generated_at": "2026-12-21T09:01:14.908561+05:30",
   "stocks": [
     {
       "symbol": "TMCV",
@@ -11,24 +11,45 @@
       "skip_catalysts": false,
       "bse_announcements": [],
       "nse_announcements": [],
-      "news": [],
+      "news": [
+        {
+          "title": "Tata Motors Share Price - Live NSE: TMCV Stock Price & Chart",
+          "source": "Upstox",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ac2Nnb09DcjJJTVp6OU1mREltZ1FHTThpb0dEbUdZSl95dHpvcXpFX3lCZ0RLZjNGUDd5M3BiQVA1SzNab1c2Y3JPbEtFbXpfOC1ncnUxRTdsc2laVURLQjRTSzFFS3R6VEE?oc=5",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1ac2Nnb09DcjJJTVp6OU1mREltZ1FHTThpb0dEbUdZSl95dHpvcXpFX3lCZ0RLZjNGUDd5M3BiQVA1SzNab1c2Y3JPbEtFbXpfOC1ncnUxRTdsc2laVURLQjRTSzFFS3R6VEE?oc=5\" target=\"_blank\">Tata Motors Share Price - Live NSE: TMCV Stock Price & Chart</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Upstox</font>"
+        },
+        {
+          "title": "Tata Motors Limited (TMCV.NS) Stock Price, News, Quote & History",
+          "source": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KcXhIWnZZekotYTE4N0dXQXhuNmRndHV2U1duVGtlbEVOR1J0VzFuYnBkeDE5U2VHajRCZHpxT3lNVklDc202VnZwdWFkU0J6dk9mMHV3?oc=5",
+          "published_at": "2026-12-18T09:59:57+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KcXhIWnZZekotYTE4N0dXQXhuNmRndHV2U1duVGtlbEVOR1J0VzFuYnBkeDE5U2VHajRCZHpxT3lNVklDc202VnZwdWFkU0J6dk9mMHV3?oc=5\" target=\"_blank\">Tata Motors Limited (TMCV.NS) Stock Price, News, Quote & History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo! Finance Canada</font>"
+        },
+        {
+          "title": "Tata Motors Limited (TMCV/INR) Earnings Date, Reports and Estimates",
+          "source": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GYnp3OW1Uam1BRGhQX01yT0QybWc0Mkx3a1VIbE1makV1aDFhOXFHMDdxMFpxTnRNdTZ0QUFMUEJ4TkJwLXl1VlhUemFYM1NFd1hROEFObExxRWhkdEI0?oc=5",
+          "published_at": "2026-12-19T07:06:42+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GYnp3OW1Uam1BRGhQX01yT0QybWc0Mkx3a1VIbE1makV1aDFhOXFHMDdxMFpxTnRNdTZ0QUFMUEJ4TkJwLXl1VlhUemFYM1NFd1hROEFObExxRWhkdEI0?oc=5\" target=\"_blank\">Tata Motors Limited (TMCV/INR) Earnings Date, Reports and Estimates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Traders Union</font>"
+        }
+      ],
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-17",
-        "open": 414.05,
-        "high": 422.65,
-        "low": 409.8,
-        "close": 419.65,
-        "prev_close": 413.8,
-        "change_pct": 1.41,
-        "gap_pct": 0.06,
-        "intraday_range_pct": 3.11,
-        "volume": 5068030,
-        "avg_volume_20d": 7313473,
-        "volume_ratio": 0.69,
+        "date": "2026-12-18",
+        "open": 421.1,
+        "high": 427.5,
+        "low": 417.15,
+        "close": 425.95,
+        "prev_close": 419.65,
+        "change_pct": 1.5,
+        "gap_pct": 0.35,
+        "intraday_range_pct": 2.47,
+        "volume": 6981356,
+        "avg_volume_20d": 7254850,
+        "volume_ratio": 0.96,
         "sparkline": [
-          402.8,
           429.05,
           425.5,
           436.65,
@@ -57,7 +78,8 @@
           413.0,
           410.3,
           413.8,
-          419.65
+          419.65,
+          425.95
         ]
       },
       "analysis": {
@@ -75,23 +97,21 @@
       "notes": "Post-demerger PV business (cars, EVs, JLR).",
       "skip_catalysts": false,
       "bse_announcements": [],
-      "nse_announcements": [
-        {
-          "headline": "Press Release",
-          "category": null,
-          "more_info": "Tata Motors Passenger Vehicles Limited has informed the Exchange regarding a press release dated December 17, 2026, titled \"Tata Motors Passenger Vehicles announces price increase across its Cars & SUVs from January 2027\".",
-          "pdf_url": "https://nsearchives.nseindia.in/corporate/TATAMOTORSSJS_17122026155446_NSEBSEPriceHike.pdf",
-          "attached_at": "17-Dec-2026 15:57:50",
-          "source": "NSE"
-        }
-      ],
+      "nse_announcements": [],
       "news": [
         {
-          "title": "TMPV Share Price, TMPV Stock Price, Tata Motors Passenger Vehicles Ltd. Stock Price, Share Price, Live BSE/NSE, Tata Motors Passenger Vehicles Ltd. Bids Offers. Buy/Sell Tata Motors Passenger Vehicles Ltd. news & tips, & F&O Quotes, NSE/BSE Forecas",
-          "source": "Moneycontrol.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONElITjVnYUxNRnFoWE1OSHVmVzY0MmpHbWN6RlN5RngwQTBTQkR6T3BVRk91M2tjaVhfUXZOTmFSdjVLQzNhSXkzQ3hjUmwzbUprajFDYW1idVNjekVPWFJEV0ZOWDAzMS04RF9NV1FObjJjRHU5bWh5bThuTExRdjFDR19oQVdrbHcyRzh3cTJjSzNVVmdSRVNCUUhOWkRYc2NJd3FzTzRFLWh6dGc?oc=5",
-          "published_at": "2026-12-17T16:54:21+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxONElITjVnYUxNRnFoWE1OSHVmVzY0MmpHbWN6RlN5RngwQTBTQkR6T3BVRk91M2tjaVhfUXZOTmFSdjVLQzNhSXkzQ3hjUmwzbUprajFDYW1idVNjekVPWFJEV0ZOWDAzMS04RF9NV1FObjJjRHU5bWh5bThuTExRdjFDR19oQVdrbHcyRzh3cTJjSzNVVmdSRVNCUUhOWkRYc2NJd3FzTzRFLWh6dGc?oc=5\" target=\"_blank\">TMPV Share Price, TMPV Stock Price, Tata Motors Passenger Vehicles Ltd. Stock Price, Share P"
+          "title": "Tata Motors Passenger Vehicles Ltd (TMPV) Financials: Income Statement, Balance Sheet and Cash Flow",
+          "source": "TechGraph",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5VU1lWm5ZX0h6YjdGUUI5YjBDUURqVVBlUXZYVkxjaUtkYV9PNGlKYnEtRXVUalZwYVVhN05Ec3hSMG51aEZ1aFVXRWlGdEQ4X3h5cEVSa1E1UzJick93VmVCV2pLdDk5YVVv?oc=5",
+          "published_at": "2026-12-20T09:55:02+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFB5VU1lWm5ZX0h6YjdGUUI5YjBDUURqVVBlUXZYVkxjaUtkYV9PNGlKYnEtRXVUalZwYVVhN05Ec3hSMG51aEZ1aFVXRWlGdEQ4X3h5cEVSa1E1UzJick93VmVCV2pLdDk5YVVv?oc=5\" target=\"_blank\">Tata Motors Passenger Vehicles Ltd (TMPV) Financials: Income Statement, Balance Sheet and Cash Flow</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechGraph</font>"
+        },
+        {
+          "title": "TMPV rises on planning to increase prices of passenger vehicle portfolio by up to Rs 35,000 from January",
+          "source": "Investment Guru India",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUndMS3VaX2d5Xy1rZlpUZG1jcXl6MlFGekFEdzBBd1dvTmlBNTNNTjNmNUpYUE4tS0gzWDEyU3JwcUVvNzQ1OWowTGtYVWNlMU8zU3hiVkFpWHhySUZ5LVlqU04yLUJNcXIzUldkaHVCYlZNSjVsM1kyYWFQMzZreDdPal9taVZOdUpEV0swSzVGUHVmYWt3WXozTG1xNGh2TjUyWE0zeTVQaXFOQU5QQ3AyUGw1TlZULVJtWGM5a1NZUl80c2dsQmtCcnY4bUlnTnZLTnpqckYyal8zcU80UnhmSGJkMDJn?oc=5",
+          "published_at": "2026-12-18T16:23:52+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUndMS3VaX2d5Xy1rZlpUZG1jcXl6MlFGekFEdzBBd1dvTmlBNTNNTjNmNUpYUE4tS0gzWDEyU3JwcUVvNzQ1OWowTGtYVWNlMU8zU3hiVkFpWHhySUZ5LVlqU04yLUJNcXIzUldkaHVCYlZNSjVsM1kyYWFQMzZreDdPal9taVZOdUpEV0swSzVGUHVmYWt3WXozTG1xNGh2TjUyWE0zeTVQaXFOQU5QQ3AyUGw1TlZULVJtWGM5a1NZUl80c2dsQmtCcnY4bUlnTnZLTnpqckYyal8zcU80UnhmSGJkMDJn?oc=5\" target=\"_blank\">TMPV rises on p"
         },
         {
           "title": "GIFT Nifty up 35 pts; IndiGo, OYO, Tata Steel, BSE, Atomberg, TMPV, Paytm among top stocks in focus",
@@ -101,44 +121,36 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaXBxTUVZSUFvcTJjZlR1VlktWEU3WS1keS1fNVZERGZLYXlGS1hBdmRHMDJISVhqTWh2U2pPbXpleXJtMnpUcWc2ZlRsX29XZkRzcmNiMTdxdkpKZmR2eVBkaEZmbmtkT1N2Y20ybFFia2VoQXBYb0xxaG1qZnlsOUl3LTA2TGMyQjNENnpRSmVBSTZhcTFLdno2MkdYMVhOSlBCOWo1SG1xMnk1UkdmQUZDUWxkT2pSLTJ6M0JwbVN5LTFyWThrYkJReFFWbU11TXpfZEItbElYbHJjZ0hUQWxFcFBZQnVmelFLRHRPOFd5RWw2R3oyZ3R4NGt3d9IBgwJBVV"
         },
         {
-          "title": "Tata Motors PV to hike car, SUV prices by up to Rs 35,000 from January 2027",
-          "source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUkFZa3BPZHptQzNUZG5UVGZzcElrRVVhenRDRGJfRkF1dHNsVGZldUtiSXdfYVd1UGZRVVVFaXphdVlaSXBCOEt2U3pLSW1STXkxQWNNQ0NVTzRDS01YS0l2Vkg1OVR1OGZRblpHR09nb0VobVdPLWZ0YU1iOFdPV1NPbVdfNHRvYVd0TnJVcHdCMlBJcXJBUmtYZEEtTThCRkI4RWYtTGRMT05RUV95Rkg2U2hhZ0pQbVdVM2paRmFNTXpMcEFmdXVSbEpqY2VTczJlNml4M0ZYLVoxdzl6eTQ5dl_SAeoBQVVfeXFMTTBXeHNrclVoZ3hYTzdrMERuZ1AwdmFoZ1lUSWZ2cGs5MlRINkdZSVFHNzlrNl96cmg2bG9pWjRkVWstSWhqMU5jUEhPSEZSVDYySmtJTGZWVzJobzhINUJ0eklMSlpVX0hMcUtvcEFLMTJQMF9NWWZCc0FkcFNVUVFhVkFNX3oyVlBWenRSMmw2WG4zakpHYlhOUzNsLThlM2pjd2lxUHZTdzhGUi1memJhRWtzN2ZDVlpZUlNTcVR6akpQQmR2TUZfR21rbnBKVGY3bl9CR1B6QThsR04taHpWWnhKVTBLMWpB?oc=5",
-          "published_at": "2026-12-17T10:43:00+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUkFZa3BPZHptQzNUZG5UVGZzcElrRVVhenRDRGJfRkF1dHNsVGZldUtiSXdfYVd1UGZRVVVFaXphdVlaSXBCOEt2U3pLSW1STXkxQWNNQ0NVTzRDS01YS0l2Vkg1OVR1OGZRblpHR09nb0VobVdPLWZ0YU1iOFdPV1NPbVdfNHRvYVd0TnJVcHdCMlBJcXJBUmtYZEEtTThCRkI4RWYtTGRMT05RUV95Rkg2U2hhZ0pQbVdVM2paRmFNTXpMcEFmdXVSbEpqY2VTczJlNml4M0ZYLVoxdzl6eTQ5dl_SAeoBQVVfeXFMTTBXeHNrclVoZ3hYTzdrMERuZ1Awdm"
+          "title": "Tata Motors turns to China for new premium EV brand Avinya",
+          "source": "electrive.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONGdTTTRnNWlHb2tuRDB4SlJhWi1HUzhVTkxTVDFvRmNUS1loRXU1a2Q1UGh6Rmg1ZERlNURXZlFxel94UmVNWWVIZlBVbWpSOHBTX2lDQldILVhGaWg2Q1ZpcGt4cTVqeGlkRXlMbmlJdjlqWFZlenBOX0U3QmliUV9FTjF3eld5d1V6R1ZiY0tDbnFHT1N5MEpibkE?oc=5",
+          "published_at": "2026-12-18T13:00:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxONGdTTTRnNWlHb2tuRDB4SlJhWi1HUzhVTkxTVDFvRmNUS1loRXU1a2Q1UGh6Rmg1ZERlNURXZlFxel94UmVNWWVIZlBVbWpSOHBTX2lDQldILVhGaWg2Q1ZpcGt4cTVqeGlkRXlMbmlJdjlqWFZlenBOX0U3QmliUV9FTjF3eld5d1V6R1ZiY0tDbnFHT1N5MEpibkE?oc=5\" target=\"_blank\">Tata Motors turns to China for new premium EV brand Avinya</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">electrive.com</font>"
         },
         {
-          "title": "Tata Motors signs ₹4,000-crore MoU with Gujarat government for new Sanand manufacturing unit",
-          "source": "SME Futures",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VaFA2Nnh5WmhuY3VZcVozZ0VscDFZU21LRDRTN1RiVXpteGMzbzlkY2FDcnNMRXNxXzg0RHp5UzMyUUczRVZaXzVLcjdyOTFtYjhqOWs1WXhLRkhWRjJfWkx2czhLY204MmhjYk5QZ0MxQzJKVkYwMXh5NA?oc=5",
-          "published_at": "2026-12-17T08:45:57+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1VaFA2Nnh5WmhuY3VZcVozZ0VscDFZU21LRDRTN1RiVXpteGMzbzlkY2FDcnNMRXNxXzg0RHp5UzMyUUczRVZaXzVLcjdyOTFtYjhqOWs1WXhLRkhWRjJfWkx2czhLY204MmhjYk5QZ0MxQzJKVkYwMXh5NA?oc=5\" target=\"_blank\">Tata Motors signs ₹4,000-crore MoU with Gujarat government for new Sanand manufacturing unit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SME Futures</font>"
-        },
-        {
-          "title": "Tata Motors Passenger Vehicles Limited (NSE:TMPV) Signs ₹4,000 Crore Sanand MoU",
+          "title": "Tata Motors Passenger Vehicles Limited (NSE:TMPV) Announces Price Increase of Up to ₹35,000",
           "source": "Kalkine India",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZTY3NjRSSi1vUVZ5cTNVMm5HdzZMNHVMelNqRU5VbTNBc1dWU3BGZUFiR2RPU3BFSjg5QmZfb3Z4Skx5aERTcWU1dUhoT2VWb3pNaGpwSVhvaE5MQnZNRWJXdzlubXBsNThMb0Fhb3JBZ3dZTkpJdVpJMFRDektLcnpxRkxOQ3Y3bVUwMXhWdHVocXNLVXd1Ykk0QmxMMHhtNjhISG5LUG5qdjZHTWU2emtPanlpWkxrRjdmdWFpODc1NFJ2bWhGbDM5bmFVQkdlT0pzSi1QRlZGbTVyX0lPdjluNA?oc=5",
-          "published_at": "2026-12-17T08:53:00+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZTY3NjRSSi1vUVZ5cTNVMm5HdzZMNHVMelNqRU5VbTNBc1dWU3BGZUFiR2RPU3BFSjg5QmZfb3Z4Skx5aERTcWU1dUhoT2VWb3pNaGpwSVhvaE5MQnZNRWJXdzlubXBsNThMb0Fhb3JBZ3dZTkpJdVpJMFRDektLcnpxRkxOQ3Y3bVUwMXhWdHVocXNLVXd1Ykk0QmxMMHhtNjhISG5LUG5qdjZHTWU2emtPanlpWkxrRjdmdWFpODc1NFJ2bWhGbDM5bmFVQkdlT0pzSi1QRlZGbTVyX0lPdjluNA?oc=5\" target=\"_blank\">Tata Motors Passenger"
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMEcwcTJTZVEtQUhIZTJOc1FKUzlWSldVQ19vUFZUTlpLRjlZWGt1RXZnV2pJeDJqbGNrZEYyYkJLVzZDWDdYSXFQUkRUbXoxYVB2blNrQ29UM25vbVprV1B6NDFsbFpfY01sdGkzQVAtVmxrUVpIUmNUVFZldWFWR19HVGN1ZS1MT0RKMERVN3A2M2sxNEhweldidjF1blRwU01CbWkyYl9ZbFZkN0NMcnp1SkVXdzlCczNBRXhQZGROWjRpSHU3aGcycTJ1Sm9waDNxVWoyOTZkY2N4aWdkUVdyMVI?oc=5",
+          "published_at": "2026-12-18T07:21:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMEcwcTJTZVEtQUhIZTJOc1FKUzlWSldVQ19vUFZUTlpLRjlZWGt1RXZnV2pJeDJqbGNrZEYyYkJLVzZDWDdYSXFQUkRUbXoxYVB2blNrQ29UM25vbVprV1B6NDFsbFpfY01sdGkzQVAtVmxrUVpIUmNUVFZldWFWR19HVGN1ZS1MT0RKMERVN3A2M2sxNEhweldidjF1blRwU01CbWkyYl9ZbFZkN0NMcnp1SkVXdzlCczNBRXhQZGROWjRpSHU3aGcycTJ1Sm9waDNxVWoyOTZkY2N4aWdkUVdyMVI?oc=5\" target=\"_blank\">Tata Motors Passenge"
         }
       ],
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-17",
-        "open": 259.8,
-        "high": 259.8,
-        "low": 252.7,
-        "close": 254.0,
-        "prev_close": 257.45,
-        "change_pct": -1.34,
-        "gap_pct": 0.91,
-        "intraday_range_pct": 2.76,
-        "volume": 8207064,
-        "avg_volume_20d": 11587931,
-        "volume_ratio": 0.71,
+        "date": "2026-12-18",
+        "open": 254.0,
+        "high": 257.1,
+        "low": 252.1,
+        "close": 257.1,
+        "prev_close": 254.0,
+        "change_pct": 1.22,
+        "gap_pct": 0.0,
+        "intraday_range_pct": 1.97,
+        "volume": 13094310,
+        "avg_volume_20d": 11301640,
+        "volume_ratio": 1.16,
         "sparkline": [
-          278.5,
           293.7,
           292.0,
           295.0,
@@ -167,7 +179,8 @@
           262.8,
           261.6,
           257.45,
-          254.0
+          254.0,
+          257.1
         ]
       },
       "analysis": {
@@ -187,50 +200,78 @@
       "bse_announcements": [],
       "nse_announcements": [
         {
-          "headline": "General Updates",
+          "headline": "Updates",
           "category": "Banks",
-          "more_info": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-          "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_17122026222228_NSEBSE_17122026.pdf",
-          "attached_at": "17-Dec-2026 22:23:24",
+          "more_info": "ICICI Bank Limited has informed the Exchange regarding ''Filing of  Semi-Annual Report with Director of Kanto Regional Finance Bureau.''.",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_18122026174851_NSEBSE_18122026.pdf",
+          "attached_at": "18-Dec-2026 17:52:51",
           "source": "NSE"
         },
         {
-          "headline": "General Updates",
+          "headline": "ESOP/ESOS/ESPS",
           "category": "Banks",
-          "more_info": "ICICI Bank Limited has informed the Exchange about disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations).",
-          "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_17122026153757_NSEBSE_17122026.pdf",
-          "attached_at": "17-Dec-2026 15:41:35",
+          "more_info": "ICICI Bank Limited has informed the Exchange regarding Allotment of 37510  Shares.",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_18122026105729_Lettertoexchange.pdf",
+          "attached_at": "18-Dec-2026 10:58:30",
           "source": "NSE"
         }
       ],
       "news": [
         {
-          "title": "Moody’s Ratings assigns first-time XG Issuer rating to ICICI Bank Limited",
+          "title": "ICICI Bank Limited (ICICIBANK.NS) stock price, news, quote and history",
+          "source": "Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EVVRSQlplSWZyOFo3czdOblYtX2JISDdXVDk0S3F6OVh4TnlTTEtHX3VmV0l3djlZb2JrZ0tMSXdmOWpBSWZPVzlSbGd6OGRRUllzeTJJZTNHTnNz?oc=5",
+          "published_at": "2026-12-18T14:17:09+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EVVRSQlplSWZyOFo3czdOblYtX2JISDdXVDk0S3F6OVh4TnlTTEtHX3VmV0l3djlZb2JrZ0tMSXdmOWpBSWZPVzlSbGd6OGRRUllzeTJJZTNHTnNz?oc=5\" target=\"_blank\">ICICI Bank Limited (ICICIBANK.NS) stock price, news, quote and history</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance Singapore</font>"
+        },
+        {
+          "title": "ICICI Bank Limited announced the approval for re-classification of Prudential Corporation Holdings Limited",
           "source": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdU85Rm11Si1NdDBpakY4bnQtVlV4eEFkVTJ3OUhTM0xGdDFpNjJXdDAzQU95NmdldDNYdWdpbE9XcHNLOU5PZUtRUmYxRDFpMUwzb2pfRkVQYTF5V1c2ejlTMURHMjF6al8tVmpTYzNETlFFckFyazNnYWtwbzlxd2pORDJKTXhYd2NjbWlOdGxYM1hXYXhmdnF3X1JvU21lWGJj?oc=5",
-          "published_at": "2026-12-17T21:39:00+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPdU85Rm11Si1NdDBpakY4bnQtVlV4eEFkVTJ3OUhTM0xGdDFpNjJXdDAzQU95NmdldDNYdWdpbE9XcHNLOU5PZUtRUmYxRDFpMUwzb2pfRkVQYTF5V1c2ejlTMURHMjF6al8tVmpTYzNETlFFckFyazNnYWtwbzlxd2pORDJKTXhYd2NjbWlOdGxYM1hXYXhmdnF3X1JvU21lWGJj?oc=5\" target=\"_blank\">Moody’s Ratings assigns first-time XG Issuer rating to ICICI Bank Limited</a>&nbsp;&nbsp;<font color=\"#6f6f"
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLUF3cHJkRUd6WFppUmlVLXZvT01Ua0I5YUN1elhGTlpVUVRiY19fUUpRSEwtX2hGM2NIbHFNaXMtWE90anZFR0d6aFVxcC1WZ1lxN0pjeFNhTFVPaVNtdlhtVW5MZXFNeF9kVVZPSGthZnkzLUxJZ2RxVzZxX0NTQXVzTE0tWHpTM1BXYmR6dFYybWIxNlV1SzI5d1R2azVMaFVOQWVjMC0tZ0hHaTJNWVh3aGRWdWRnSjdJ?oc=5",
+          "published_at": "2026-12-18T22:48:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLUF3cHJkRUd6WFppUmlVLXZvT01Ua0I5YUN1elhGTlpVUVRiY19fUUpRSEwtX2hGM2NIbHFNaXMtWE90anZFR0d6aFVxcC1WZ1lxN0pjeFNhTFVPaVNtdlhtVW5MZXFNeF9kVVZPSGthZnkzLUxJZ2RxVzZxX0NTQXVzTE0tWHpTM1BXYmR6dFYybWIxNlV1SzI5d1R2azVMaFVOQWVjMC0tZ0hHaTJNWVh3aGRWdWRnSjdJ?oc=5\" target=\"_blank\">ICICI Bank Limited announced the approval for re-classification of Prudenti"
         },
         {
-          "title": "ICICI Bank Ltd completes issue of USD 60 Mn Senior Unsecured Floating Rate Notes | EquityBulls",
-          "source": "Howl.Link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9fUHhxMTRhNmpXLU5tdDNuRWZwSXZReDBTSmp0R01HemtlM0xkYWFRd3pFVFYxc3RybzZn?oc=5",
-          "published_at": "2026-12-17T17:56:18+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE9fUHhxMTRhNmpXLU5tdDNuRWZwSXZReDBTSmp0R01HemtlM0xkYWFRd3pFVFYxc3RybzZn?oc=5\" target=\"_blank\">ICICI Bank Ltd completes issue of USD 60 Mn Senior Unsecured Floating Rate Notes | EquityBulls</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Link</font>"
+          "title": "Weekly Recap: ICICI Bank raises $60 million in debt and raises $3.55 billion via RBI window",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTjM3Um5MbE9kVkRESmpNdmRsdFlzNW02OVNuWWd3blg5eHFCZlZ5c3Z4WmJVeVVFVUVUVTk3eVg5V0tsTEhkZzMxX1BNS0ZWel9mZjNHUjhVeVlkOUVKejdTdlB2QlhreTg2UjViNldJVkZraW1LZUVYRnhPWk96bVVPc3BJN2lrVFltYTZNNWpKVkV4UnVvQmlDNnZha0JTUlBCeVNQLUgzckpJUGJSTnpqeXlzRThZVUdCbHJRUmdHWlRjWUpwSWpuclUtUTAxVl9Xcy1aRXlXeGpxWUdVNUJqWEg?oc=5",
+          "published_at": "2026-12-21T01:00:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTjM3Um5MbE9kVkRESmpNdmRsdFlzNW02OVNuWWd3blg5eHFCZlZ5c3Z4WmJVeVVFVUVUVTk3eVg5V0tsTEhkZzMxX1BNS0ZWel9mZjNHUjhVeVlkOUVKejdTdlB2QlhreTg2UjViNldJVkZraW1LZUVYRnhPWk96bVVPc3BJN2lrVFltYTZNNWpKVkV4UnVvQmlDNnZha0JTUlBCeVNQLUgzckpJUGJSTnpqeXlzRThZVUdCbHJRUmdHWlRjWUpwSWpuclUtUTAxVl9Xcy1aRXlXeGpxWUdVNUJqWEg?oc=5\" target=\"_blank\">Weekly Recap: ICICI "
         },
         {
-          "title": "IBN: Moody's assigns ICICI Bank a first-time Baa3.xg XG Issuer rating",
-          "source": "Quantisnow",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORVo2bDkwVkgzLTQ3ZU14UlliLXUzTXFSQnBDMTFfSHNzczZWUFVPeEJiWDc3Mk5XWFhMSlNHZ2ZpbU8xZTBxYnRfckd3MHA4LV9KblhMb1BqNDlSeHNBYXg5V3NOU0xjdllSR28ydmxvTW1Udk1JVDNXNlc5QmsyX19zWGRHeFNTX3Nr?oc=5",
-          "published_at": "2026-12-17T21:09:21+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxORVo2bDkwVkgzLTQ3ZU14UlliLXUzTXFSQnBDMTFfSHNzczZWUFVPeEJiWDc3Mk5XWFhMSlNHZ2ZpbU8xZTBxYnRfckd3MHA4LV9KblhMb1BqNDlSeHNBYXg5V3NOU0xjdllSR28ydmxvTW1Udk1JVDNXNlc5QmsyX19zWGRHeFNTX3Nr?oc=5\" target=\"_blank\">IBN: Moody's assigns ICICI Bank a first-time Baa3.xg XG Issuer rating</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantisnow</font>"
+          "title": "ICICIBANK Option Chain: Live NSE Option Chain Data, OI & Price",
+          "source": "Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONEYzUk9TSUNhTVVVRDBlZTdmWWJ3YkZHZVdrd2FCSlJKaEkzS3pRSm8yeFBoOGVOZ2dvUGFqQnB6ajVJNDNZTVpPQ1pDNW1ONWRQS1JVRFYyQmJDX2Y0b1c3VndfdkwtTEJDYnZTcTdwb1pRTkR6NWdfVHhsdEJ4ZWRrdDQ0RjM0SUY1VA?oc=5",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxONEYzUk9TSUNhTVVVRDBlZTdmWWJ3YkZHZVdrd2FCSlJKaEkzS3pRSm8yeFBoOGVOZ2dvUGFqQnB6ajVJNDNZTVpPQ1pDNW1ONWRQS1JVRFYyQmJDX2Y0b1c3VndfdkwtTEJDYnZTcTdwb1pRTkR6NWdfVHhsdEJ4ZWRrdDQ0RjM0SUY1VA?oc=5\" target=\"_blank\">ICICIBANK Option Chain: Live NSE Option Chain Data, OI & Price</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kotak Neo</font>"
         },
         {
-          "title": "ICICI Bank (NSE:ICICIBANK): IRDAI Approves Prudential's Reclassification Impacting ICICI Life Insurance",
-          "source": "Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUUNvdnhLWEpCUFdhd2d1S1BIU1hUdzBxTDRYbmpSTU1EbDhaNGlLYmxwc1ZSWjVsVXNlRHZpcW8zLTBOMFNRd1cxTDVobHc5d090akFhZEpGMDllLTNUWm1EN0otb3haZDNsaVowQTVKQ0lPOEktY3VPVWdyQk5BNTdieWg1MmpHWFoxVlVIWHpzdngwdUNPLVZyNXp3YWU5eGVWVUY0SGdFNEVxakZJMldZOWZzaXp2VDUyVTRjNVQyUXZKNjY2WFF0TWpTN1RWYjVhREV3MDFhSGdLRlE?oc=5",
-          "published_at": "2026-12-17T10:11:00+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUUNvdnhLWEpCUFdhd2d1S1BIU1hUdzBxTDRYbmpSTU1EbDhaNGlLYmxwc1ZSWjVsVXNlRHZpcW8zLTBOMFNRd1cxTDVobHc5d090akFhZEpGMDllLTNUWm1EN0otb3haZDNsaVowQTVKQ0lPOEktY3VPVWdyQk5BNTdieWg1MmpHWFoxVlVIWHpzdngwdUNPLVZyNXp3YWU5eGVWVUY0SGdFNEVxakZJMldZOWZzaXp2VDUyVTRjNVQyUXZKNjY2WFF0TWpTN1RWYjVhREV3MDFhSGdLRlE?oc=5\" target=\"_blank\">ICICI Bank (NSE:ICICIBANK): "
+          "title": "ICICI Bank Ltd Share Price Today,, ICICIBANK Share Price NSE, BSE",
+          "source": "Business Today",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNnU5b1E5Q3hTbEk3azd3T05ON0c2VW0zQWZPSXAtWkR5aHdoendpcFVkWi01dGFMZVEwSVZGX2FDejZIZy1Bd2pwYS1MZG9FQkdHVDVOLXgwVERjZ01qMUdFY05kVzJ1ckNybGh4eXRiX1FYeXA4cFlWVnF0cDN1VlVKcDY5QQ?oc=5",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNNnU5b1E5Q3hTbEk3azd3T05ON0c2VW0zQWZPSXAtWkR5aHdoendpcFVkWi01dGFMZVEwSVZGX2FDejZIZy1Bd2pwYS1MZG9FQkdHVDVOLXgwVERjZ01qMUdFY05kVzJ1ckNybGh4eXRiX1FYeXA4cFlWVnF0cDN1VlVKcDY5QQ?oc=5\" target=\"_blank\">ICICI Bank Ltd Share Price Today,, ICICIBANK Share Price NSE, BSE</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Today</font>"
+        },
+        {
+          "title": "ICICIBANK Indicators",
+          "source": "CoinGlass",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lcDVsaGJpd3ZrX1lQdS1ZYlZpZ211cy0zMG5lM2t6MTJMc2prSldCSWdqZC10Ym1kX0hYUjBEUXgtOW00ejN4M2dDSFpqbmNwbTZmRDJsUFBQaElhcC1WSjJDcUVuYU0t?oc=5",
+          "published_at": "2026-12-19T23:34:08+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lcDVsaGJpd3ZrX1lQdS1ZYlZpZ211cy0zMG5lM2t6MTJMc2prSldCSWdqZC10Ym1kX0hYUjBEUXgtOW00ejN4M2dDSFpqbmNwbTZmRDJsUFBQaElhcC1WSjJDcUVuYU0t?oc=5\" target=\"_blank\">ICICIBANK Indicators</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoinGlass</font>"
+        },
+        {
+          "title": "ICICI Bank Limited (IBN) Stock Price, News, Quote & History",
+          "source": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yYTd5anN5bjFIWTZrZU1LQmFCbHZ6MlNOeWl6SUwycGFLOVF2N0RldWNDd0tra1JyTHljSTAwdnl1cE9YY3lhN25nUGVtcnpf?oc=5",
+          "published_at": "2026-12-19T23:59:01+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yYTd5anN5bjFIWTZrZU1LQmFCbHZ6MlNOeWl6SUwycGFLOVF2N0RldWNDd0tra1JyTHljSTAwdnl1cE9YY3lhN25nUGVtcnpf?oc=5\" target=\"_blank\">ICICI Bank Limited (IBN) Stock Price, News, Quote & History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo! Finance Canada</font>"
+        },
+        {
+          "title": "ICICI BANK LIMITED (ICICIBANK-EQ.NS) Seasonal Returns Chart - Yahoo Finance",
+          "source": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yc3dQODd2cVpFUnlDWDctQWlBUWk2dXp3OWROUXExMUkyMm5NU2RHQ01yNHFVS3FMcjJxeHVwS3lWUFVPQU5BcXFQanJqMnloVE1LQUZ5UE9qMmU5NHdiamVxOFZuSjVFWkdtNTdNVjM?oc=5",
+          "published_at": "2026-12-19T04:40:40+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE8yc3dQODd2cVpFUnlDWDctQWlBUWk2dXp3OWROUXExMUkyMm5NU2RHQ01yNHFVS3FMcjJxeHVwS3lWUFVPQU5BcXFQanJqMnloVE1LQUZ5UE9qMmU5NHdiamVxOFZuSjVFWkdtNTdNVjM?oc=5\" target=\"_blank\">ICICI BANK LIMITED (ICICIBANK-EQ.NS) Seasonal Returns Chart - Yahoo Finance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo! Finance Canada</font>"
         }
       ],
       "events": [],
@@ -240,35 +281,22 @@
           "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15935-of-2026-dated-december-15-2026-against-manish-mishra-pan-amppm6823l-dipak-dwiwedi-pan-atdpd4055c-vivek-chauhan-pan-ahppc9620a-anku-_106326.html",
           "published_at": "15 Dec, 2026 +0530",
           "summary": "Notice of Attachment of Bank and Post Office Accounts 15935 of 2026 dated December 15, 2026 against Manish Mishra (PAN:AMPPM6823L), Dipak Dwiwedi (PAN:ATDPD4055C), Vivek Chauhan (PAN:AHPPC9620A), Ankur Sharma (PAN:BMIPS3640D) and Neetu Dwivedi (PAN:CTTPD8770N) [Defaulters], jointly and severally, in the matter of Investigation in the trading activities of certain entities in the scrip of Decillion Finance Limited: under Recovery Certificate No. 9316 of 2026."
-        },
-        {
-          "title": "Notice of Attachment of Bank and Post Office Accounts 15933 of 2026 dated December 15, 2026 against Meenu Sharma [Defaulter] (PAN: KXYPS9957R) in the matter of Unregistered Investment Advisory Services by Meenu Sharma, Proprietor of Commodity Pandit: under Recovery Certificate No. 9326 of 2026.",
-          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15933-of-2026-dated-december-15-2026-against-meenu-sharma-defaulter-pan-kxyps9957r-in-the-matter-of-unregistered-investment-advisory-service-_106324.html",
-          "published_at": "15 Dec, 2026 +0530",
-          "summary": "Notice of Attachment of Bank and Post Office Accounts 15933 of 2026 dated December 15, 2026 against Meenu Sharma [Defaulter] (PAN: KXYPS9957R) in the matter of Unregistered Investment Advisory Services by Meenu Sharma, Proprietor of Commodity Pandit: under Recovery Certificate No. 9326 of 2026."
-        },
-        {
-          "title": "Notice of Attachment of Bank and Post Office Accounts 15931 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery Certificate No. 9317 of 2026.",
-          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15931-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4055c-vi-_106322.html",
-          "published_at": "14 Dec, 2026 +0530",
-          "summary": "Notice of Attachment of Bank and Post Office Accounts 15931 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery Certifica"
         }
       ],
       "price_action": {
-        "date": "2026-12-17",
-        "open": 1638.9,
-        "high": 1665.0,
-        "low": 1630.1,
-        "close": 1659.5,
-        "prev_close": 1633.3,
-        "change_pct": 1.6,
-        "gap_pct": 0.34,
-        "intraday_range_pct": 2.14,
-        "volume": 13097586,
-        "avg_volume_20d": 13538227,
-        "volume_ratio": 0.97,
+        "date": "2026-12-18",
+        "open": 1659.5,
+        "high": 1659.5,
+        "low": 1636.3,
+        "close": 1636.3,
+        "prev_close": 1659.5,
+        "change_pct": -1.4,
+        "gap_pct": 0.0,
+        "intraday_range_pct": 1.4,
+        "volume": 8801057,
+        "avg_volume_20d": 13654200,
+        "volume_ratio": 0.64,
         "sparkline": [
-          1424.1,
           1500.0,
           1571.2,
           1589.0,
@@ -297,7 +325,8 @@
           1678.4,
           1667.5,
           1633.3,
-          1659.5
+          1659.5,
+          1636.3
         ]
       },
       "analysis": {
@@ -320,20 +349,19 @@
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-17",
-        "open": 611.0,
-        "high": 612.75,
-        "low": 598.75,
-        "close": 604.0,
-        "prev_close": 612.65,
-        "change_pct": -1.41,
-        "gap_pct": -0.27,
-        "intraday_range_pct": 2.29,
-        "volume": 2145935,
-        "avg_volume_20d": 3145411,
-        "volume_ratio": 0.68,
+        "date": "2026-12-18",
+        "open": 604.2,
+        "high": 606.0,
+        "low": 592.45,
+        "close": 596.7,
+        "prev_close": 604.0,
+        "change_pct": -1.21,
+        "gap_pct": 0.03,
+        "intraday_range_pct": 2.24,
+        "volume": 2301279,
+        "avg_volume_20d": 3146680,
+        "volume_ratio": 0.73,
         "sparkline": [
-          532.5,
           543.8,
           565.3,
           565.4,
@@ -362,7 +390,8 @@
           602.2,
           609.3,
           612.65,
-          604.0
+          604.0,
+          596.7
         ]
       },
       "analysis": {
@@ -380,7 +409,16 @@
       "notes": null,
       "skip_catalysts": false,
       "bse_announcements": [],
-      "nse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "Trading Plan under PIT",
+          "category": null,
+          "more_info": "Bandhan Bank Limited has informed the Exchange regarding Trading Plan pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/BANDHANBNK_18122026194126_SE_Non-implementation_of_Trading_Plans_sd.pdf",
+          "attached_at": "18-Dec-2026 19:43:20",
+          "source": "NSE"
+        }
+      ],
       "news": [],
       "events": [],
       "sebi_mentions": [
@@ -389,35 +427,22 @@
           "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15935-of-2026-dated-december-15-2026-against-manish-mishra-pan-amppm6823l-dipak-dwiwedi-pan-atdpd4055c-vivek-chauhan-pan-ahppc9620a-anku-_106326.html",
           "published_at": "15 Dec, 2026 +0530",
           "summary": "Notice of Attachment of Bank and Post Office Accounts 15935 of 2026 dated December 15, 2026 against Manish Mishra (PAN:AMPPM6823L), Dipak Dwiwedi (PAN:ATDPD4055C), Vivek Chauhan (PAN:AHPPC9620A), Ankur Sharma (PAN:BMIPS3640D) and Neetu Dwivedi (PAN:CTTPD8770N) [Defaulters], jointly and severally, in the matter of Investigation in the trading activities of certain entities in the scrip of Decillion Finance Limited: under Recovery Certificate No. 9316 of 2026."
-        },
-        {
-          "title": "Notice of Attachment of Bank and Post Office Accounts 15933 of 2026 dated December 15, 2026 against Meenu Sharma [Defaulter] (PAN: KXYPS9957R) in the matter of Unregistered Investment Advisory Services by Meenu Sharma, Proprietor of Commodity Pandit: under Recovery Certificate No. 9326 of 2026.",
-          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15933-of-2026-dated-december-15-2026-against-meenu-sharma-defaulter-pan-kxyps9957r-in-the-matter-of-unregistered-investment-advisory-service-_106324.html",
-          "published_at": "15 Dec, 2026 +0530",
-          "summary": "Notice of Attachment of Bank and Post Office Accounts 15933 of 2026 dated December 15, 2026 against Meenu Sharma [Defaulter] (PAN: KXYPS9957R) in the matter of Unregistered Investment Advisory Services by Meenu Sharma, Proprietor of Commodity Pandit: under Recovery Certificate No. 9326 of 2026."
-        },
-        {
-          "title": "Notice of Attachment of Bank and Post Office Accounts 15931 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery Certificate No. 9317 of 2026.",
-          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15931-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4055c-vi-_106322.html",
-          "published_at": "14 Dec, 2026 +0530",
-          "summary": "Notice of Attachment of Bank and Post Office Accounts 15931 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery Certifica"
         }
       ],
       "price_action": {
-        "date": "2026-12-17",
-        "open": 151.75,
-        "high": 153.45,
-        "low": 149.92,
-        "close": 152.65,
-        "prev_close": 151.06,
-        "change_pct": 1.05,
-        "gap_pct": 0.46,
-        "intraday_range_pct": 2.34,
-        "volume": 7514824,
-        "avg_volume_20d": 8568227,
-        "volume_ratio": 0.88,
+        "date": "2026-12-18",
+        "open": 153.54,
+        "high": 154.5,
+        "low": 150.86,
+        "close": 154.38,
+        "prev_close": 152.65,
+        "change_pct": 1.13,
+        "gap_pct": 0.58,
+        "intraday_range_pct": 2.38,
+        "volume": 6356305,
+        "avg_volume_20d": 8698621,
+        "volume_ratio": 0.73,
         "sparkline": [
-          157.86,
           161.75,
           165.0,
           168.6,
@@ -446,7 +471,8 @@
           157.71,
           154.6,
           151.06,
-          152.65
+          152.65,
+          154.38
         ]
       },
       "analysis": {
@@ -465,24 +491,38 @@
       "skip_catalysts": false,
       "bse_announcements": [],
       "nse_announcements": [],
-      "news": [],
+      "news": [
+        {
+          "title": "IDFC First Bank Share Price - Live NSE: IDFCFIRSTB Stock Price & Chart",
+          "source": "Upstox",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TY2xoOFhmaXRGMk92QlRZRkNPSkR4R01IaVozSmJsaHBkd0Z2ZHo5MHVYTkdKejZGWVJJRjhhU0dfZVhEUEtjdU0zaG1CS1BrR0h5X1JMNHljUFNXNnhPUzFvTkNzeUhDZ29tc0JEZw?oc=5",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5TY2xoOFhmaXRGMk92QlRZRkNPSkR4R01IaVozSmJsaHBkd0Z2ZHo5MHVYTkdKejZGWVJJRjhhU0dfZVhEUEtjdU0zaG1CS1BrR0h5X1JMNHljUFNXNnhPUzFvTkNzeUhDZ29tc0JEZw?oc=5\" target=\"_blank\">IDFC First Bank Share Price - Live NSE: IDFCFIRSTB Stock Price & Chart</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Upstox</font>"
+        },
+        {
+          "title": "NSE:IDFCFIRSTB Chartbild von ReviveTraders",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJSDVyWTY0THRic1ZXUlVuR0J0cjNOYTNlVHpNLWJBY1RZUXU0U3MwWHRUVDgtQ01zS2I1WjlBTUhIZEpHdTNVRGhMUlR1Q28?oc=5",
+          "published_at": "2026-12-18T11:27:53+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJSDVyWTY0THRic1ZXUlVuR0J0cjNOYTNlVHpNLWJBY1RZUXU0U3MwWHRUVDgtQ01zS2I1WjlBTUhIZEpHdTNVRGhMUlR1Q28?oc=5\" target=\"_blank\">NSE:IDFCFIRSTB Chartbild von ReviveTraders</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>"
+        }
+      ],
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-17",
-        "open": 80.35,
-        "high": 83.24,
-        "low": 80.05,
-        "close": 82.7,
-        "prev_close": 80.35,
-        "change_pct": 2.92,
-        "gap_pct": 0.0,
-        "intraday_range_pct": 3.97,
-        "volume": 22919455,
-        "avg_volume_20d": 25885518,
-        "volume_ratio": 0.89,
+        "date": "2026-12-18",
+        "open": 82.6,
+        "high": 82.68,
+        "low": 81.47,
+        "close": 81.47,
+        "prev_close": 82.7,
+        "change_pct": -1.49,
+        "gap_pct": -0.12,
+        "intraday_range_pct": 1.46,
+        "volume": 15680766,
+        "avg_volume_20d": 26162887,
+        "volume_ratio": 0.6,
         "sparkline": [
-          74.73,
           77.8,
           77.33,
           77.87,
@@ -511,7 +551,8 @@
           83.44,
           82.2,
           80.35,
-          82.7
+          82.7,
+          81.47
         ]
       },
       "analysis": {
@@ -531,72 +572,54 @@
       "bse_announcements": [],
       "nse_announcements": [
         {
-          "headline": "Committee Meeting Updates",
+          "headline": "General Updates",
           "category": null,
-          "more_info": "Capri Global Capital Limited has informed the exchange about Outcome of the QIP Committee Meeting held on December 17, 2026 - Allotment of Equity Shares",
-          "pdf_url": "https://nsearchives.nseindia.in/corporate/CGCL_17122026233626_SEIntimationforAllotmentClean.pdf",
-          "attached_at": "17-Dec-2026 23:42:54",
+          "more_info": "Capri Global Capital Limited has informed the Exchange about allotment of Equity shares against exercise of vested Employee Stock Options under ESOP Scheme of the Company",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/CGCL_18122026161921_CGCLESOPallotment.pdf",
+          "attached_at": "18-Dec-2026 16:19:36",
           "source": "NSE"
         },
         {
-          "headline": "Qualified Institutional Placement",
+          "headline": "Updates",
           "category": null,
-          "more_info": "Capri Global Capital Limited has informed the exchange about Outcome of the QIP Committee Meeting held on December 17, 2026 - Allotment of Equity Shares",
-          "pdf_url": "https://nsearchives.nseindia.in/corporate/CGCL_17122026233758_SEIntimationforAllotmentClean.pdf",
-          "attached_at": "17-Dec-2026 23:42:13",
-          "source": "NSE"
-        },
-        {
-          "headline": "Disclosure of material issue",
-          "category": null,
-          "more_info": "Capri Global Capital Limited has informed the exchange about Outcome of the QIP Committee Meeting held on December 17, 2026 - Allotment of Equity Shares",
-          "pdf_url": "https://nsearchives.nseindia.in/corporate/CGCL_17122026234049_SEIntimationforAllotmentClean.pdf",
-          "attached_at": "17-Dec-2026 23:41:04",
-          "source": "NSE"
-        },
-        {
-          "headline": "Disclosure of material issue",
-          "category": null,
-          "more_info": "Capri Global Capital Limited has informed regarding Disclosure of material issue - Issue Closure, Price Determination and PD Approval",
-          "pdf_url": "https://nsearchives.nseindia.in/corporate/CGCL_17122026222722_DhruvaSEIntimationforIssueClosingandPricing.pdf",
-          "attached_at": "17-Dec-2026 22:27:32",
-          "source": "NSE"
-        },
-        {
-          "headline": "Committee Meeting Updates",
-          "category": null,
-          "more_info": "Capri Global Capital Limited has informed the Exchange regarding Outcome of Committee Meeting held on December 17, 2026 - Issue Closure, Price Determination and PD Approval.",
-          "pdf_url": "https://nsearchives.nseindia.in/corporate/CGCL_17122026222346_DhruvaSEIntimationforIssueClosingandPricing.pdf",
-          "attached_at": "17-Dec-2026 22:23:54",
+          "more_info": "Capri Global Capital Limited has informed the Exchange regarding 'Redemption of Commercial Paper (BSE Listed)'.",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/CGCL_18122026131358_CP_Redemption_18122026.pdf",
+          "attached_at": "18-Dec-2026 13:14:08",
           "source": "NSE"
         }
       ],
       "news": [
         {
-          "title": "Capri Global Capital CGCL QIP Closure and Price December 2026",
+          "title": "Capri Global Capital Limited (CGCL.NS) options chain",
+          "source": "Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sbTJSZHUyakZLenUydmpwQmg1X1lvbzFuNGltRmpkWHQtZFQ3M0MwQ2lyM1pIVmxidHBjM09rTDc5eTVXdjQ1azRTeHA3ZFBVd0FaMEVLVl9UMTAtSWpPRjM5a1RFQkJqb3NxMGpR?oc=5",
+          "published_at": "2026-12-18T10:00:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1sbTJSZHUyakZLenUydmpwQmg1X1lvbzFuNGltRmpkWHQtZFQ3M0MwQ2lyM1pIVmxidHBjM09rTDc5eTVXdjQ1azRTeHA3ZFBVd0FaMEVLVl9UMTAtSWpPRjM5a1RFQkJqb3NxMGpR?oc=5\" target=\"_blank\">Capri Global Capital Limited (CGCL.NS) options chain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance Singapore</font>"
+        },
+        {
+          "title": "Capri Global Capital CGCL Commercial Paper Redeemed Dec 2026",
           "source": "Kalkine India",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTWZULW9mQUs3YU9scXU0MDI2d2lyWVlWS1FnRUJET0dYNlRSb2p6VVFWcGdmcjVLUkJZY3lFLUo5dm05N1hVdjZsRHZWOEgxbHY3UkYyN21RcWFqajV1U1ZIaGVfSzcxYWxMWldTZGh0WUMyekVCRm1YM2JMQTJHUWNrTTNfWHVfQXc5MDNZWVNqM1gyLXRNZDl1aHB4WnJoVXBiSDRtVHYteGhrV2hEZ1c0cG9nRk12bS1qeU1CQnlfb05CdmVQTWRB?oc=5",
-          "published_at": "2026-12-17T16:53:00+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOTWZULW9mQUs3YU9scXU0MDI2d2lyWVlWS1FnRUJET0dYNlRSb2p6VVFWcGdmcjVLUkJZY3lFLUo5dm05N1hVdjZsRHZWOEgxbHY3UkYyN21RcWFqajV1U1ZIaGVfSzcxYWxMWldTZGh0WUMyekVCRm1YM2JMQTJHUWNrTTNfWHVfQXc5MDNZWVNqM1gyLXRNZDl1aHB4WnJoVXBiSDRtVHYteGhrV2hEZ1c0cG9nRk12bS1qeU1CQnlfb05CdmVQTWRB?oc=5\" target=\"_blank\">Capri Global Capital CGCL QIP Closure and Price Decembe"
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWENnOFkxTS1VVzJkTlgxamVscUVFSGxmZVBnVE1jUk1NMTY3X09UcWY3dzV3dVN3UzhWbGlPT280c1p4U1BNeHA2QTZYUzBFZVVGc3RaZjhTb0FtRlphdUpNZzBfN0NWTDg5dExxd3V6NnNKWGFTeTlJUzRDQThiVzJlRWlpb240a19hd3Q5Qk5CUmpHdzlIbk9CNDB4Mm1fRllRMV9Bd0JqVmtLTldKNHd3T3NXTE9FQ2ZEYjFxcWNBaDY5bGNSbkJsaw?oc=5",
+          "published_at": "2026-12-18T07:44:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNWENnOFkxTS1VVzJkTlgxamVscUVFSGxmZVBnVE1jUk1NMTY3X09UcWY3dzV3dVN3UzhWbGlPT280c1p4U1BNeHA2QTZYUzBFZVVGc3RaZjhTb0FtRlphdUpNZzBfN0NWTDg5dExxd3V6NnNKWGFTeTlJUzRDQThiVzJlRWlpb240a19hd3Q5Qk5CUmpHdzlIbk9CNDB4Mm1fRllRMV9Bd0JqVmtLTldKNHd3T3NXTE9FQ2ZEYjFxcWNBaDY5bGNSbkJsaw?oc=5\" target=\"_blank\">Capri Global Capital CGCL Commercial Paper Redeemed D"
         }
       ],
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-17",
-        "open": 245.0,
-        "high": 247.0,
-        "low": 243.74,
-        "close": NaN,
-        "prev_close": 246.96,
-        "change_pct": NaN,
-        "gap_pct": -0.79,
-        "intraday_range_pct": 1.32,
-        "volume": 4995950,
-        "avg_volume_20d": 6455188,
-        "volume_ratio": 0.77,
+        "date": "2026-12-18",
+        "open": 245.65,
+        "high": 261.65,
+        "low": 245.17,
+        "close": 257.74,
+        "prev_close": 245.09,
+        "change_pct": 5.16,
+        "gap_pct": 0.23,
+        "intraday_range_pct": 6.72,
+        "volume": 10267460,
+        "avg_volume_20d": 6483192,
+        "volume_ratio": 1.58,
         "sparkline": [
-          240.1,
           243.79,
           239.71,
           245.23,
@@ -625,7 +648,8 @@
           251.19,
           251.84,
           246.96,
-          NaN
+          245.09,
+          257.74
         ]
       },
       "analysis": {
@@ -644,24 +668,52 @@
       "skip_catalysts": false,
       "bse_announcements": [],
       "nse_announcements": [],
-      "news": [],
+      "news": [
+        {
+          "title": "The Tata Power Company Limited (TATAPOWER.NS) Stock Price, News, Quote & History",
+          "source": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VVEh1dVI3ZFFybWEwd2drdUFsUWxtRjF2ZEZ3TzE3X040LTlkdTAyeEdvaG9PcGFKZHhtWVVwOVg1bVRvQWFlUGxTMk1hTzkzNmd4Mkd0VG0xSXpj?oc=5",
+          "published_at": "2026-12-18T10:09:20+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VVEh1dVI3ZFFybWEwd2drdUFsUWxtRjF2ZEZ3TzE3X040LTlkdTAyeEdvaG9PcGFKZHhtWVVwOVg1bVRvQWFlUGxTMk1hTzkzNmd4Mkd0VG0xSXpj?oc=5\" target=\"_blank\">The Tata Power Company Limited (TATAPOWER.NS) Stock Price, News, Quote & History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo! Finance Canada</font>"
+        },
+        {
+          "title": "Tata Power Share Price - Live NSE: TATAPOWER Stock Price & Chart",
+          "source": "Upstox",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UVUN0OGR1YVBaQW9KZGJRS25XcElwWU01Z3lqRUdOM2ZlOUx2d3RONV9NRW9GN2RWaWQyRktSdlBtSzgySUdFNDlUelQ4UUJmUjZzSGpObTNjeVVnUDZSSjJBVEtnVzg?oc=5",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UVUN0OGR1YVBaQW9KZGJRS25XcElwWU01Z3lqRUdOM2ZlOUx2d3RONV9NRW9GN2RWaWQyRktSdlBtSzgySUdFNDlUelQ4UUJmUjZzSGpObTNjeVVnUDZSSjJBVEtnVzg?oc=5\" target=\"_blank\">Tata Power Share Price - Live NSE: TATAPOWER Stock Price & Chart</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Upstox</font>"
+        },
+        {
+          "title": "Homepage City Banner",
+          "source": "Tata Power",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYQWlHZXJnZzZXRmN0Tk0zazJCVjBLVzF0dDlKNk9ya2J2amNVWW8yc1d6c185cVBHZ053QU1DVTVvQmhtX21kcmVXU3hOem8ydktvMkw4emozVzMyaW9JS0tKZEJ6Smh4a2xsRzUzOFoyREdRM1E?oc=5",
+          "published_at": "2026-12-18T11:26:57+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBYQWlHZXJnZzZXRmN0Tk0zazJCVjBLVzF0dDlKNk9ya2J2amNVWW8yc1d6c185cVBHZ053QU1DVTVvQmhtX21kcmVXU3hOem8ydktvMkw4emozVzMyaW9JS0tKZEJ6Smh4a2xsRzUzOFoyREdRM1E?oc=5\" target=\"_blank\">Homepage City Banner</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tata Power</font>"
+        },
+        {
+          "title": "Tata Power Share Price near yearly low on weak momentum",
+          "source": "Univest",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRV9SSUtEYzlfU0xmNHlKcWhnOU95Q2YzdVdGa3FNRUdYODlEakF5ZjB4OGFSeEZ5NW1UZGNaVGRQS0VMc2tMNEY1ckxhMkxHNEdNR09FY3MwRkFPNjF1TEJNc2xPSTV5dlM4VWxsYUxSX1lmQmV2Q2VGRlFXaFBVcC12VVV0NXZxbDVDTS1EU1ZLX1ZkVEE?oc=5",
+          "published_at": "2026-12-18T11:57:12+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPRV9SSUtEYzlfU0xmNHlKcWhnOU95Q2YzdVdGa3FNRUdYODlEakF5ZjB4OGFSeEZ5NW1UZGNaVGRQS0VMc2tMNEY1ckxhMkxHNEdNR09FY3MwRkFPNjF1TEJNc2xPSTV5dlM4VWxsYUxSX1lmQmV2Q2VGRlFXaFBVcC12VVV0NXZxbDVDTS1EU1ZLX1ZkVEE?oc=5\" target=\"_blank\">Tata Power Share Price near yearly low on weak momentum</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Univest</font>"
+        }
+      ],
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-17",
-        "open": 325.0,
-        "high": 327.2,
-        "low": 322.1,
-        "close": 327.0,
-        "prev_close": 325.05,
-        "change_pct": 0.6,
-        "gap_pct": -0.02,
-        "intraday_range_pct": 1.57,
-        "volume": 3331664,
-        "avg_volume_20d": 6725102,
-        "volume_ratio": 0.5,
+        "date": "2026-12-18",
+        "open": 327.0,
+        "high": 327.55,
+        "low": 322.8,
+        "close": 322.95,
+        "prev_close": 327.0,
+        "change_pct": -1.24,
+        "gap_pct": 0.0,
+        "intraday_range_pct": 1.45,
+        "volume": 6077268,
+        "avg_volume_20d": 6545923,
+        "volume_ratio": 0.93,
         "sparkline": [
-          360.0,
           364.55,
           352.5,
           360.0,
@@ -690,7 +742,8 @@
           328.5,
           324.8,
           325.05,
-          327.0
+          327.0,
+          322.95
         ]
       },
       "analysis": {
@@ -711,37 +764,78 @@
       "nse_announcements": [],
       "news": [
         {
-          "title": "Suzlon (NSEI:SUZLON) Stock May Be Undervalued On Earnings Power",
-          "source": "Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZ3ZYUGdvWm9zSzBHNjdGb29uemhOUFVBcG1uWTg3cjFVSE1FYmx4Mzg1a0FzeEpubGVGNXNiNFJPQVc3TUxEVWFvX1NfUDRkVDdyWloxNUhCTVc5UXRZYVdBYTdJdGxscEJwOGYwWE5QTWN2bXFpYUZMcDFvV3ZiMjdhVnpXQ1hBNUlmRE11dV9MNHZzYmJZME0wVFVFZDFCNEowTjZlb3l3Z0lqN2NWcTZDVEkwek1sOEJhSEVuRmtaOTR2M091aW5yVGUzRXhUbnIxT1owUTMzX3fSAeABQVVfeXFMT2ZfZ0hwd2xfaHJjUElPV2pLSC13c0JiQklQX2ZOLW5Da2pGVXdaN1VsOHpIVHJSVjZHUG01Y0xmcl9UbDJfSHZ6SE53YUZkM2JGc1d6Wk1yb0Joekx2MG50dzMtM0hySkZRQndlUENjY21DUS0tQzY1VmtvMVdsMy15R29VNWhaWkZNRG94RUZiV3czYnNvNjVUMzI3OFp3S1hNUnhvM3Vnc1ZvaXcxTklRNE9GZE4zTmhqWVctZUVxTkFENnBrYkV2cG1ReXVTZWE4T0lzbGx4ZEhFNVV6czU?oc=5",
-          "published_at": "2026-12-17T04:22:31+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZ3ZYUGdvWm9zSzBHNjdGb29uemhOUFVBcG1uWTg3cjFVSE1FYmx4Mzg1a0FzeEpubGVGNXNiNFJPQVc3TUxEVWFvX1NfUDRkVDdyWloxNUhCTVc5UXRZYVdBYTdJdGxscEJwOGYwWE5QTWN2bXFpYUZMcDFvV3ZiMjdhVnpXQ1hBNUlmRE11dV9MNHZzYmJZME0wVFVFZDFCNEowTjZlb3l3Z0lqN2NWcTZDVEkwek1sOEJhSEVuRmtaOTR2M091aW5yVGUzRXhUbnIxT1owUTMzX3fSAeABQVVfeXFMT2ZfZ0hwd2xfaHJjUElPV2pLSC13c0JiQklQX2ZOLW"
+          "title": "Suzlon S144 sales cross 10 GW after Ayana Renewable Power order",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUk0YlhxZ2ZmREZ1b19keXJ1WER1SEo0ZGVVSTlQcjRTU2tiOTVGY2g5V19kcHlZc3RRalhtLUxTMUNQMTJXMkdvWmRkTEZVT0NHNWZYcG1HZDJ4WEJEM1h4NmE5d25jd0txSUd2UXBLOWVnSlJuYndPRDgwZXNHdHhmWnZ0UXBOU04zSmo5dFRMUVZXd3FxTW1xNDJoTkx3MGFWXzNabENwNFBjMXlnQkJvQUpWTFU1NFVPTXlmTkM?oc=5",
+          "published_at": "2026-12-19T05:06:17+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUk0YlhxZ2ZmREZ1b19keXJ1WER1SEo0ZGVVSTlQcjRTU2tiOTVGY2g5V19kcHlZc3RRalhtLUxTMUNQMTJXMkdvWmRkTEZVT0NHNWZYcG1HZDJ4WEJEM1h4NmE5d25jd0txSUd2UXBLOWVnSlJuYndPRDgwZXNHdHhmWnZ0UXBOU04zSmo5dFRMUVZXd3FxTW1xNDJoTkx3MGFWXzNabENwNFBjMXlnQkJvQUpWTFU1NFVPTXlmTkM?oc=5\" target=\"_blank\">Suzlon S144 sales cross 10 GW after Ayana Renewable Power order</a>&"
         },
         {
-          "title": "Suzlon vs KPI Green Share: Returns, P/E, Debt and Q2 FY27 Results",
-          "source": "Univest",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUenZQUEhtOFF3cnNVX0hJai1FX1k1d01uaHJSOXdvYzFaMFVqNFZQYkF0LVRmb2h2dkk2bWhJS0kyeDFRX0RLRnBpLXJNY1ZTWFJ6XzdUc1hvMEJOTGt1cnhQUENqeFpXLXZ2M3R3?oc=5",
-          "published_at": "2026-12-17T05:17:00+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBUenZQUEhtOFF3cnNVX0hJai1FX1k1d01uaHJSOXdvYzFaMFVqNFZQYkF0LVRmb2h2dkk2bWhJS0kyeDFRX0RLRnBpLXJNY1ZTWFJ6XzdUc1hvMEJOTGt1cnhQUENqeFpXLXZ2M3R3?oc=5\" target=\"_blank\">Suzlon vs KPI Green Share: Returns, P/E, Debt and Q2 FY27 Results</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Univest</font>"
+          "title": "Suzlon Energy: Consensus price targets signal up to 52% upside; here's what analysts expect",
+          "source": "Business Today",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMmhBSEItb19Ka1Fsa19QS0tVQnBRbHFKQVd1d1JlMVlJN0JFcWtJeTVxZDZnVG5Ha1hMT0E2VGQ4aTZZSlEteGxvMjBXV2JsR3YtZXI4cHd4R3pTb1QzZXNGRC1TdW8zT2Y3dmFJem4tamtTdjc2Y2YwckRJNE52SUc5VW9kb1JLcEZOaVFud1JjUjRnc1FBeS1fT05XankwaDZMVmp1QVVyOG9zQ0RORzhsOTFqUjIzTWV4Y1FsOFZXZktUUFBYQ2tXUk1VRFFxUXlnQ09Wd0FSTTdkLXRv0gHkAUFVX3lxTFB6RXhHRGJOWHJXSnNNOFZxVlBGcDdRMk9veWtoaElpLXZKZWhNOE9HWmhXUDl3WjN4UWpOU0tNLVBoUmliUW03YzNwT0JUVTFNS1RtZXhaVnYwelVpVHRrTmYzbGsxbE45TG9MSjM5Q20tWUU4TVBqTXlhM2VYUHNkakE0WFhKNXg2UlFJd2lRRVBRbUI1bW5EYXhzaXpKZ0dzbWNzZFZsak9NOEtidk1ZVzU2em9QejlKMFlzd0tSRkY0WS1CMy1xWDU3dFlFaXBIZFJlZUh4Q295Y3p1RGVid19ObA?oc=5",
+          "published_at": "2026-12-19T04:30:10+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMmhBSEItb19Ka1Fsa19QS0tVQnBRbHFKQVd1d1JlMVlJN0JFcWtJeTVxZDZnVG5Ha1hMT0E2VGQ4aTZZSlEteGxvMjBXV2JsR3YtZXI4cHd4R3pTb1QzZXNGRC1TdW8zT2Y3dmFJem4tamtTdjc2Y2YwckRJNE52SUc5VW9kb1JLcEZOaVFud1JjUjRnc1FBeS1fT05XankwaDZMVmp1QVVyOG9zQ0RORzhsOTFqUjIzTWV4Y1FsOFZXZktUUFBYQ2tXUk1VRFFxUXlnQ09Wd0FSTTdkLXRv0gHkAUFVX3lxTFB6RXhHRGJOWHJXSnNNOFZxVlBGcDdRMk9veW"
+        },
+        {
+          "title": "Tech Query: Suzlon Energy, Aarti Drugs, Popular Vehicles and Services Limited (PVSL), Ellenbarrie Industrial Gases — What is the outlook? Where are these stocks headed?",
+          "source": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOcThiNHZxX19FdlN5V3UtQ2NMbVVHMWdpQkp6dmt1YkFDZlBQNExsZFRxNDlyUlNzY01PNzR4c1hhdXppcW5VZzd0cmk3Nzl4ZzM1dDdzRWRyNHdLclNaU1hEMlliOVloMnFBUnBqMWFySUdLcHBGYlpRVHJrQ3RMdENkSC14UEhNVG5UZHB3TnB4ZmZSOUhfTlZHRW55OEQ2aEhIRWl0SVlGM1Z4NFZ4blVUY3ZhTlI5LUl6VnlEMUt4V3RnZ2k5Tm40bG9PSDlabWRYeDVJamNMY3F1MWUtaEVWNmIteDNMdE1BaVdTZEwyODdFLWNxRUxmSDk1WFEyaDlYcHkyOUd0YUZhbjNLbTNwd1NobVJHc3hfVm9zTUF2bl9Fb1gtb1h1S2NVc2hHZVdGUFBMTkVLanBvbTVQQTd1dVBGSHhjT0poSTVPREZHeElFVl85R2puRjZlRlgwSWfSAegCQVVfeXFMUDRsa1JzWllhS0ZOWWFXMTV0QV9DVlBzSmp3aDlKdGJZaU1EV3BFRGFseVI1T2I4eVhvTlZRVDlSR29BMG9Cbm5WWHZmbXhBM1pfUnVNZFFqYUNuT19zb2hEVUdIYjM3TGtXQVg1NEs2aXZhQUYta0FveTlNUHdmLVduNmZWSFpGMWVOazgyc2xPT2FGczhNcmpwZFEyVk9rRThZZldrRWl3b0VRdGFwZUFzLTFiNEhsZlNab0EtMm90b0lmZ1BTRHo0ODNYSThtVGRQWXMxZGRRXzNIa21QWVVhU0RxZFZYTy0zcFpVSW94TVhIZU1fcm44OFJMWUI4QmFReUZUdkdxSGhaR3NLUTJKMDM0NTFwaEJxNGJJT092alFITWFoUi1GMTNCdUtXLWxzLTZ2NmxFT09jeTVPT2dJdlVXNGQ2Vm5mVzhaU2ZsQ1VPZ0xzQklMb1RNWjNzaFVmY2ZTZG10?oc=5",
+          "published_at": "2026-12-19T13:06:30+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gJBVV95cUxOcThiNHZxX19FdlN5V3UtQ2NMbVVHMWdpQkp6dmt1YkFDZlBQNExsZFRxNDlyUlNzY01PNzR4c1hhdXppcW5VZzd0cmk3Nzl4ZzM1dDdzRWRyNHdLclNaU1hEMlliOVloMnFBUnBqMWFySUdLcHBGYlpRVHJrQ3RMdENkSC14UEhNVG5UZHB3TnB4ZmZSOUhfTlZHRW55OEQ2aEhIRWl0SVlGM1Z4NFZ4blVUY3ZhTlI5LUl6VnlEMUt4V3RnZ2k5Tm40bG9PSDlabWRYeDVJamNMY3F1MWUtaEVWNmIteDNMdE1BaVdTZEwyODdFLWNxRUxmSDk1WFEyaDlYcH"
+        },
+        {
+          "title": "Hindalco, FIAT India, Suzlon Energy Among Top Honorees at Frost & Sullivan's 2026 India Manufacturing Excellence Awards and Sustainability 4.0 Awards",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ2hDYndteDR3WXBoYkQ5NjhqLWR0d3ltbnBTbEI1VFNqbmltTVhLOEt6b0VtaEYzX3IxOHIxeEZqWkNIeERJMHVPUk5qZFROX1hlT3NNUWpwRjBrem9jRDZZcVFpcWV5cF9PX3BDTE1xZzluTXFWQWxGU2JBUmdvR3RaT3IwRjhSd3cwLVZIeTJLaHZzY2NYam9R?oc=5",
+          "published_at": "2026-12-18T15:45:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ2hDYndteDR3WXBoYkQ5NjhqLWR0d3ltbnBTbEI1VFNqbmltTVhLOEt6b0VtaEYzX3IxOHIxeEZqWkNIeERJMHVPUk5qZFROX1hlT3NNUWpwRjBrem9jRDZZcVFpcWV5cF9PX3BDTE1xZzluTXFWQWxGU2JBUmdvR3RaT3IwRjhSd3cwLVZIeTJLaHZzY2NYam9R?oc=5\" target=\"_blank\">Hindalco, FIAT India, Suzlon Energy Among Top Honorees at Frost & Sullivan's 2026 India Manufacturing Excellence Awards"
+        },
+        {
+          "title": "Buy, Sell Or Hold: SAIL, Suzlon, HDFC Life, Tech Mahindra, MRF And Bharat Dynamics — Ask Profit",
+          "source": "NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbVBtenhLT3JDNXRhSm1WMVJ1VmRPQXpEQjNoUW5GbmtQbDBkV3ZFWGhYSjFBWnhnd2l2Sk5RcExTWE16UzNHYldzaU4tcmRCNzBFaTlqYmZpeHBKTlNOV3lKem1aaEszdkdRT0NhQ1kxekhRc3NoSVRCQm1TN2JwSlFQM0RMZWI0NnFtQnAyclBnTTQ3SE9sWUpHZlZuX2FfUFNZcEMzcjAxXzBhZ3VTZ3F6TWd0czRGbV9CeXlyQ3VMSTVoalhqX3NRVdIB0wFBVV95cUxNcG9aLTZaOGVBamVPUjJWcUJETDVXR25VZklZaS1IWDdOeHVkM28yaktVNGV3eWFac3RSa3RyZTJyWjVwV1oyVnlpLXJfMnJJM3ZmQWJOQzhtcE5PbTdUbUV1MUVXWDJtVmhLNjVVZU9jYTRIeUt4MDJuQXUxaFJqY25yTnM3b082LVNIN3pRUVItTlBBU1dkeW5kejF0eWRjSmIyRUZhekt3cjQzQWp1SUlVMEJObHRmbG5QbUxTQ05MT3NXdWZuVGQxLVprdmk2R0E0?oc=5",
+          "published_at": "2026-12-20T02:33:50+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPbVBtenhLT3JDNXRhSm1WMVJ1VmRPQXpEQjNoUW5GbmtQbDBkV3ZFWGhYSjFBWnhnd2l2Sk5RcExTWE16UzNHYldzaU4tcmRCNzBFaTlqYmZpeHBKTlNOV3lKem1aaEszdkdRT0NhQ1kxekhRc3NoSVRCQm1TN2JwSlFQM0RMZWI0NnFtQnAyclBnTTQ3SE9sWUpHZlZuX2FfUFNZcEMzcjAxXzBhZ3VTZ3F6TWd0czRGbV9CeXlyQ3VMSTVoalhqX3NRVdIB0wFBVV95cUxNcG9aLTZaOGVBamVPUjJWcUJETDVXR25VZklZaS1IWDdOeHVkM28yaktVNGV3eW"
+        },
+        {
+          "title": "Suzlon Energy to host analyst meets with JM Financial, Avendus Spark",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT1JHV2ZtWXliZm5tb1ZENXpwUnBFaWI4cVdkZXJkaU5VU21RUGxGcHZKcUZkWjJ3VWxjZzlGY2RGU2xkdmpsRjU2aHlVbGp1d1ZFQ2RqZ0xxQWRmbGRjRjFaMTNmYW5EU1hqV012d190al9MMWVFeE5YS19HQ1g1aFBTWVNFZDNtT1h6WU5ZLUxtM2p2anIxbWl0YUNiSlFzM2l6Y1RfODFwU1l0Z1VtalZoa3FIS1k?oc=5",
+          "published_at": "2026-12-19T05:15:09+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOT1JHV2ZtWXliZm5tb1ZENXpwUnBFaWI4cVdkZXJkaU5VU21RUGxGcHZKcUZkWjJ3VWxjZzlGY2RGU2xkdmpsRjU2aHlVbGp1d1ZFQ2RqZ0xxQWRmbGRjRjFaMTNmYW5EU1hqV012d190al9MMWVFeE5YS19HQ1g1aFBTWVNFZDNtT1h6WU5ZLUxtM2p2anIxbWl0YUNiSlFzM2l6Y1RfODFwU1l0Z1VtalZoa3FIS1k?oc=5\" target=\"_blank\">Suzlon Energy to host analyst meets with JM Financial, Avendus Spark</a>&nbsp;&n"
+        },
+        {
+          "title": "Suzlon Energy to attend investor conferences from Aug 19 to Sep 1",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSGZLa0pmVWZITjJnY2gzUjNHSnF6U0pXUlBrVlFYOG1DZk5veGpQRjhpNzZmT3BUWDJwaXpOU3lVMl9OaVo1OGE5S0h3S1lOeHNmRk1hOEJ0akx1ZkV1T3BacE1zb0hIdDRwd2VSakV2U3BBakRPMlh2aWRVaWw5RTd1MjFKM1JvdHJQTS1fUmNYMVpXWkhhSHhkV2tBZTlSZFVKNDJNMDJ5T3hNRDZ3ZQ?oc=5",
+          "published_at": "2026-12-19T03:28:11+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNSGZLa0pmVWZITjJnY2gzUjNHSnF6U0pXUlBrVlFYOG1DZk5veGpQRjhpNzZmT3BUWDJwaXpOU3lVMl9OaVo1OGE5S0h3S1lOeHNmRk1hOEJ0akx1ZkV1T3BacE1zb0hIdDRwd2VSakV2U3BBakRPMlh2aWRVaWw5RTd1MjFKM1JvdHJQTS1fUmNYMVpXWkhhSHhkV2tBZTlSZFVKNDJNMDJ5T3hNRDZ3ZQ?oc=5\" target=\"_blank\">Suzlon Energy to attend investor conferences from Aug 19 to Sep 1</a>&nbsp;&nbsp;<font co"
+        },
+        {
+          "title": "Suzlon Energy net profit falls 6% in Q1FY27 despite record deliveries",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSjl6d3dIbERIOGpkZEctVUxLT2ZzNUhTUWExeFlZZnRlQlJlaDR4Y1ExSi0yUjRabkJhazdBUFEtbW5GdE9kQXJyREZ3ZnlMMC05b21BRWl4YWlSa29paC1wNDZaQ1BIZlcxTTlsRHNMMGVGbWRiMnNuM1REZnJVLUVDRmpodUNlZnRCVERCc1VsZXVoYzd5N0FRY2lFTFJsODBzeVV5N2NBRTJXUGk2RUt2b0R2YXJKVG5XTnVTQUx6SkUwWjNN?oc=5",
+          "published_at": "2026-12-19T04:04:45+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNSjl6d3dIbERIOGpkZEctVUxLT2ZzNUhTUWExeFlZZnRlQlJlaDR4Y1ExSi0yUjRabkJhazdBUFEtbW5GdE9kQXJyREZ3ZnlMMC05b21BRWl4YWlSa29paC1wNDZaQ1BIZlcxTTlsRHNMMGVGbWRiMnNuM1REZnJVLUVDRmpodUNlZnRCVERCc1VsZXVoYzd5N0FRY2lFTFJsODBzeVV5N2NBRTJXUGk2RUt2b0R2YXJKVG5XTnVTQUx6SkUwWjNN?oc=5\" target=\"_blank\">Suzlon Energy net profit falls 6% in Q1FY27 despite record "
         }
       ],
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-17",
-        "open": 33.96,
-        "high": 34.2,
-        "low": 33.56,
-        "close": 33.92,
-        "prev_close": 33.75,
-        "change_pct": 0.5,
-        "gap_pct": 0.62,
-        "intraday_range_pct": 1.9,
-        "volume": 32781555,
-        "avg_volume_20d": 45912391,
-        "volume_ratio": 0.71,
+        "date": "2026-12-18",
+        "open": 34.01,
+        "high": 34.14,
+        "low": 33.16,
+        "close": 33.46,
+        "prev_close": 33.92,
+        "change_pct": -1.36,
+        "gap_pct": 0.27,
+        "intraday_range_pct": 2.89,
+        "volume": 54471051,
+        "avg_volume_20d": 45205336,
+        "volume_ratio": 1.2,
         "sparkline": [
-          37.45,
           38.59,
           38.8,
           38.91,
@@ -770,7 +864,8 @@
           33.64,
           33.9,
           33.75,
-          33.92
+          33.92,
+          33.46
         ]
       },
       "analysis": {
@@ -790,32 +885,81 @@
       "bse_announcements": [],
       "nse_announcements": [
         {
-          "headline": "Shareholders meeting",
+          "headline": "Copy of Newspaper Publication",
           "category": null,
-          "more_info": "Indian Renewable Energy Development Agency Limited has informed the Exchange regarding Notice of Postal Ballot",
-          "pdf_url": "https://nsearchives.nseindia.in/corporate/IREDAEQ_17122026173241_SignedSEPostalBallotNotice.pdf",
-          "attached_at": "17-Dec-2026 17:34:47",
+          "more_info": "Newspaper Advertisement - Regulation 30 of the SEBI LODR Regulations, 2015",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/IREDAEQ_18122026132723_SignedNoticeNewspapeAdvertisementCovering.pdf",
+          "attached_at": "18-Dec-2026 13:27:33",
           "source": "NSE"
         }
       ],
-      "news": [],
+      "news": [
+        {
+          "title": "IREDA Share Price Slips as Shareholder Voting Begins on ₹2,994 Crore QIP Proposal; Check Details",
+          "source": "Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMjJJUGpzRU9RYUcwN0RPUmVMejNTT2djaFIxclJxemhDd3BteTUyN09zbTlQdnRHaDlqN0VKcTVYcWIxaHFNVzFMWWNDbXQ1TG5UTEt4cnU5Z0dSYll4RW8zXzliR0dVRUs5N3BpR0xuSC1uRFpVS0tJY2QtcUpFaU4tRnc1bTFKaDBuRl8zd3FNM3JMOHo4eDdUMzV4MFphMUdMZ2tGZjF3YU5UeTNUVGd5cjMzaVNkYkJvbXJDQXR6X3hpaUZDWl9Naw?oc=5",
+          "published_at": "2026-12-18T07:43:52+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPMjJJUGpzRU9RYUcwN0RPUmVMejNTT2djaFIxclJxemhDd3BteTUyN09zbTlQdnRHaDlqN0VKcTVYcWIxaHFNVzFMWWNDbXQ1TG5UTEt4cnU5Z0dSYll4RW8zXzliR0dVRUs5N3BpR0xuSC1uRFpVS0tJY2QtcUpFaU4tRnc1bTFKaDBuRl8zd3FNM3JMOHo4eDdUMzV4MFphMUdMZ2tGZjF3YU5UeTNUVGd5cjMzaVNkYkJvbXJDQXR6X3hpaUZDWl9Naw?oc=5\" target=\"_blank\">IREDA Share Price Slips as Shareholder Voting Begins "
+        },
+        {
+          "title": "IREDA appoints Shiv & Associates and MAPSS as joint statutory auditors for FY27",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ1d1cG0wNVNzM0Y5RHphamdKWU9wc2lFMDJBYXR1aDFSd0tyQ1dkZU5EZlpjeHFMYXFjQzlHN1JSaUotRG9qVnpqankwV2xSc1RwZlFyQUlEWjdoTGhJUzBrWEJwNFkxRGxCVFM2Tmh5WE9xRTA1M1NpclVZR01zdU5LXzVfNDFQMUdNd3Vpanpkd256OTVQVFlsNm1kX0FOeV9zM0pqanJINEcxWkljZlNReC1Rc3FNdWRXZWstYUM?oc=5",
+          "published_at": "2026-12-19T02:10:43+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ1d1cG0wNVNzM0Y5RHphamdKWU9wc2lFMDJBYXR1aDFSd0tyQ1dkZU5EZlpjeHFMYXFjQzlHN1JSaUotRG9qVnpqankwV2xSc1RwZlFyQUlEWjdoTGhJUzBrWEJwNFkxRGxCVFM2Tmh5WE9xRTA1M1NpclVZR01zdU5LXzVfNDFQMUdNd3Vpanpkd256OTVQVFlsNm1kX0FOeV9zM0pqanJINEcxWkljZlNReC1Rc3FNdWRXZWstYUM?oc=5\" target=\"_blank\">IREDA appoints Shiv & Associates and MAPSS as joint statutory audito"
+        },
+        {
+          "title": "State-owned IREDA launches 1st-ever perpetual bond to raise Rs 1,247 crore",
+          "source": "bfsi.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVWJCcTdHTC1UdjFaQzZTZG5EU0NHSXN2UkVpajFhaWRjNU1qT0h5SVc4UW5EeUZQRUlIeUVUcERkMjg2Y3B6Vndjd1hxdkh5NWNKajRUaDg4YU1yajduMUhPaDlPN3dQU2ExNU1hSmQzYmVhXzlEaU9JODZRT1lVdkdsbTBJWXRYZ083MmxZU1ZKZlR3bUJsOG9tbkFUazB0dmNSVmJudTlTTFlIbTBJbmd3enFkNTlZS1k2SG1sbVBQY25ubC1qem81QW90b0I5c3pDR01adWc3MzY2TXp30gHPAUFVX3lxTE5wMThuUWVBenJWRF8tNVh1eDc3aV96MnZoTkt2aVZvXzdjZE9FdTJrUk1HOWxrU3NUWmF6cWhLZkViOTAzZzJKNldWbnpWdkxzSWstcnVYeGpvbHFiMjBjb0RYbkwwcEpRXzhWbGEwY3ZFMElKeEhXSzA3U0pNdzhnOGFfdG5BQlJrTnNGeGVLTVRweFJmcFdBNDIzaklJUFMwTjVIbWhsYjhXYy01VEZZQ0x5RnktN2oyZkdGU01iS2ZtUmQtZnhfMkJWZlpyZw?oc=5",
+          "published_at": "2026-12-19T02:43:37+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVWJCcTdHTC1UdjFaQzZTZG5EU0NHSXN2UkVpajFhaWRjNU1qT0h5SVc4UW5EeUZQRUlIeUVUcERkMjg2Y3B6Vndjd1hxdkh5NWNKajRUaDg4YU1yajduMUhPaDlPN3dQU2ExNU1hSmQzYmVhXzlEaU9JODZRT1lVdkdsbTBJWXRYZ083MmxZU1ZKZlR3bUJsOG9tbkFUazB0dmNSVmJudTlTTFlIbTBJbmd3enFkNTlZS1k2SG1sbVBQY25ubC1qem81QW90b0I5c3pDR01adWc3MzY2TXp30gHPAUFVX3lxTE5wMThuUWVBenJWRF8tNVh1eDc3aV96MnZoTk"
+        },
+        {
+          "title": "IREDA Board seeks waiver of ₹14.2 lakh fines from NSE, BSE",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHFWaUJFRUpXdUVma28tTUliMG9PclByTXFNQnltUEVQR3NnUE4xcnNLcTUzaFJFdlFOLVExSDd2SkZNdV8zRHpOQlIwaHVTOHRwZEVfSWhaNGd1NFhzaFE4clk2UzRUdFA5d09QVnExSF9KVWVFZ2R4VWg0dW9VRG1DTTBRbXRFaFdOSVFPdVBYOUdQakFLQktScmxIcXhmMkFkVUtteEF6ZXlObTBIXw?oc=5",
+          "published_at": "2026-12-19T13:05:17+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHFWaUJFRUpXdUVma28tTUliMG9PclByTXFNQnltUEVQR3NnUE4xcnNLcTUzaFJFdlFOLVExSDd2SkZNdV8zRHpOQlIwaHVTOHRwZEVfSWhaNGd1NFhzaFE4clk2UzRUdFA5d09QVnExSF9KVWVFZ2R4VWg0dW9VRG1DTTBRbXRFaFdOSVFPdVBYOUdQakFLQktScmxIcXhmMkFkVUtteEF6ZXlObTBIXw?oc=5\" target=\"_blank\">IREDA Board seeks waiver of ₹14.2 lakh fines from NSE, BSE</a>&nbsp;&nbsp;<font color=\"#6"
+        },
+        {
+          "title": "IREDA seeks shareholder approval for QIP issuance and CMD appointment",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSksyeE5wOHk2QTQxQjViR01DN1lWSWNUT3lkamlydng4TzdZbTUtZk5sNnRuckoxaU91VUdBSndxVFJ0YXBxZUxzUU5COFZfWFZROXFjU2VnbUEwLVJNdnhwV1NuVHN4Q1hEaXQxZXQwLWJvalpYUV9wMmt1SHRaaEpCb1FMNWpVajhVSDliSjlFTjVvX0NOUlhUY2Q4dVBOOHdQU1JvTzEycmlrMHdHYk1RN0JyZTBHSHc?oc=5",
+          "published_at": "2026-12-19T12:58:21+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPSksyeE5wOHk2QTQxQjViR01DN1lWSWNUT3lkamlydng4TzdZbTUtZk5sNnRuckoxaU91VUdBSndxVFJ0YXBxZUxzUU5COFZfWFZROXFjU2VnbUEwLVJNdnhwV1NuVHN4Q1hEaXQxZXQwLWJvalpYUV9wMmt1SHRaaEpCb1FMNWpVajhVSDliSjlFTjVvX0NOUlhUY2Q4dVBOOHdQU1JvTzEycmlrMHdHYk1RN0JyZTBHSHc?oc=5\" target=\"_blank\">IREDA seeks shareholder approval for QIP issuance and CMD appointment</a>&nb"
+        },
+        {
+          "title": "IREDA Dividend: Check Dividend History, Record, Ex-Dividend & Announcement Date",
+          "source": "Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc0lTVktzSHlxQkRpVUIyTTN5NVUybGJMZHJqczU0ZXZRRlhkcnhkd01WRmVFbFB3ZmNfWG5KX01zRFlWMUpMa012OUZualhtWEVwdlhoLTl4TnI0aVp4OHNCVkxwZjJqVTJfMkdnZFY3VndTZ3VDYkstRktOYmhaUGxFam9FSDJlV3JWTkVZRGtaZWg3a3hQaGVFdXhjUQ?oc=5",
+          "published_at": "2026-12-18T12:43:08+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPc0lTVktzSHlxQkRpVUIyTTN5NVUybGJMZHJqczU0ZXZRRlhkcnhkd01WRmVFbFB3ZmNfWG5KX01zRFlWMUpMa012OUZualhtWEVwdlhoLTl4TnI0aVp4OHNCVkxwZjJqVTJfMkdnZFY3VndTZ3VDYkstRktOYmhaUGxFam9FSDJlV3JWTkVZRGtaZWg3a3hQaGVFdXhjUQ?oc=5\" target=\"_blank\">IREDA Dividend: Check Dividend History, Record, Ex-Dividend & Announcement Date</a>&nbsp;&nbsp;<font color=\"#6f6f"
+        },
+        {
+          "title": "IREDA Publishes Postal Ballot Notice Advertisement in Business Standard",
+          "source": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2xvcGVvVTBhdGRlckNlSW56dWc3YnZhOEQzZzdqaDJ2U1hReDR5LXRIUXpqQ3NlcVI2ZW5MRXAzNEJSNTdjQmpLcFJDLWhHc2hERW9NSktXcUhVT1ExbVhwcXRLNnphTHA5dDJ3YjFpLUl0SEhSSVBfY2JxYXFCNDJaNWFrcE96dXVPN0tWMmk5ZFNicXA5VG1uUHY3VjFvbEZ6RWdWSU5CTmltUVk2RmhhRXc5djFQNm9XNEhIel8?oc=5",
+          "published_at": "2026-12-18T18:25:13+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2xvcGVvVTBhdGRlckNlSW56dWc3YnZhOEQzZzdqaDJ2U1hReDR5LXRIUXpqQ3NlcVI2ZW5MRXAzNEJSNTdjQmpLcFJDLWhHc2hERW9NSktXcUhVT1ExbVhwcXRLNnphTHA5dDJ3YjFpLUl0SEhSSVBfY2JxYXFCNDJaNWFrcE96dXVPN0tWMmk5ZFNicXA5VG1uUHY3VjFvbEZ6RWdWSU5CTmltUVk2RmhhRXc5djFQNm9XNEhIel8?oc=5\" target=\"_blank\">IREDA Publishes Postal Ballot Notice Advertisement in Business Stand"
+        }
+      ],
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-17",
-        "open": 116.55,
-        "high": 116.85,
-        "low": 115.11,
-        "close": NaN,
-        "prev_close": 116.86,
-        "change_pct": NaN,
-        "gap_pct": -0.27,
-        "intraday_range_pct": 1.49,
-        "volume": 2109208,
-        "avg_volume_20d": 14328087,
-        "volume_ratio": 0.15,
+        "date": "2026-12-18",
+        "open": 116.0,
+        "high": 117.54,
+        "low": 112.76,
+        "close": 113.43,
+        "prev_close": 115.84,
+        "change_pct": -2.08,
+        "gap_pct": 0.14,
+        "intraday_range_pct": 4.13,
+        "volume": 3590679,
+        "avg_volume_20d": 13428303,
+        "volume_ratio": 0.27,
         "sparkline": [
-          106.0,
           110.15,
           111.46,
           119.65,
@@ -844,7 +988,8 @@
           121.3,
           118.87,
           116.86,
-          NaN
+          115.84,
+          113.43
         ]
       },
       "analysis": {
@@ -863,24 +1008,38 @@
       "skip_catalysts": false,
       "bse_announcements": [],
       "nse_announcements": [],
-      "news": [],
+      "news": [
+        {
+          "title": "Sterling and Wilson Renewable Energy Limited (SWSOLAR/INR) Earnings Date, Reports and Estimates",
+          "source": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nYnk5c2x2cmQ5cUV4MWExc1owUkMwdVVxMUpUVHEzZzRuaVJHMEZGSnZ5N09vd1o3NFlJZEdhOUpaVEk5OGxZaDFlbkMyVDJmTTRHWHBWVmxGS3VOck9DMTRuYw?oc=5",
+          "published_at": "2026-12-20T23:09:57+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nYnk5c2x2cmQ5cUV4MWExc1owUkMwdVVxMUpUVHEzZzRuaVJHMEZGSnZ5N09vd1o3NFlJZEdhOUpaVEk5OGxZaDFlbkMyVDJmTTRHWHBWVmxGS3VOck9DMTRuYw?oc=5\" target=\"_blank\">Sterling and Wilson Renewable Energy Limited (SWSOLAR/INR) Earnings Date, Reports and Estimates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Traders Union</font>"
+        },
+        {
+          "title": "Live Sterling and Wilson Renewable Energy Limited (SWSOLAR/INR) Technical Analysis",
+          "source": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TSFJhR28yYTdRYXhKX1hxM0NjNlZFWjQ5Tkx0dHJnaTM0ZGswRExEd2Y4UE1qbk11ZmhJOVJqNl9kaDgxM096RHNvUGdjbDRUalBjZnF1cTE4YXhqbGJsYkhmOWRYUllfX1gxenI3V2V0MVE?oc=5",
+          "published_at": "2026-12-19T07:43:38+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5TSFJhR28yYTdRYXhKX1hxM0NjNlZFWjQ5Tkx0dHJnaTM0ZGswRExEd2Y4UE1qbk11ZmhJOVJqNl9kaDgxM096RHNvUGdjbDRUalBjZnF1cTE4YXhqbGJsYkhmOWRYUllfX1gxenI3V2V0MVE?oc=5\" target=\"_blank\">Live Sterling and Wilson Renewable Energy Limited (SWSOLAR/INR) Technical Analysis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Traders Union</font>"
+        }
+      ],
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-17",
-        "open": 149.1,
-        "high": 150.71,
-        "low": 147.2,
-        "close": 149.53,
-        "prev_close": 150.06,
-        "change_pct": -0.35,
-        "gap_pct": -0.64,
-        "intraday_range_pct": 2.34,
-        "volume": 520791,
-        "avg_volume_20d": 1283390,
-        "volume_ratio": 0.41,
+        "date": "2026-12-18",
+        "open": 150.36,
+        "high": 152.0,
+        "low": 146.9,
+        "close": 147.84,
+        "prev_close": 149.53,
+        "change_pct": -1.13,
+        "gap_pct": 0.56,
+        "intraday_range_pct": 3.41,
+        "volume": 558407,
+        "avg_volume_20d": 1275073,
+        "volume_ratio": 0.44,
         "sparkline": [
-          150.25,
           151.59,
           149.13,
           153.22,
@@ -909,7 +1068,8 @@
           155.13,
           153.31,
           150.06,
-          149.53
+          149.53,
+          147.84
         ]
       },
       "analysis": {
@@ -933,27 +1093,26 @@
           "title": "Transformers and Rectifiers (India) Limited (TARIL.NS) Stock Price, News, Quote & History",
           "source": "Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rZ3RGZDNiNzFvNWRvZXJVQVpJcW1oMkdxRVZpVlJOVGJoSlJIam41bGo2Rno0NVFQU05uSWE2ZXJZQm9CaEgtVEZ0MnNVQjlRM1UzRndPdXVTRHZXMXpvSk00dnhxdlV1RTRORlMxZw?oc=5",
-          "published_at": "2026-12-17T08:09:11+00:00",
+          "published_at": "2026-12-18T10:00:02+00:00",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5rZ3RGZDNiNzFvNWRvZXJVQVpJcW1oMkdxRVZpVlJOVGJoSlJIam41bGo2Rno0NVFQU05uSWE2ZXJZQm9CaEgtVEZ0MnNVQjlRM1UzRndPdXVTRHZXMXpvSk00dnhxdlV1RTRORlMxZw?oc=5\" target=\"_blank\">Transformers and Rectifiers (India) Limited (TARIL.NS) Stock Price, News, Quote & History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo! Finance Canada</font>"
         }
       ],
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-17",
-        "open": 281.55,
-        "high": 288.9,
-        "low": 281.55,
-        "close": 284.3,
-        "prev_close": 281.35,
-        "change_pct": 1.05,
-        "gap_pct": 0.07,
-        "intraday_range_pct": 2.61,
-        "volume": 861818,
-        "avg_volume_20d": 910942,
-        "volume_ratio": 0.95,
+        "date": "2026-12-18",
+        "open": 285.15,
+        "high": 288.5,
+        "low": 282.3,
+        "close": 282.9,
+        "prev_close": 284.3,
+        "change_pct": -0.49,
+        "gap_pct": 0.3,
+        "intraday_range_pct": 2.18,
+        "volume": 601219,
+        "avg_volume_20d": 923211,
+        "volume_ratio": 0.65,
         "sparkline": [
-          317.55,
           315.6,
           306.55,
           310.1,
@@ -982,7 +1141,8 @@
           287.65,
           284.4,
           281.35,
-          284.3
+          284.3,
+          282.9
         ]
       },
       "analysis": {
@@ -1000,76 +1160,73 @@
       "notes": null,
       "skip_catalysts": false,
       "bse_announcements": [],
-      "nse_announcements": [
-        {
-          "headline": "Allotment of Securities",
-          "category": "Cigarettes",
-          "more_info": "ITC Limited has informed the Exchange regarding allotment of 271500 securities pursuant to ESOP/ESPS at its meeting held on December 17, 2026",
-          "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_17122026115508_SE.pdf",
-          "attached_at": "17-Dec-2026 11:55:16",
-          "source": "NSE"
-        }
-      ],
+      "nse_announcements": [],
       "news": [
         {
-          "title": "ITC Infotech charts $1 billion path after Happiest Minds deal",
-          "source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVzlXYm1LY1oyazE3cV9fLWZZYTF5YVFLbFoxUGNXWEtyTC1EZE1id3d5Z1lFMTljMWtGaTJtTDlUSERmWXdCRXctVU5hUkhyMnoyRXZURTFaZjdJX0JSNGlDdElHN3FTNkxpVEF6bUQxUndYVlVXZFpxTjFjT0lfQXg1d0pHSTBHQ0lDdnY3Z0VOTFN2ZXVrYmRveFI0M29XSm5OOFMtUWo5dmg2VElfLXpSZ042dzU5ZDJGRVVWMlJkSEotRm1FYnpZa0VmUzR2S0HSAdcBQVVfeXFMUGtIaFFXYlFDQ3RxUWRzRDlnd0lMVjJPb3oyakdsdFJEMXFKYlc5VE9vVGhRaF84VDNUdFZJS045MzY0YmVNSXp4aE1EZi0tSXJCWWNFRUxSX3ZRNk53cGdib2FXOUlqVUNnQnF0ckxfcHROZmw4U1lScXVDM2FNd2dKZzJnZlZuUGQwOXdEVTJNYTZWOWhrZ0ZTc1dQWGpDZnM4YmUzSFNQOTVOUDNHMUpVeThsV1ZsTWtzOUdUeDRUdWNzT3FROVJqQ2s2dkZFSG44Y2VLNWM?oc=5",
-          "published_at": "2026-12-18T00:30:00+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVzlXYm1LY1oyazE3cV9fLWZZYTF5YVFLbFoxUGNXWEtyTC1EZE1id3d5Z1lFMTljMWtGaTJtTDlUSERmWXdCRXctVU5hUkhyMnoyRXZURTFaZjdJX0JSNGlDdElHN3FTNkxpVEF6bUQxUndYVlVXZFpxTjFjT0lfQXg1d0pHSTBHQ0lDdnY3Z0VOTFN2ZXVrYmRveFI0M29XSm5OOFMtUWo5dmg2VElfLXpSZ042dzU5ZDJGRVVWMlJkSEotRm1FYnpZa0VmUzR2S0HSAdcBQVVfeXFMUGtIaFFXYlFDQ3RxUWRzRDlnd0lMVjJPb3oyakdsdFJEMXFKYlc5VE"
-        },
-        {
-          "title": "GSTR-2A Mismatch Alone Cannot Justify ITC Denial: GSTAT Bengaluru",
-          "source": "TaxGuru",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ3l2VnBfNnp1QjJYd1g4cm4zbW00dE90Snp5ZDh2OFZkTXdyU2VFRTVnNDE4QzVuY1lMVE1lLUczWDFfVk00VGJkd1dUajRwNmRsNzBRUjF6REdfbHBYVUFrQm5nLUhDU1diWWg5aktyVnhkTWo5empSdkRENzNDYjR0V0FzYXJXdGcwcDZWZ0FxazhDcmZOSlpRZTVEVkFZTk5NWTE1MA?oc=5",
-          "published_at": "2026-12-18T01:40:57+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ3l2VnBfNnp1QjJYd1g4cm4zbW00dE90Snp5ZDh2OFZkTXdyU2VFRTVnNDE4QzVuY1lMVE1lLUczWDFfVk00VGJkd1dUajRwNmRsNzBRUjF6REdfbHBYVUFrQm5nLUhDU1diWWg5aktyVnhkTWo5empSdkRENzNDYjR0V0FzYXJXdGcwcDZWZ0FxazhDcmZOSlpRZTVEVkFZTk5NWTE1MA?oc=5\" target=\"_blank\">GSTR-2A Mismatch Alone Cannot Justify ITC Denial: GSTAT Bengaluru</a>&nbsp;&nbsp;<font color=\"#6f6f6f"
-        },
-        {
-          "title": "GST Ruling: Implications on ITC Claim",
-          "source": "RÖDL",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3dEhTWXJ4a2VwaFFvN3U0Vll4eC1SQnNUeVJjNDBnYkw4OEZjcEVoMDlVcno1ZTBZMVk0bjNyQUJWS0lSVURWbmV0Rk5CUVpBX3RuOE1STVlMWHIzbWxGSUU3XzVhYUJoRUdVSWxzM25IVHBndlRv?oc=5",
-          "published_at": "2026-12-17T09:20:51+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFA3dEhTWXJ4a2VwaFFvN3U0Vll4eC1SQnNUeVJjNDBnYkw4OEZjcEVoMDlVcno1ZTBZMVk0bjNyQUJWS0lSVURWbmV0Rk5CUVpBX3RuOE1STVlMWHIzbWxGSUU3XzVhYUJoRUdVSWxzM25IVHBndlRv?oc=5\" target=\"_blank\">GST Ruling: Implications on ITC Claim</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RÖDL</font>"
+          "title": "ITC shareholders approve final dividend, reappoint Hemant Bhargava",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRy1jS2tHNDMyYXkwUW1HNWVPbV9CQ3R6ZE9ja1ltTjMtQ2RpT3A0QUZLdUN0WGRoSkZ4T2hIZEQzYkVhTFlWaDdfWW9XeWd6MU5DMGEwd2FwV2R6SEg0TEgwVnV4TzB6SENyRzU3WUwxY2lRMzhQM1U1UmN1am1tVGx3VUhpOVhGYTBSTkdjdkd0ckNZaDVwZTVXbTVoVW4xRGpzWXVCZHA4Vl9kSjdBbTJ0aU0?oc=5",
+          "published_at": "2026-12-19T02:19:39+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNRy1jS2tHNDMyYXkwUW1HNWVPbV9CQ3R6ZE9ja1ltTjMtQ2RpT3A0QUZLdUN0WGRoSkZ4T2hIZEQzYkVhTFlWaDdfWW9XeWd6MU5DMGEwd2FwV2R6SEg0TEgwVnV4TzB6SENyRzU3WUwxY2lRMzhQM1U1UmN1am1tVGx3VUhpOVhGYTBSTkdjdkd0ckNZaDVwZTVXbTVoVW4xRGpzWXVCZHA4Vl9kSjdBbTJ0aU0?oc=5\" target=\"_blank\">ITC shareholders approve final dividend, reappoint Hemant Bhargava</a>&nbsp;&nbsp;<f"
         },
         {
           "title": "ITC Hotels recasts regional leadership structure; announces senior elevations",
           "source": "BW Hotelier",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdVJWUUNDQTBZcUhoNXY1TG4tb0JZbTMyNlZ1d2NHbDV0WFdhc3VOd0d5eHpKUmJHM1dVdFVxRUdZaDU0SW9HVUVNYlY1N2xBRGtldHg4T084ZGRLcnZXZGI5YjR3Ui1EcGZNQ0dYNnU5VmE2SDlzVXNKNWctY3RlWXh3aHdrMUg5ZmNVQ2lzYU51bURYcUxVR2IwNFdjTkk0bFh3cUZQajdEcXNISWFBd0x6N2ZhNFYwb1E?oc=5",
-          "published_at": "2026-12-17T15:06:34+00:00",
+          "published_at": "2026-12-20T09:57:08+00:00",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQdVJWUUNDQTBZcUhoNXY1TG4tb0JZbTMyNlZ1d2NHbDV0WFdhc3VOd0d5eHpKUmJHM1dVdFVxRUdZaDU0SW9HVUVNYlY1N2xBRGtldHg4T084ZGRLcnZXZGI5YjR3Ui1EcGZNQ0dYNnU5VmE2SDlzVXNKNWctY3RlWXh3aHdrMUg5ZmNVQ2lzYU51bURYcUxVR2IwNFdjTkk0bFh3cUZQajdEcXNISWFBd0x6N2ZhNFYwb1E?oc=5\" target=\"_blank\">ITC Hotels recasts regional leadership structure; announces senior elevation"
         },
         {
-          "title": "Race for Advent-backed DFM Foods: ChrysCapital, Partners Group, EQT and ITC to submit binding bids soon",
-          "source": "Moneycontrol.com",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVG1Cc0pLNVdXNi1WdVo0M0NocnF2X0lJcjlOVlBaejUtZEhEUnRCUVFPbmdMVHFHMmZBVkl3ckJZV1l0aU12SVdKTTgzNHpuSnBFc1J2UmVNanpIYXNaTmFaMTNNQ1F0enpyTnZvS01Mc0FHR0RIbzBOX3VlLUYzdm84a2tJOXZhcnBrSnZkdXdjOG43YmUyTFh4c2hzOE1hY3hBMlpHOExNbHFiZ2ZJWWtSbEZnZV9kUmpRQkZHN0QtY2NPeUQ4OUZhcUFJamlDXzBCRHdlVGdRXy1rOXF4dFVUSWJSOVNaM2s5VmF30gHzAUFVX3lxTE95bENNbE9NanBJUHhfNHlrQXlLQ2hNMWRVVDBOR2RPWllxQXFoRXJwZ1p4bHZtejhrdmpnVnRjaEpXazRuTWVpdUdhaVhfM01lNkJVQ0F5QkNZZUR4cjlaWUJwcEdHYVQzeVNRUDlCTmxETkF1OEQxN1ZCVHlJVmt2REJDMUxsS0QzdmtES25oMXNYYUxMWDYxY18tOVkzaVFhM1lJRXdPZjRVbWNDbjNqLTN3WFRDWHgxRTFaZnVDNUdSenNSSzhqTUMtMVJXbmlwUG0ySWlUM0tKYmd5dm9vd0FFWDNTY2tibDVXVE9JZ2V2MA?oc=5",
-          "published_at": "2026-12-17T15:35:04+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVG1Cc0pLNVdXNi1WdVo0M0NocnF2X0lJcjlOVlBaejUtZEhEUnRCUVFPbmdMVHFHMmZBVkl3ckJZV1l0aU12SVdKTTgzNHpuSnBFc1J2UmVNanpIYXNaTmFaMTNNQ1F0enpyTnZvS01Mc0FHR0RIbzBOX3VlLUYzdm84a2tJOXZhcnBrSnZkdXdjOG43YmUyTFh4c2hzOE1hY3hBMlpHOExNbHFiZ2ZJWWtSbEZnZV9kUmpRQkZHN0QtY2NPeUQ4OUZhcUFJamlDXzBCRHdlVGdRXy1rOXF4dFVUSWJSOVNaM2s5VmF30gHzAUFVX3lxTE95bENNbE9NanBJUH"
+          "title": "ITC shareholders stare at losses for second straight year, brokerages signal recovery?",
+          "source": "Business Today",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGZ2TDk2WlpkWWxRd0hHYWpWdHliV0lFdURSdnpza2ZWM0lkZDlXcmUzeEFqb3AteHZvQTNXZHRxM2YyZ1Rpa3luZWdFaGQyeVZlMXpWNm1NTEFnbHI5T0tKVlVOWDdyNWxGWFRSbUlRbFp5MlRTNnhpUnpNMlB5RmhhbTZFQW1nVlRGMTVEMzc2MlQxNDhBSkswTW1sckdRV0MzRm5KNWswTThiQ0ZyOUtmX1NobDRQWHVrNUpGSDl6bHVkLUNLcm9TbWJ2TFp5TnVDMndncDViMENMN1BGYkRWTE03QkXSAewBQVVfeXFMUGtvVHVIbHdDYThxaTl4MDF0TmFFakQyR1dUOVEzSUx1Q19DX2lBSzZBcWYxZ0dnbm5GTzd6bmNnSTVWak5ycUtjQWdJZ2FrRld6RnRyWVRrRjVWQ2lqV0tjMVhyRHEzN1JNaDZ5b1NDbTE0YkJaUDBPVTdINnc1YkhRc05jLUNENW9hWXFYRmcwWXZ4SkZUeGVCS3Q1LWRfMktHMG9vX0RlSmR5VWRSTG5ESEZoUUgzZld3V3o2ZTk4dE1nSVc4a1NaOF9CTHJOM2JMbnpJOHZ4QVpfaUp1aUFpV3ZyWmlmUGlPSjU?oc=5",
+          "published_at": "2026-12-20T06:30:34+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGZ2TDk2WlpkWWxRd0hHYWpWdHliV0lFdURSdnpza2ZWM0lkZDlXcmUzeEFqb3AteHZvQTNXZHRxM2YyZ1Rpa3luZWdFaGQyeVZlMXpWNm1NTEFnbHI5T0tKVlVOWDdyNWxGWFRSbUlRbFp5MlRTNnhpUnpNMlB5RmhhbTZFQW1nVlRGMTVEMzc2MlQxNDhBSkswTW1sckdRV0MzRm5KNWswTThiQ0ZyOUtmX1NobDRQWHVrNUpGSDl6bHVkLUNLcm9TbWJ2TFp5TnVDMndncDViMENMN1BGYkRWTE03QkXSAewBQVVfeXFMUGtvVHVIbHdDYThxaTl4MDF0Tm"
         },
         {
-          "title": "VIEW Group ITC Selects Cubbit for Sovereign, Geo-Resilient S3 Backup",
-          "source": "CXOToday.com",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTFVpZ25RNmlHZnpBWmZ6eE03QUhuMV9fbmZqb0VZTGZaOTNGaWJZbjBqYjhzZ3JOQTRBaWVwZlN2R1NSejhhVUJKd1Q3bHk1eFlJdkFkZG1CMFVoWjRYLWktQUJJdUN5R3o4TERPNjl5WDNIb1M1VlEwcXNTQ0Q3VFd3VDNxa1hZVUd6V29feUpNMU1KaEFFUzdzN252NGJWbDBRNmNXRQ?oc=5",
-          "published_at": "2026-12-17T18:06:46+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOTFVpZ25RNmlHZnpBWmZ6eE03QUhuMV9fbmZqb0VZTGZaOTNGaWJZbjBqYjhzZ3JOQTRBaWVwZlN2R1NSejhhVUJKd1Q3bHk1eFlJdkFkZG1CMFVoWjRYLWktQUJJdUN5R3o4TERPNjl5WDNIb1M1VlEwcXNTQ0Q3VFd3VDNxa1hZVUd6V29feUpNMU1KaEFFUzdzN252NGJWbDBRNmNXRQ?oc=5\" target=\"_blank\">VIEW Group ITC Selects Cubbit for Sovereign, Geo-Resilient S3 Backup</a>&nbsp;&nbsp;<font color=\"#6f6"
+          "title": "ITC Hotels’ sees epic growth of its EPIQ Collection",
+          "source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWkprZXUzTXF6ck5nbk1Qdm4yWHpoRHphM0dFRFRZVmxlQTZEelZIQXYxWVYzSExtel91V3JMMzRrbWttM1ZHMmdVVVYzaW1GdnJLTGl2NE5KZC1zcG1qWnJFQjlTYjRuN0xkRXFkd2dPc3p3dHJpS1p4eFRUU1ZDUnFOSTBqRXRGOWN1TkFuN0VKLVpUUm00ZEFEdDVNNEVsUHVrcWk5cmwtbV9FaXRHNnJ4a1lkSmF6LXJfbTI1LTdidVNDc25QdURDT2s1ZDJ5bmfSAdcBQVVfeXFMUFBQS2FGMkg5dU5qSWhYbGYyWHZZX2hGMFdxN2xCY3ItbEFMczNLT2ZLeW1aVm1PUWlWWEtGd3pjWGpuMzhWMVJWYklWaUtDamN3ejFSOGtkZzVhSWxVOE11RThTQ3dER0VzUUxPekljWGdFUlBHdmo5RlMzNU9OdzJnR2NGS0J3LWI4ODQ4ZmR4NF8wTnB2ZXkzWWlDYTdzZUs5Vk81TmluZDhIVFdveURvXzRjU2N5bzhRRGktOGJwM19BenV6RDZ5dEEzQk9TVllBYU5CSUE?oc=5",
+          "published_at": "2026-12-19T06:59:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWkprZXUzTXF6ck5nbk1Qdm4yWHpoRHphM0dFRFRZVmxlQTZEelZIQXYxWVYzSExtel91V3JMMzRrbWttM1ZHMmdVVVYzaW1GdnJLTGl2NE5KZC1zcG1qWnJFQjlTYjRuN0xkRXFkd2dPc3p3dHJpS1p4eFRUU1ZDUnFOSTBqRXRGOWN1TkFuN0VKLVpUUm00ZEFEdDVNNEVsUHVrcWk5cmwtbV9FaXRHNnJ4a1lkSmF6LXJfbTI1LTdidVNDc25QdURDT2s1ZDJ5bmfSAdcBQVVfeXFMUFBQS2FGMkg5dU5qSWhYbGYyWHZZX2hGMFdxN2xCY3ItbEFMczNLT2"
         },
         {
-          "title": "Stock Market Highlights: Sensex Ends Flat, Nifty At 25,660; Trent, ITC Gain, Infosys, Wipro Drag",
-          "source": "NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQalBwMk5iX1diM09fNUNfVm1tZTJndFAzMDRsY3E3Vk9BTVFjU01lZ2U4aEJzNmdZWngxMXdWOG9TRmQ2UVJNV0M3bzJkQzNBaFNDZkNMR0J5ZnA0VkNQZHY2UjliYkdFdlM1azdBQnJId0tGbkRxYTVVY1MyWmJkTy15WGQ4RHI4ZlhIbWFkdDBLbkhJSURud0ZYZ1BjRHlLLWFaS3o1aV9VUEx4SmdQTmVseGhpaEhXSHNLMzlEaW1UZGRLZmpIZV9YRDlpSGFHVTlJUXVUNFBMVjFCV1Rmc3N6bWhYXzVPcmh0RUJCaFRlRHpxcjFNV1p5UUROX1E4QmJhaTVjdzlmM3NNc3lMems1eWd3clJsYjNRUlA2VdIBpwJBVV95cUxPLXVMMldxem9EZ0N3SFlVaE0ybkpheGZxZTJYUXRTWlc4aEZfMzhYRzk4b21MSjBjM2pmLXdKQ050MVlqNV9wNEJJYzZlRm01bG1ZNkFZTWFuc2xMR2MyQmZmcDgxMC1CX3U3c2w1MXlkd0hZVTh4X0RXRHhrSGRMV1EwY1ZwRGp0azdJZ0lpSXhmQ201clBKTVB1c2xRU083bFpic0Vrbmd4TWVXLVBXTFFJOXJNSTJyaE1ZSEZlRXA2Z3o3V2poQ2ZLX0Mwbjh2dmpjRW94Q0FnY2loNzRzaXI2aFpvVHNkcDU0S1RWeU5xajhENllNY1VOMVlOMHdCV0Q2WjJkNElsT0JqMVgxNTZ5UE9uRDI5eWkxQjBuQUNsMkVhbWU0?oc=5",
-          "published_at": "2026-12-17T13:21:26+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwJBVV95cUxQalBwMk5iX1diM09fNUNfVm1tZTJndFAzMDRsY3E3Vk9BTVFjU01lZ2U4aEJzNmdZWngxMXdWOG9TRmQ2UVJNV0M3bzJkQzNBaFNDZkNMR0J5ZnA0VkNQZHY2UjliYkdFdlM1azdBQnJId0tGbkRxYTVVY1MyWmJkTy15WGQ4RHI4ZlhIbWFkdDBLbkhJSURud0ZYZ1BjRHlLLWFaS3o1aV9VUEx4SmdQTmVseGhpaEhXSHNLMzlEaW1UZGRLZmpIZV9YRDlpSGFHVTlJUXVUNFBMVjFCV1Rmc3N6bWhYXzVPcmh0RUJCaFRlRHpxcjFNV1p5UUROX1E4QmJhaT"
+          "title": "ITC Hotels Scales Up EPIQ Collection with 1,052 Keys Across Seven Destinations",
+          "source": "Soul Of Hospitality",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaTRkWmZvYWctdnFKMVFjZm9NYzMzSlFua2VLN0FtUTdlS216c0xndlFqMDRlM0p0NVZHakZ3ak94THVUbHBXMnZlWFQxYnlYY0hPVVZ5Y21YUE9BQk1sYkx6SEtyWWYza2tXZXVVVGNLOFRfckYxWW9kNmVscE9nT08tR3NpbzJyRWJZb0hwWXdla3JwR3pxeUhkVnhOaG5sMjVmc1ZBajFNUUg1TW5ZSTBtU2tQR1liYU1SbnNmakxIeWEyOWJCOG4xSlFmWWVUWWc?oc=5",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaTRkWmZvYWctdnFKMVFjZm9NYzMzSlFua2VLN0FtUTdlS216c0xndlFqMDRlM0p0NVZHakZ3ak94THVUbHBXMnZlWFQxYnlYY0hPVVZ5Y21YUE9BQk1sYkx6SEtyWWYza2tXZXVVVGNLOFRfckYxWW9kNmVscE9nT08tR3NpbzJyRWJZb0hwWXdla3JwR3pxeUhkVnhOaG5sMjVmc1ZBajFNUUg1TW5ZSTBtU2tQR1liYU1SbnNmakxIeWEyOWJCOG4xSlFmWWVUWWc?oc=5\" target=\"_blank\">ITC Hotels Scales Up EPIQ Collection with 1,"
         },
         {
-          "title": "IPL Auction: Inside ITC Grand Goa, The Luxury Resort Which Hosted The IPL 2027 Auction",
-          "source": "Outlook Traveller",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUjZlenNpa1FVM1N1eEU3aHVpVWRCU0J3cGxLZGpsdWJFaFJSSVI4MndMcTdzdzdfWkdZUmJFQ2FiMlBjQzRMVTNsS2FBQ2R3bkI1LVJ6WmZTd3JEOFk0VzdZTmkwNXZXWGJXTGlPeFpZeTNWb0dfOWZ0dm1aRFRZeUh0MjNUNWN4aC1WbzY1MDBhWlVzNGJxNWp4R3Bya1NwbmZNQjdWT0pEa3RmdUlFMjd1bVBucERZNER6TzJ3b9IBzAFBVV95cUxOTmtqMWJGaDhyQVdoaFVqYWpNLXAtUkkyd0tKdml1Mm9aQXdveE9SZ3E5YVNDNTZ0UmFXa0RpY05DUzZ5TjBjLVdaZG5nbU0zRXpfaU51Zks2YUFIeGRBN3pLV0RnUGlxZGtKb0hnZTBPc2p6S01CS0d2Y1ZSVHdQZU9aNnpFdnJMOEJUTUFvaWRqXy1heWZlMzljNnFfa3c5Wk9EblgtVFczVjQwT3JkTGNKQTVKMFo3SWdFQktPMEg4MWR1OXdSNXByZU4?oc=5",
-          "published_at": "2026-12-17T11:32:52+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPUjZlenNpa1FVM1N1eEU3aHVpVWRCU0J3cGxLZGpsdWJFaFJSSVI4MndMcTdzdzdfWkdZUmJFQ2FiMlBjQzRMVTNsS2FBQ2R3bkI1LVJ6WmZTd3JEOFk0VzdZTmkwNXZXWGJXTGlPeFpZeTNWb0dfOWZ0dm1aRFRZeUh0MjNUNWN4aC1WbzY1MDBhWlVzNGJxNWp4R3Bya1NwbmZNQjdWT0pEa3RmdUlFMjd1bVBucERZNER6TzJ3b9IBzAFBVV95cUxOTmtqMWJGaDhyQVdoaFVqYWpNLXAtUkkyd0tKdml1Mm9aQXdveE9SZ3E5YVNDNTZ0UmFXa0RpY05DUz"
+          "title": "ITC looks beyond metros to expand Sunfeast Dark Fantasy as premium biscuit demand rises",
+          "source": "Storyboard18",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQa3JlOWhjaGJQQ0tMY2FOaGh4SktvTFhWSXctMG14WnQtNjhwRXNPcHQtenRMYlozOWtYQmllVXU4bzBjQUI4TVpHSC1oS25CdTJEMmotSi02T2RpNk01YkNmMTlnZWNQLUd5dXFsczFQUFd5aXNhUWFTbW51NVQ3TU9qQ1U2WS01V3VSd3dHWEZZSl95TDd1ZlIyZkVYa25xdUdrVy1MazZST3ZUZElpMC14N1luVkZWV2hONkZfY2I4a1NCclBKWFA2WE1vY0VyNjc2MWFMRTVaQVHSAeABQVVfeXFMTjV3aXZCaHBFdU9sbHh4VVdMeS1DSU9vcHVtY3FZVFY3UGh3bTc5N0s3cHdnQkFGckhiY191YmJMSXhUc0VMWW55TEJFanlncU5jMmU4RjZvNmNJNHRtM2xNMmVyVzR2a3hkMmFZbkZ5dTBMVDFDbEhoV29reW9TMDN1cGREUUo5X3gwdkdWQUplSlhjdVoxZUZVZVJTZmZoV0VyRGpya19hMzBwSUdfd2Mya2tkX3ZaMnFNMDRMLXpyVFdkdTlVbnl6NTQ1SFVOamN2VEJBcXBiVi1Mam5YeTQ?oc=5",
+          "published_at": "2026-12-19T10:01:02+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQa3JlOWhjaGJQQ0tMY2FOaGh4SktvTFhWSXctMG14WnQtNjhwRXNPcHQtenRMYlozOWtYQmllVXU4bzBjQUI4TVpHSC1oS25CdTJEMmotSi02T2RpNk01YkNmMTlnZWNQLUd5dXFsczFQUFd5aXNhUWFTbW51NVQ3TU9qQ1U2WS01V3VSd3dHWEZZSl95TDd1ZlIyZkVYa25xdUdrVy1MazZST3ZUZElpMC14N1luVkZWV2hONkZfY2I4a1NCclBKWFA2WE1vY0VyNjc2MWFMRTVaQVHSAeABQVVfeXFMTjV3aXZCaHBFdU9sbHh4VVdMeS1DSU9vcHVtY3FZVF"
+        },
+        {
+          "title": "ITC Hotels Completes 50 Years",
+          "source": "Deccan Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkg5NDVVWTlxZHRiTHJwTW5Jd3ZtZUFiajh2a1NXM285NG4ydkEyazJNUTJPWC1kc0hzNzBaUkZlclZZT3Z1NGY3ZVZscVZrWTU1OXJMUTRiejlSdlVGa0hLaXNSMTQ1bHJMcExfUzRlODdpTXRadXE0MFRMR0FULTUzYWczaUdGUHpXcUFn0gGTAUFVX3lxTE52ekFPVnZZYTRxakNxeG5wN0k4RGFwNGVrYjZVaXJKOU81QlkwNzZ3Yl93c3BZdUZ3ZkJLWnJnSE5EN2IxZDFiaUZQNmJ3U3dXRUxvYkNZS1RtNmdHXzFmRTRMYlRDMlYwT0pGMVVVQzlmWHM0X2llVWtKSl9mUjdIRmhNdVRiMnZlby1sRnZCUUpnRQ?oc=5",
+          "published_at": "2026-12-19T13:07:07+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkg5NDVVWTlxZHRiTHJwTW5Jd3ZtZUFiajh2a1NXM285NG4ydkEyazJNUTJPWC1kc0hzNzBaUkZlclZZT3Z1NGY3ZVZscVZrWTU1OXJMUTRiejlSdlVGa0hLaXNSMTQ1bHJMcExfUzRlODdpTXRadXE0MFRMR0FULTUzYWczaUdGUHpXcUFn0gGTAUFVX3lxTE52ekFPVnZZYTRxakNxeG5wN0k4RGFwNGVrYjZVaXJKOU81QlkwNzZ3Yl93c3BZdUZ3ZkJLWnJnSE5EN2IxZDFiaUZQNmJ3U3dXRUxvYkNZS1RtNmdHXzFmRTRMYlRDMlYwT0pGMVVVQzlmWH"
+        },
+        {
+          "title": "ITC Hotels’ EPIQ Collection surpasses 1,000 keys across seven destinations",
+          "source": "ET HospitalityWorld",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV084djJKamdITzJQN3ZFMktLQ29RVkpLa05CSkphRjFvd3hNclM0eDRpek84Y0k2eXlTQ3NWdGlHbGMxeUtJRUdpZGhsMDJxcGJkaUY0QU44VzVmV0xOMUJaSUs5V0pDR3dvYWxHQVNEUjR1QllEYTk4OGhHY29zTHRfeWQyWjF6OEdhTnVtclQ2b0phTl9iNjNKRm9xRzFzUVFzQlhEb1ZlMm4tZC1Sakg3YmJkV3RLUDB5RTBDbGZOeVhGcmFMOVk5Sk1Id0pScGdJZUlXNU5JZE3SAeABQVVfeXFMTllCNGhMQ1FwN01hdTFEV2Z6V0loU3F6VGF6YkdBOTdRNEJMX211Q1lfdGRvVm9RM1N3X1BrSURCODYwam1yLUhPeW9NM1l4dWlGT3U0bE5CbEFNckE3blIzUWlVemdVM2VYSFhZTTkxMHBaa3hWZ2VfeEwtSzNYaGg0V2ZOc0xXWUZjdHNkWTVUV1ZIbWxJTF8tQ0VvdDQwVXBxdC01ZVpXbUtvME5XYWJkMDNLR3F4WS1qVXBLcERmWmhqU0ozcHNtYUtKY2RRVVpjTFAwUDhVQm8xLUw3dGM?oc=5",
+          "published_at": "2026-12-18T17:56:36+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV084djJKamdITzJQN3ZFMktLQ29RVkpLa05CSkphRjFvd3hNclM0eDRpek84Y0k2eXlTQ3NWdGlHbGMxeUtJRUdpZGhsMDJxcGJkaUY0QU44VzVmV0xOMUJaSUs5V0pDR3dvYWxHQVNEUjR1QllEYTk4OGhHY29zTHRfeWQyWjF6OEdhTnVtclQ2b0phTl9iNjNKRm9xRzFzUVFzQlhEb1ZlMm4tZC1Sakg3YmJkV3RLUDB5RTBDbGZOeVhGcmFMOVk5Sk1Id0pScGdJZUlXNU5JZE3SAeABQVVfeXFMTllCNGhMQ1FwN01hdTFEV2Z6V0loU3F6VGF6YkdBOT"
         }
       ],
       "events": [],
       "sebi_mentions": [
+        {
+          "title": "Settlement order in the matter of Suumaya Industries Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html",
+          "published_at": "18 Dec, 2026 +0530",
+          "summary": "Settlement order in the matter of Suumaya Industries Limited"
+        },
         {
           "title": "General Remittance Order dated December 17, 2026 against Sunitadevi Niranjan Agarwal (PAN: ADRPS3295H) in the matter of Kalahridhaan Trendz Limited under RC No. 9311 of 2026",
           "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-sunitadevi-niranjan-agarwal-pan-adrps3295h-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9311-of-2026_106320.html",
@@ -1111,65 +1268,22 @@
           "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15935-of-2026-dated-december-15-2026-against-manish-mishra-pan-amppm6823l-dipak-dwiwedi-pan-atdpd4055c-vivek-chauhan-pan-ahppc9620a-anku-_106326.html",
           "published_at": "15 Dec, 2026 +0530",
           "summary": "Notice of Attachment of Bank and Post Office Accounts 15935 of 2026 dated December 15, 2026 against Manish Mishra (PAN:AMPPM6823L), Dipak Dwiwedi (PAN:ATDPD4055C), Vivek Chauhan (PAN:AHPPC9620A), Ankur Sharma (PAN:BMIPS3640D) and Neetu Dwivedi (PAN:CTTPD8770N) [Defaulters], jointly and severally, in the matter of Investigation in the trading activities of certain entities in the scrip of Decillion Finance Limited: under Recovery Certificate No. 9316 of 2026."
-        },
-        {
-          "title": "Notice of Demand Issued under RC No. 9338 of 2026 drawn against- Avadhut Dinkar Sathe (BCSPS7915K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
-          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9338-of-2026-drawn-against-avadhut-dinkar-sathe-bcsps7915k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106291.html",
-          "published_at": "15 Dec, 2026 +0530",
-          "summary": "Notice of Demand Issued under RC No. 9338 of 2026 drawn against- Avadhut Dinkar Sathe (BCSPS7915K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited"
-        },
-        {
-          "title": "Notice of Demand Issued under RC No. 9337 of 2026 drawn against- Avadhut Sathe Trading Academy Private Limited (AATCA1675K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
-          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9337-of-2026-drawn-against-avadhut-sathe-trading-academy-private-limited-aatca1675k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limite-_106289.html",
-          "published_at": "15 Dec, 2026 +0530",
-          "summary": "Notice of Demand Issued under RC No. 9337 of 2026 drawn against- Avadhut Sathe Trading Academy Private Limited (AATCA1675K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited"
-        },
-        {
-          "title": "Notice of Attachment of Demat Account and Mutual Fund Folio(s) 15932 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery Certificate No. 9317 of 2026.",
-          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-account-and-mutual-fund-folio-s-15932-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4-_106351.html",
-          "published_at": "14 Dec, 2026 +0530",
-          "summary": "Notice of Attachment of Demat Account and Mutual Fund Folio(s) 15932 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery "
-        },
-        {
-          "title": "Notice of Attachment of Bank and Post Office Accounts 15931 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery Certificate No. 9317 of 2026.",
-          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15931-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4055c-vi-_106322.html",
-          "published_at": "14 Dec, 2026 +0530",
-          "summary": "Notice of Attachment of Bank and Post Office Accounts 15931 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery Certifica"
-        },
-        {
-          "title": "Settlement Order in the matter of Axis Securities Limited",
-          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
-          "published_at": "14 Dec, 2026 +0530",
-          "summary": "Settlement Order in the matter of Axis Securities Limited"
-        },
-        {
-          "title": "Settlement Order in the matter of PL Capital Markets Private Limited",
-          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106259.html",
-          "published_at": "14 Dec, 2026 +0530",
-          "summary": "Settlement Order in the matter of PL Capital Markets Private Limited"
-        },
-        {
-          "title": "Final Order in respect of Oro Financial Consultants Private Limited",
-          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
-          "published_at": "11 Dec, 2026 +0530",
-          "summary": "Final Order in respect of Oro Financial Consultants Private Limited"
         }
       ],
       "price_action": {
-        "date": "2026-12-17",
-        "open": 297.9,
-        "high": 304.4,
-        "low": 292.2,
-        "close": 304.4,
-        "prev_close": 298.7,
-        "change_pct": 1.91,
-        "gap_pct": -0.27,
-        "intraday_range_pct": 4.08,
-        "volume": 21540025,
-        "avg_volume_20d": 16832970,
-        "volume_ratio": 1.28,
+        "date": "2026-12-18",
+        "open": 303.4,
+        "high": 305.65,
+        "low": 299.2,
+        "close": 305.0,
+        "prev_close": 304.4,
+        "change_pct": 0.2,
+        "gap_pct": -0.33,
+        "intraday_range_pct": 2.12,
+        "volume": 22828162,
+        "avg_volume_20d": 17058489,
+        "volume_ratio": 1.34,
         "sparkline": [
-          280.0,
           278.85,
           283.15,
           278.8,
@@ -1198,7 +1312,8 @@
           300.6,
           299.1,
           298.7,
-          304.4
+          304.4,
+          305.0
         ]
       },
       "analysis": {
@@ -1216,10 +1331,25 @@
       "notes": "Demerged from ITC, listed Jan 2025.",
       "skip_catalysts": false,
       "bse_announcements": [],
-      "nse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "ESOP/ESOS/ESPS",
+          "category": null,
+          "more_info": "ITC Hotels Limited has informed the Exchange regarding Allotment of 21540  Shares.",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/ITCHOTELS12_18122026154605_Intimation_to_stock_exchange.pdf",
+          "attached_at": "18-Dec-2026 15:47:10",
+          "source": "NSE"
+        }
+      ],
       "news": [],
       "events": [],
       "sebi_mentions": [
+        {
+          "title": "Settlement order in the matter of Suumaya Industries Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html",
+          "published_at": "18 Dec, 2026 +0530",
+          "summary": "Settlement order in the matter of Suumaya Industries Limited"
+        },
         {
           "title": "General Remittance Order dated December 17, 2026 against Sunitadevi Niranjan Agarwal (PAN: ADRPS3295H) in the matter of Kalahridhaan Trendz Limited under RC No. 9311 of 2026",
           "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-sunitadevi-niranjan-agarwal-pan-adrps3295h-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9311-of-2026_106320.html",
@@ -1261,65 +1391,22 @@
           "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15935-of-2026-dated-december-15-2026-against-manish-mishra-pan-amppm6823l-dipak-dwiwedi-pan-atdpd4055c-vivek-chauhan-pan-ahppc9620a-anku-_106326.html",
           "published_at": "15 Dec, 2026 +0530",
           "summary": "Notice of Attachment of Bank and Post Office Accounts 15935 of 2026 dated December 15, 2026 against Manish Mishra (PAN:AMPPM6823L), Dipak Dwiwedi (PAN:ATDPD4055C), Vivek Chauhan (PAN:AHPPC9620A), Ankur Sharma (PAN:BMIPS3640D) and Neetu Dwivedi (PAN:CTTPD8770N) [Defaulters], jointly and severally, in the matter of Investigation in the trading activities of certain entities in the scrip of Decillion Finance Limited: under Recovery Certificate No. 9316 of 2026."
-        },
-        {
-          "title": "Notice of Demand Issued under RC No. 9338 of 2026 drawn against- Avadhut Dinkar Sathe (BCSPS7915K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
-          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9338-of-2026-drawn-against-avadhut-dinkar-sathe-bcsps7915k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106291.html",
-          "published_at": "15 Dec, 2026 +0530",
-          "summary": "Notice of Demand Issued under RC No. 9338 of 2026 drawn against- Avadhut Dinkar Sathe (BCSPS7915K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited"
-        },
-        {
-          "title": "Notice of Demand Issued under RC No. 9337 of 2026 drawn against- Avadhut Sathe Trading Academy Private Limited (AATCA1675K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
-          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9337-of-2026-drawn-against-avadhut-sathe-trading-academy-private-limited-aatca1675k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limite-_106289.html",
-          "published_at": "15 Dec, 2026 +0530",
-          "summary": "Notice of Demand Issued under RC No. 9337 of 2026 drawn against- Avadhut Sathe Trading Academy Private Limited (AATCA1675K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited"
-        },
-        {
-          "title": "Notice of Attachment of Demat Account and Mutual Fund Folio(s) 15932 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery Certificate No. 9317 of 2026.",
-          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-account-and-mutual-fund-folio-s-15932-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4-_106351.html",
-          "published_at": "14 Dec, 2026 +0530",
-          "summary": "Notice of Attachment of Demat Account and Mutual Fund Folio(s) 15932 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery "
-        },
-        {
-          "title": "Notice of Attachment of Bank and Post Office Accounts 15931 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery Certificate No. 9317 of 2026.",
-          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15931-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4055c-vi-_106322.html",
-          "published_at": "14 Dec, 2026 +0530",
-          "summary": "Notice of Attachment of Bank and Post Office Accounts 15931 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery Certifica"
-        },
-        {
-          "title": "Settlement Order in the matter of Axis Securities Limited",
-          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
-          "published_at": "14 Dec, 2026 +0530",
-          "summary": "Settlement Order in the matter of Axis Securities Limited"
-        },
-        {
-          "title": "Settlement Order in the matter of PL Capital Markets Private Limited",
-          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106259.html",
-          "published_at": "14 Dec, 2026 +0530",
-          "summary": "Settlement Order in the matter of PL Capital Markets Private Limited"
-        },
-        {
-          "title": "Final Order in respect of Oro Financial Consultants Private Limited",
-          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
-          "published_at": "11 Dec, 2026 +0530",
-          "summary": "Final Order in respect of Oro Financial Consultants Private Limited"
         }
       ],
       "price_action": {
-        "date": "2026-12-17",
-        "open": 202.5,
-        "high": 205.23,
-        "low": 199.05,
-        "close": 204.86,
-        "prev_close": 201.54,
-        "change_pct": 1.65,
-        "gap_pct": 0.48,
-        "intraday_range_pct": 3.07,
-        "volume": 7536548,
-        "avg_volume_20d": 11226158,
-        "volume_ratio": 0.67,
+        "date": "2026-12-18",
+        "open": 204.81,
+        "high": 204.81,
+        "low": 198.5,
+        "close": 199.94,
+        "prev_close": 204.86,
+        "change_pct": -2.4,
+        "gap_pct": -0.02,
+        "intraday_range_pct": 3.08,
+        "volume": 4872703,
+        "avg_volume_20d": 11516619,
+        "volume_ratio": 0.42,
         "sparkline": [
-          173.29,
           176.53,
           174.41,
           176.9,
@@ -1348,7 +1435,8 @@
           202.83,
           201.17,
           201.54,
-          204.86
+          204.86,
+          199.94
         ]
       },
       "analysis": {
@@ -1371,20 +1459,19 @@
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-17",
-        "open": 122.0,
-        "high": 123.83,
-        "low": 120.92,
-        "close": 123.02,
-        "prev_close": 122.7,
-        "change_pct": 0.26,
-        "gap_pct": -0.57,
-        "intraday_range_pct": 2.37,
-        "volume": 3304765,
-        "avg_volume_20d": 3063071,
-        "volume_ratio": 1.08,
+        "date": "2026-12-18",
+        "open": 123.5,
+        "high": 123.81,
+        "low": 121.41,
+        "close": 122.78,
+        "prev_close": 123.02,
+        "change_pct": -0.2,
+        "gap_pct": 0.39,
+        "intraday_range_pct": 1.95,
+        "volume": 3309473,
+        "avg_volume_20d": 2972231,
+        "volume_ratio": 1.11,
         "sparkline": [
-          115.57,
           117.53,
           117.39,
           115.92,
@@ -1413,7 +1500,8 @@
           124.05,
           123.29,
           122.7,
-          123.02
+          123.02,
+          122.78
         ]
       },
       "analysis": {
@@ -1434,22 +1522,34 @@
       "nse_announcements": [],
       "news": [],
       "events": [],
-      "sebi_mentions": [],
+      "sebi_mentions": [
+        {
+          "title": "Settlement order in the matter of Suumaya Industries Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html",
+          "published_at": "18 Dec, 2026 +0530",
+          "summary": "Settlement order in the matter of Suumaya Industries Limited"
+        },
+        {
+          "title": "Order in respect of Vijay Chemical Industries India P Ltd issued under RC-3747 of 2021 drawn against Chromatic India Ltd",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/order-in-respect-of-vijay-chemical-industries-india-p-ltd-issued-under-rc-3747-of-2021-drawn-against-chromatic-india-ltd_106357.html",
+          "published_at": "17 Dec, 2026 +0530",
+          "summary": "Order in respect of Vijay Chemical Industries India P Ltd issued under RC-3747 of 2021 drawn against Chromatic India Ltd"
+        }
+      ],
       "price_action": {
-        "date": "2026-12-17",
-        "open": 138.71,
-        "high": 138.81,
-        "low": 136.11,
-        "close": NaN,
-        "prev_close": 138.81,
-        "change_pct": NaN,
-        "gap_pct": -0.07,
-        "intraday_range_pct": 1.95,
-        "volume": 270992,
-        "avg_volume_20d": 364839,
-        "volume_ratio": 0.74,
+        "date": "2026-12-18",
+        "open": 137.87,
+        "high": 138.93,
+        "low": 136.1,
+        "close": 136.43,
+        "prev_close": 137.87,
+        "change_pct": -1.04,
+        "gap_pct": 0.0,
+        "intraday_range_pct": 2.05,
+        "volume": 343659,
+        "avg_volume_20d": 353217,
+        "volume_ratio": 0.97,
         "sparkline": [
-          143.95,
           144.78,
           141.95,
           144.66,
@@ -1478,7 +1578,8 @@
           140.02,
           138.41,
           138.81,
-          NaN
+          137.87,
+          136.43
         ]
       },
       "analysis": {
@@ -1496,10 +1597,40 @@
       "notes": "Listed Jul-2025. NSE symbol is EBGNG (not GNG).",
       "skip_catalysts": false,
       "bse_announcements": [],
-      "nse_announcements": [],
-      "news": [],
+      "nse_announcements": [
+        {
+          "headline": "Action(s) initiated or orders passed",
+          "category": null,
+          "more_info": "GNG Electronics Limited has informed the Exchange about Action(s) initiated or orders passed",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/GNGNSE_19122026141013_Reg_30_Intimation_-_Conclusion.pdf",
+          "attached_at": "19-Dec-2026 14:17:03",
+          "source": "NSE"
+        }
+      ],
+      "news": [
+        {
+          "title": "GNG ELECTRONICS LIMITED Share Price - Live NSE: EBGNG Stock Price & Chart",
+          "source": "Upstox",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfM3NUVEp1WE1SWVFndzJGblRRWEJybTUtcDNVbEF3SlM2Z0hHNGU0WHQ4QTA4VDB2V2N1WDR4WWlsVmlBdWZTRUhpNlJuLS01RWE5TFVrSTBRc3ExNmZ0WEZNZmxFZmtsN29BM09SSQ?oc=5",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBfM3NUVEp1WE1SWVFndzJGblRRWEJybTUtcDNVbEF3SlM2Z0hHNGU0WHQ4QTA4VDB2V2N1WDR4WWlsVmlBdWZTRUhpNlJuLS01RWE5TFVrSTBRc3ExNmZ0WEZNZmxFZmtsN29BM09SSQ?oc=5\" target=\"_blank\">GNG ELECTRONICS LIMITED Share Price - Live NSE: EBGNG Stock Price & Chart</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Upstox</font>"
+        },
+        {
+          "title": "GNG Electronics reports 32% revenue surge in Q1FY27 on margin expansion",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSDBqVlNHdWRYSXFXaGlfVjRQeWM1eUlNeFhrNTR2b0QxdWtHRWEtamI2TnU2c3phRUQ1d2JpMm5GOEpEOUxuOEtSdExQSGpBRG5wUjJIdmFQS25LVG1Hb09GNUNSdUZVV0M0Tkx2QXJtaU9TZTM3dUFqQzRzcVE2b2djaFVKd3hfZ3YySmFXeXctVXVHaVAyeUEzY1l5UHBZMHV4MzV5MGVVTUh2VW5kNlRpZ2ZPNzd2OVRtYw?oc=5",
+          "published_at": "2026-12-18T20:37:48+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPSDBqVlNHdWRYSXFXaGlfVjRQeWM1eUlNeFhrNTR2b0QxdWtHRWEtamI2TnU2c3phRUQ1d2JpMm5GOEpEOUxuOEtSdExQSGpBRG5wUjJIdmFQS25LVG1Hb09GNUNSdUZVV0M0Tkx2QXJtaU9TZTM3dUFqQzRzcVE2b2djaFVKd3hfZ3YySmFXeXctVXVHaVAyeUEzY1l5UHBZMHV4MzV5MGVVTUh2VW5kNlRpZ2ZPNzd2OVRtYw?oc=5\" target=\"_blank\">GNG Electronics reports 32% revenue surge in Q1FY27 on margin expansion</"
+        }
+      ],
       "events": [],
       "sebi_mentions": [
+        {
+          "title": "Settlement order in the matter of Suumaya Industries Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html",
+          "published_at": "18 Dec, 2026 +0530",
+          "summary": "Settlement order in the matter of Suumaya Industries Limited"
+        },
         {
           "title": "General Remittance Order dated December 17, 2026 against Sunitadevi Niranjan Agarwal (PAN: ADRPS3295H) in the matter of Kalahridhaan Trendz Limited under RC No. 9311 of 2026",
           "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-sunitadevi-niranjan-agarwal-pan-adrps3295h-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9311-of-2026_106320.html",
@@ -1541,65 +1672,22 @@
           "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15935-of-2026-dated-december-15-2026-against-manish-mishra-pan-amppm6823l-dipak-dwiwedi-pan-atdpd4055c-vivek-chauhan-pan-ahppc9620a-anku-_106326.html",
           "published_at": "15 Dec, 2026 +0530",
           "summary": "Notice of Attachment of Bank and Post Office Accounts 15935 of 2026 dated December 15, 2026 against Manish Mishra (PAN:AMPPM6823L), Dipak Dwiwedi (PAN:ATDPD4055C), Vivek Chauhan (PAN:AHPPC9620A), Ankur Sharma (PAN:BMIPS3640D) and Neetu Dwivedi (PAN:CTTPD8770N) [Defaulters], jointly and severally, in the matter of Investigation in the trading activities of certain entities in the scrip of Decillion Finance Limited: under Recovery Certificate No. 9316 of 2026."
-        },
-        {
-          "title": "Notice of Demand Issued under RC No. 9338 of 2026 drawn against- Avadhut Dinkar Sathe (BCSPS7915K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
-          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9338-of-2026-drawn-against-avadhut-dinkar-sathe-bcsps7915k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106291.html",
-          "published_at": "15 Dec, 2026 +0530",
-          "summary": "Notice of Demand Issued under RC No. 9338 of 2026 drawn against- Avadhut Dinkar Sathe (BCSPS7915K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited"
-        },
-        {
-          "title": "Notice of Demand Issued under RC No. 9337 of 2026 drawn against- Avadhut Sathe Trading Academy Private Limited (AATCA1675K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
-          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9337-of-2026-drawn-against-avadhut-sathe-trading-academy-private-limited-aatca1675k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limite-_106289.html",
-          "published_at": "15 Dec, 2026 +0530",
-          "summary": "Notice of Demand Issued under RC No. 9337 of 2026 drawn against- Avadhut Sathe Trading Academy Private Limited (AATCA1675K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited"
-        },
-        {
-          "title": "Notice of Attachment of Demat Account and Mutual Fund Folio(s) 15932 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery Certificate No. 9317 of 2026.",
-          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-account-and-mutual-fund-folio-s-15932-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4-_106351.html",
-          "published_at": "14 Dec, 2026 +0530",
-          "summary": "Notice of Attachment of Demat Account and Mutual Fund Folio(s) 15932 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery "
-        },
-        {
-          "title": "Notice of Attachment of Bank and Post Office Accounts 15931 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery Certificate No. 9317 of 2026.",
-          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15931-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4055c-vi-_106322.html",
-          "published_at": "14 Dec, 2026 +0530",
-          "summary": "Notice of Attachment of Bank and Post Office Accounts 15931 of 2026 dated December 14, 2026 against Manish Mishra (PAN: AMPPM6823L), Anshu Mishra (PAN: BMIPS3480H), Dipak Dwiwedi (PAN: ATDPD4055C), Vivek Chauhan (PAN: AHPPC9620A), Ankur Sharma (PAN: BMIPS3640D), Abhay Dwivedi (PAN: CWYPD8949K), Neetu Dwivedi (PAN: CTTPD8770N), Pallavi (PAN: BRTPP3401M), and Amrit Pal Singh (PAN: DTMPS0895B), [Defaulters], jointly and severally, in the matter of Decillion Finance Limited: under Recovery Certifica"
-        },
-        {
-          "title": "Settlement Order in the matter of Axis Securities Limited",
-          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
-          "published_at": "14 Dec, 2026 +0530",
-          "summary": "Settlement Order in the matter of Axis Securities Limited"
-        },
-        {
-          "title": "Settlement Order in the matter of PL Capital Markets Private Limited",
-          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106259.html",
-          "published_at": "14 Dec, 2026 +0530",
-          "summary": "Settlement Order in the matter of PL Capital Markets Private Limited"
-        },
-        {
-          "title": "Final Order in respect of Oro Financial Consultants Private Limited",
-          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
-          "published_at": "11 Dec, 2026 +0530",
-          "summary": "Final Order in respect of Oro Financial Consultants Private Limited"
         }
       ],
       "price_action": {
-        "date": "2026-12-17",
-        "open": 420.1,
-        "high": 457.0,
-        "low": 419.15,
-        "close": 437.6,
-        "prev_close": 417.0,
-        "change_pct": 4.94,
-        "gap_pct": 0.74,
-        "intraday_range_pct": 9.08,
-        "volume": 948415,
-        "avg_volume_20d": 472355,
-        "volume_ratio": 2.01,
+        "date": "2026-12-18",
+        "open": 455.0,
+        "high": 458.0,
+        "low": 430.3,
+        "close": 439.35,
+        "prev_close": 437.6,
+        "change_pct": 0.4,
+        "gap_pct": 3.98,
+        "intraday_range_pct": 6.33,
+        "volume": 383426,
+        "avg_volume_20d": 498836,
+        "volume_ratio": 0.77,
         "sparkline": [
-          728.9,
           729.55,
           584.35,
           551.2,
@@ -1628,7 +1716,8 @@
           446.45,
           422.3,
           417.0,
-          437.6
+          437.6,
+          439.35
         ]
       },
       "analysis": {
