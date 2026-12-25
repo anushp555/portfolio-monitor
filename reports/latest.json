@@ -1,7 +1,7 @@
 {
-  "report_date": "2026-12-24",
-  "trading_day": "2026-12-23",
-  "generated_at": "2026-12-24T09:01:17.015971+05:30",
+  "report_date": "2026-12-25",
+  "trading_day": "2026-12-24",
+  "generated_at": "2026-12-25T09:01:08.771773+05:30",
   "stocks": [
     {
       "symbol": "TMCV",
@@ -11,24 +11,31 @@
       "skip_catalysts": false,
       "bse_announcements": [],
       "nse_announcements": [],
-      "news": [],
+      "news": [
+        {
+          "title": "Tata Motors Limited Market Cap – NSE:TMCV",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qUDMwaExGNTRZem9yYTI5NDQ5MTF0Tzh2NXREYkRZU1ZDRDBGSURMWWhZam1neWxEUVNRN2dIZUQwMVlpclhCNC0xR0c3REYyak5SOWlWdHg3UnJ1YlVobUp0VmV6TWJBbU5LMHA5aHhNT2RETFE?oc=5",
+          "published_at": "2026-12-24T00:59:27+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1qUDMwaExGNTRZem9yYTI5NDQ5MTF0Tzh2NXREYkRZU1ZDRDBGSURMWWhZam1neWxEUVNRN2dIZUQwMVlpclhCNC0xR0c3REYyak5SOWlWdHg3UnJ1YlVobUp0VmV6TWJBbU5LMHA5aHhNT2RETFE?oc=5\" target=\"_blank\">Tata Motors Limited Market Cap – NSE:TMCV</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>"
+        }
+      ],
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-23",
-        "open": 402.3,
-        "high": 409.0,
-        "low": 401.1,
-        "close": 407.65,
-        "prev_close": 402.7,
-        "change_pct": 1.23,
-        "gap_pct": -0.1,
-        "intraday_range_pct": 1.96,
-        "volume": 4710378,
-        "avg_volume_20d": 7399805,
-        "volume_ratio": 0.64,
+        "date": "2026-12-24",
+        "open": 405.0,
+        "high": 408.0,
+        "low": 399.0,
+        "close": 401.1,
+        "prev_close": 407.65,
+        "change_pct": -1.61,
+        "gap_pct": -0.65,
+        "intraday_range_pct": 2.21,
+        "volume": 2539574,
+        "avg_volume_20d": 7197753,
+        "volume_ratio": 0.35,
         "sparkline": [
-          446.05,
           453.4,
           433.55,
           428.25,
@@ -57,7 +64,8 @@
           425.95,
           412.85,
           402.7,
-          407.65
+          407.65,
+          401.1
         ]
       },
       "analysis": {
@@ -88,20 +96,19 @@
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-23",
-        "open": 249.0,
-        "high": 253.4,
-        "low": 248.3,
-        "close": 253.0,
-        "prev_close": 250.65,
-        "change_pct": 0.94,
-        "gap_pct": -0.66,
-        "intraday_range_pct": 2.03,
-        "volume": 5888001,
-        "avg_volume_20d": 10573566,
-        "volume_ratio": 0.56,
+        "date": "2026-12-24",
+        "open": 251.9,
+        "high": 253.95,
+        "low": 248.25,
+        "close": 249.75,
+        "prev_close": 253.0,
+        "change_pct": -1.28,
+        "gap_pct": -0.43,
+        "intraday_range_pct": 2.25,
+        "volume": 6742771,
+        "avg_volume_20d": 10239609,
+        "volume_ratio": 0.66,
         "sparkline": [
-          299.25,
           297.25,
           287.4,
           262.4,
@@ -130,7 +137,8 @@
           257.1,
           251.15,
           250.65,
-          253.0
+          253.0,
+          249.75
         ]
       },
       "analysis": {
@@ -150,17 +158,23 @@
       "bse_announcements": [],
       "nse_announcements": [
         {
-          "headline": "Updates",
+          "headline": "ESOP/ESOS/ESPS",
           "category": "Banks",
-          "more_info": "ICICI Bank Limited has informed the Exchange regarding 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015'.",
-          "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_23122026140049_NSEBSE23122026.pdf",
-          "attached_at": "23-Dec-2026 14:01:46",
+          "more_info": "ICICI Bank Limited has informed the Exchange regarding Allotment of 193568  Shares.",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_24122026115715_Lettertoexchange.pdf",
+          "attached_at": "24-Dec-2026 11:58:25",
           "source": "NSE"
         }
       ],
       "news": [],
       "events": [],
       "sebi_mentions": [
+        {
+          "title": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15939 & 15940 of 2026 dated December 23, 2026 against Saket Jalan  (PAN: ABSPJ5836A) [Defaulter] In the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan. under Recovery Certificate No. 9329 of 2026",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15939-and-15940-of-2026-dated-december-23-2026-against-saket-jalan-pan-abspj5836a-defaulter-in-the-matter-of-orange-rich-finan-_106486.html",
+          "published_at": "23 Dec, 2026 +0530",
+          "summary": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15939 & 15940 of 2026 dated December 23, 2026 against Saket Jalan  (PAN: ABSPJ5836A) [Defaulter] In the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan. under Recovery Certificate No. 9329 of 2026"
+        },
         {
           "title": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15937 & 15938 of 2026 dated December 21, 2026 against Tirumala Lakshmi Venkata Ramesh  (PAN: ADMPT9962D) [Defaulter] In the matter of Shares Bazaar Pvt Ltd.- Research Analyst. under Recovery Certificate No. 9330 of 2026",
           "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15937-and-15938-of-2026-dated-december-21-2026-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-defaulter-in-the-matter-_106453.html",
@@ -169,20 +183,19 @@
         }
       ],
       "price_action": {
-        "date": "2026-12-23",
-        "open": 1612.1,
-        "high": 1640.8,
-        "low": 1608.6,
-        "close": 1632.1,
-        "prev_close": 1620.0,
-        "change_pct": 0.75,
-        "gap_pct": -0.49,
-        "intraday_range_pct": 1.99,
-        "volume": 8457398,
-        "avg_volume_20d": 12458209,
-        "volume_ratio": 0.68,
+        "date": "2026-12-24",
+        "open": 1630.0,
+        "high": 1639.3,
+        "low": 1622.5,
+        "close": 1630.0,
+        "prev_close": 1632.1,
+        "change_pct": -0.13,
+        "gap_pct": -0.13,
+        "intraday_range_pct": 1.03,
+        "volume": 8030941,
+        "avg_volume_20d": 11931960,
+        "volume_ratio": 0.67,
         "sparkline": [
-          1571.6,
           1590.0,
           1583.6,
           1585.0,
@@ -211,7 +224,8 @@
           1636.3,
           1624.4,
           1620.0,
-          1632.1
+          1632.1,
+          1630.0
         ]
       },
       "analysis": {
@@ -234,20 +248,19 @@
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-23",
-        "open": 588.0,
-        "high": 590.95,
-        "low": 581.25,
-        "close": 587.3,
-        "prev_close": 587.5,
-        "change_pct": -0.03,
-        "gap_pct": 0.09,
-        "intraday_range_pct": 1.65,
-        "volume": 854841,
-        "avg_volume_20d": 2881862,
-        "volume_ratio": 0.3,
+        "date": "2026-12-24",
+        "open": 587.3,
+        "high": 592.95,
+        "low": 583.15,
+        "close": 583.15,
+        "prev_close": 587.3,
+        "change_pct": -0.71,
+        "gap_pct": 0.0,
+        "intraday_range_pct": 1.67,
+        "volume": 765831,
+        "avg_volume_20d": 2505634,
+        "volume_ratio": 0.31,
         "sparkline": [
-          573.55,
           597.8,
           592.25,
           604.5,
@@ -276,7 +289,8 @@
           596.7,
           590.3,
           587.5,
-          587.3
+          587.3,
+          583.15
         ]
       },
       "analysis": {
@@ -297,15 +311,21 @@
       "nse_announcements": [],
       "news": [
         {
-          "title": "Bandhan Bank Ltd. Market Cap – NSE:BANDHANBNK",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hVnpsVDZrNGlyQmpGbXN1bjBHdTBfNFFQYkJNQ2dVakNFZVdwZTlDRXdTTGo5bHlpT09UMkhPZ3UwT0RmeFRSaXZETlVmQVoxSDllVzZraDBuTmUycTNnU3FGMTNxOC0xQV9KUHZTdnlWek9UcjJMNnVmei1xUQ?oc=5",
-          "published_at": "2026-12-23T11:18:24+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5hVnpsVDZrNGlyQmpGbXN1bjBHdTBfNFFQYkJNQ2dVakNFZVdwZTlDRXdTTGo5bHlpT09UMkhPZ3UwT0RmeFRSaXZETlVmQVoxSDllVzZraDBuTmUycTNnU3FGMTNxOC0xQV9KUHZTdnlWek9UcjJMNnVmei1xUQ?oc=5\" target=\"_blank\">Bandhan Bank Ltd. Market Cap – NSE:BANDHANBNK</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>"
+          "title": "Bandhan Bank Ltd (BANDHANBNK: NSE) Stock price and news – Google Finance",
+          "source": "Google",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1NzZvdkM2XzJRal9sa1NaSWY2WW5JMnNCM2ZtYUJ3QlJTVUEyOVNkZVBmMDF6dmZWa1Z5Vlc3U1JRQTZxaWlLOWF3bDVIdTVXWXN0R1pSOFFmQUJXR1FwaFN0cTBHRURFTDhrdw?oc=5",
+          "published_at": "2026-12-24T10:08:07+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFB1NzZvdkM2XzJRal9sa1NaSWY2WW5JMnNCM2ZtYUJ3QlJTVUEyOVNkZVBmMDF6dmZWa1Z5Vlc3U1JRQTZxaWlLOWF3bDVIdTVXWXN0R1pSOFFmQUJXR1FwaFN0cTBHRURFTDhrdw?oc=5\" target=\"_blank\">Bandhan Bank Ltd (BANDHANBNK: NSE) Stock price and news – Google Finance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Google</font>"
         }
       ],
       "events": [],
       "sebi_mentions": [
+        {
+          "title": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15939 & 15940 of 2026 dated December 23, 2026 against Saket Jalan  (PAN: ABSPJ5836A) [Defaulter] In the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan. under Recovery Certificate No. 9329 of 2026",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15939-and-15940-of-2026-dated-december-23-2026-against-saket-jalan-pan-abspj5836a-defaulter-in-the-matter-of-orange-rich-finan-_106486.html",
+          "published_at": "23 Dec, 2026 +0530",
+          "summary": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15939 & 15940 of 2026 dated December 23, 2026 against Saket Jalan  (PAN: ABSPJ5836A) [Defaulter] In the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan. under Recovery Certificate No. 9329 of 2026"
+        },
         {
           "title": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15937 & 15938 of 2026 dated December 21, 2026 against Tirumala Lakshmi Venkata Ramesh  (PAN: ADMPT9962D) [Defaulter] In the matter of Shares Bazaar Pvt Ltd.- Research Analyst. under Recovery Certificate No. 9330 of 2026",
           "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15937-and-15938-of-2026-dated-december-21-2026-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-defaulter-in-the-matter-_106453.html",
@@ -314,20 +334,19 @@
         }
       ],
       "price_action": {
-        "date": "2026-12-23",
-        "open": 149.89,
-        "high": 152.85,
-        "low": 149.55,
-        "close": 151.99,
-        "prev_close": 149.51,
-        "change_pct": 1.66,
-        "gap_pct": 0.25,
-        "intraday_range_pct": 2.21,
-        "volume": 5870658,
-        "avg_volume_20d": 7942782,
-        "volume_ratio": 0.74,
+        "date": "2026-12-24",
+        "open": 151.0,
+        "high": 152.9,
+        "low": 150.87,
+        "close": NaN,
+        "prev_close": 151.99,
+        "change_pct": NaN,
+        "gap_pct": -0.65,
+        "intraday_range_pct": 1.34,
+        "volume": 4953472,
+        "avg_volume_20d": 7831658,
+        "volume_ratio": 0.63,
         "sparkline": [
-          171.55,
           175.78,
           172.88,
           172.9,
@@ -356,7 +375,8 @@
           154.38,
           152.85,
           149.51,
-          151.99
+          151.99,
+          NaN
         ]
       },
       "analysis": {
@@ -377,30 +397,29 @@
       "nse_announcements": [],
       "news": [
         {
-          "title": "IDFC First Bank Share Price - Live NSE: IDFCFIRSTB Stock Price & Chart",
-          "source": "Upstox",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TY2xoOFhmaXRGMk92QlRZRkNPSkR4R01IaVozSmJsaHBkd0Z2ZHo5MHVYTkdKejZGWVJJRjhhU0dfZVhEUEtjdU0zaG1CS1BrR0h5X1JMNHljUFNXNnhPUzFvTkNzeUhDZ29tc0JEZw?oc=5",
-          "published_at": "2026-12-23T04:23:58+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5TY2xoOFhmaXRGMk92QlRZRkNPSkR4R01IaVozSmJsaHBkd0Z2ZHo5MHVYTkdKejZGWVJJRjhhU0dfZVhEUEtjdU0zaG1CS1BrR0h5X1JMNHljUFNXNnhPUzFvTkNzeUhDZ29tc0JEZw?oc=5\" target=\"_blank\">IDFC First Bank Share Price - Live NSE: IDFCFIRSTB Stock Price & Chart</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Upstox</font>"
+          "title": "IDFC First Bank Ltd. Market Cap – NSE:IDFCFIRSTB",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwWTZhdjBfbGlhejNhdWlIb3JCdlVtNFY5X216ajJFTzZsSDF3ZzFzblhBVU9JdVd5bDA5RVp2T0pkMHo5cVBvUEhNbzEzTElOYk1JamFESl9IeENVaHltd3E3UGNlVnpkNGszMGFBYmlxNXpVUS1nc1ZHdk9xQQ?oc=5",
+          "published_at": "2026-12-24T12:29:34+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFAwWTZhdjBfbGlhejNhdWlIb3JCdlVtNFY5X216ajJFTzZsSDF3ZzFzblhBVU9JdVd5bDA5RVp2T0pkMHo5cVBvUEhNbzEzTElOYk1JamFESl9IeENVaHltd3E3UGNlVnpkNGszMGFBYmlxNXpVUS1nc1ZHdk9xQQ?oc=5\" target=\"_blank\">IDFC First Bank Ltd. Market Cap – NSE:IDFCFIRSTB</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>"
         }
       ],
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-23",
-        "open": 80.81,
-        "high": 81.23,
-        "low": 79.7,
-        "close": 81.0,
+        "date": "2026-12-24",
+        "open": 81.0,
+        "high": 81.3,
+        "low": 79.44,
+        "close": 80.13,
         "prev_close": 81.0,
-        "change_pct": 0.0,
-        "gap_pct": -0.23,
-        "intraday_range_pct": 1.89,
-        "volume": 29742626,
-        "avg_volume_20d": 22686368,
-        "volume_ratio": 1.31,
+        "change_pct": -1.07,
+        "gap_pct": 0.0,
+        "intraday_range_pct": 2.3,
+        "volume": 15446104,
+        "avg_volume_20d": 22203573,
+        "volume_ratio": 0.7,
         "sparkline": [
-          80.23,
           80.93,
           79.54,
           81.3,
@@ -429,7 +448,8 @@
           81.47,
           80.25,
           81.0,
-          81.0
+          81.0,
+          80.13
         ]
       },
       "analysis": {
@@ -447,7 +467,16 @@
       "notes": null,
       "skip_catalysts": false,
       "bse_announcements": [],
-      "nse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "Updates",
+          "category": null,
+          "more_info": "Capri Global Capital Limited has informed the Exchange regarding 'Interest Payment Certificate for Debt listed on BSE.'",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/CGCL_24122026171059_InterestPaymentCertificate.pdf",
+          "attached_at": "24-Dec-2026 17:13:51",
+          "source": "NSE"
+        }
+      ],
       "news": [],
       "events": [],
       "sebi_mentions": [
@@ -459,20 +488,19 @@
         }
       ],
       "price_action": {
-        "date": "2026-12-23",
-        "open": 209.0,
-        "high": 229.5,
-        "low": 209.0,
-        "close": 225.76,
-        "prev_close": 199.04,
-        "change_pct": 13.42,
-        "gap_pct": 5.0,
-        "intraday_range_pct": 10.3,
-        "volume": 99098506,
-        "avg_volume_20d": 8395309,
-        "volume_ratio": 11.8,
+        "date": "2026-12-24",
+        "open": 222.75,
+        "high": 231.63,
+        "low": 209.01,
+        "close": 216.1,
+        "prev_close": 225.76,
+        "change_pct": -4.28,
+        "gap_pct": -1.33,
+        "intraday_range_pct": 10.02,
+        "volume": 43208505,
+        "avg_volume_20d": 12934877,
+        "volume_ratio": 3.34,
         "sparkline": [
-          244.34,
           245.62,
           246.27,
           241.26,
@@ -501,7 +529,8 @@
           257.74,
           238.33,
           199.04,
-          225.76
+          225.76,
+          216.1
         ]
       },
       "analysis": {
@@ -519,42 +548,32 @@
       "notes": null,
       "skip_catalysts": false,
       "bse_announcements": [],
-      "nse_announcements": [
-        {
-          "headline": "Trading Window",
-          "category": "Power",
-          "more_info": "Tata Power Company Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-          "pdf_url": "https://nsearchives.nseindia.in/corporate/KSTPCL_23122026120919_COVER.pdf",
-          "attached_at": "23-Dec-2026 12:11:05",
-          "source": "NSE"
-        }
-      ],
+      "nse_announcements": [],
       "news": [
         {
-          "title": "Tata Power TATAPOWER Trading Window Closure Dec 2026",
-          "source": "Kalkine India",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcmhFMHpwc2VRaHJmR2NrM29qSWU5bWlmSjBWQlphYmcxVHVIcEJaUEU2ZGgzeTJseVpZamxhX0xJQmEzMXplMTFVUFlsVGQ2VHRGOGZFYjdJeHh0Zlo3b3JGendiNktMeHR4MDVRZE54bXUtX0JSdTVHMTk1TlhHbTdFeU9rNjBFTGtVOW1KYVVXb0ZJQVlxRUdPWVZjWUdlOTVoZWRrZF85MGtGYkIyYnBZM1lEWkFaSjVONXA1VVJfckd3ZGc?oc=5",
-          "published_at": "2026-12-23T06:41:00+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOcmhFMHpwc2VRaHJmR2NrM29qSWU5bWlmSjBWQlphYmcxVHVIcEJaUEU2ZGgzeTJseVpZamxhX0xJQmEzMXplMTFVUFlsVGQ2VHRGOGZFYjdJeHh0Zlo3b3JGendiNktMeHR4MDVRZE54bXUtX0JSdTVHMTk1TlhHbTdFeU9rNjBFTGtVOW1KYVVXb0ZJQVlxRUdPWVZjWUdlOTVoZWRrZF85MGtGYkIyYnBZM1lEWkFaSjVONXA1VVJfckd3ZGc?oc=5\" target=\"_blank\">Tata Power TATAPOWER Trading Window Closure Dec 2026</a>&nbs"
+          "title": "TATAPOWER Share Price Today - Tata Power on NSE/BSE",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MN2F0dk5yNUpTeDZEM2FBMXJVS2tkOGRjSlNITTNLTEoycFl3MDRjZlg0QmhmbU1SRWNuLXhXRHBUUEV1SzZRdTJ4a1V2dnZmX2Rsdw?oc=5",
+          "published_at": "2026-12-24T16:49:55+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MN2F0dk5yNUpTeDZEM2FBMXJVS2tkOGRjSlNITTNLTEoycFl3MDRjZlg0QmhmbU1SRWNuLXhXRHBUUEV1SzZRdTJ4a1V2dnZmX2Rsdw?oc=5\" target=\"_blank\">TATAPOWER Share Price Today - Tata Power on NSE/BSE</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">scanx.trade</font>"
         }
       ],
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-23",
-        "open": 322.1,
-        "high": 323.95,
-        "low": 316.7,
-        "close": 318.9,
-        "prev_close": 322.6,
-        "change_pct": -1.15,
-        "gap_pct": -0.15,
-        "intraday_range_pct": 2.25,
-        "volume": 2997925,
-        "avg_volume_20d": 5386479,
-        "volume_ratio": 0.56,
+        "date": "2026-12-24",
+        "open": 318.8,
+        "high": 321.9,
+        "low": 314.6,
+        "close": 316.9,
+        "prev_close": 318.9,
+        "change_pct": -0.63,
+        "gap_pct": -0.03,
+        "intraday_range_pct": 2.29,
+        "volume": 3578778,
+        "avg_volume_20d": 4967719,
+        "volume_ratio": 0.72,
         "sparkline": [
-          360.0,
           357.0,
           348.0,
           345.5,
@@ -583,7 +602,8 @@
           322.95,
           324.4,
           322.6,
-          318.9
+          318.9,
+          316.9
         ]
       },
       "analysis": {
@@ -601,25 +621,48 @@
       "notes": null,
       "skip_catalysts": false,
       "bse_announcements": [],
-      "nse_announcements": [],
-      "news": [],
+      "nse_announcements": [
+        {
+          "headline": "Trading Window",
+          "category": "Electrical Equipment",
+          "more_info": "Suzlon Energy Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/SUZLON1_24122026150920_Suzlon24122026.pdf",
+          "attached_at": "24-Dec-2026 15:09:47",
+          "source": "NSE"
+        }
+      ],
+      "news": [
+        {
+          "title": "The world’s most consequential conversations. India’s growing global influence. A platform bringing the two into focus. Introducing The India Exchange @ Davos 2027, Presented by Network18, Co-Presented by Essar and Energy Partner Suzlon. Exploring the",
+          "source": "LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0JCLS14VjdBb2VPeGRyWTBONmhHblN2alhsZGlyQ2ZYNmEydmY2Rl9IZk9ua1RQVzQ4c1k1N3lUWGRrWFdLaDdWd285cUhNZFl0Z1NBTDRNcmpOVlJSLW1RdTdLNkpjdXB6YW9sT2F1c2lTcC1tbjExUEFsUHp1Qkl0Y000ZnBreVFPdWpjdlV2XzFMajM1ejJDdWN6aloyNGNTeDdLWTQxZjM1UXc?oc=5",
+          "published_at": "2026-12-24T14:27:41+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0JCLS14VjdBb2VPeGRyWTBONmhHblN2alhsZGlyQ2ZYNmEydmY2Rl9IZk9ua1RQVzQ4c1k1N3lUWGRrWFdLaDdWd285cUhNZFl0Z1NBTDRNcmpOVlJSLW1RdTdLNkpjdXB6YW9sT2F1c2lTcC1tbjExUEFsUHp1Qkl0Y000ZnBreVFPdWpjdlV2XzFMajM1ejJDdWN6aloyNGNTeDdLWTQxZjM1UXc?oc=5\" target=\"_blank\">The world’s most consequential conversations. India’s growing global influence. A platform b"
+        },
+        {
+          "title": "Suzlon Energy to attend investor conferences from Aug 19 to Sep 1",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSGZLa0pmVWZITjJnY2gzUjNHSnF6U0pXUlBrVlFYOG1DZk5veGpQRjhpNzZmT3BUWDJwaXpOU3lVMl9OaVo1OGE5S0h3S1lOeHNmRk1hOEJ0akx1ZkV1T3BacE1zb0hIdDRwd2VSakV2U3BBakRPMlh2aWRVaWw5RTd1MjFKM1JvdHJQTS1fUmNYMVpXWkhhSHhkV2tBZTlSZFVKNDJNMDJ5T3hNRDZ3ZQ?oc=5",
+          "published_at": "2026-12-24T00:58:02+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNSGZLa0pmVWZITjJnY2gzUjNHSnF6U0pXUlBrVlFYOG1DZk5veGpQRjhpNzZmT3BUWDJwaXpOU3lVMl9OaVo1OGE5S0h3S1lOeHNmRk1hOEJ0akx1ZkV1T3BacE1zb0hIdDRwd2VSakV2U3BBakRPMlh2aWRVaWw5RTd1MjFKM1JvdHJQTS1fUmNYMVpXWkhhSHhkV2tBZTlSZFVKNDJNMDJ5T3hNRDZ3ZQ?oc=5\" target=\"_blank\">Suzlon Energy to attend investor conferences from Aug 19 to Sep 1</a>&nbsp;&nbsp;<font co"
+        }
+      ],
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-23",
-        "open": 31.0,
-        "high": 31.86,
-        "low": 30.73,
-        "close": 31.3,
-        "prev_close": 31.02,
-        "change_pct": 0.9,
-        "gap_pct": -0.06,
-        "intraday_range_pct": 3.64,
-        "volume": 59756836,
-        "avg_volume_20d": 50154026,
-        "volume_ratio": 1.19,
+        "date": "2026-12-24",
+        "open": 31.3,
+        "high": 31.54,
+        "low": 31.0,
+        "close": 31.0,
+        "prev_close": 31.3,
+        "change_pct": -0.96,
+        "gap_pct": 0.0,
+        "intraday_range_pct": 1.73,
+        "volume": 45882912,
+        "avg_volume_20d": 50937928,
+        "volume_ratio": 0.9,
         "sparkline": [
-          38.88,
           38.86,
           38.25,
           37.43,
@@ -648,7 +691,8 @@
           33.46,
           31.98,
           31.02,
-          31.3
+          31.3,
+          31.0
         ]
       },
       "analysis": {
@@ -666,82 +710,49 @@
       "notes": null,
       "skip_catalysts": false,
       "bse_announcements": [],
-      "nse_announcements": [],
-      "news": [
+      "nse_announcements": [
         {
-          "title": "IREDA shares jump 10%, most in eight months, trim December and 2026 losses; Here's why",
-          "source": "CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMlZmc0MyclhLdUpLRTFUWjRiMDU0Z0tJc2xONlc5Q2d4Nm1TbHF3N0dRWW5POUVpVlRROE5GanR0RWtVay1qVEVPR1hZbXRZeGlLUjI5WlU5UHd0OHdVYThnSmp1S2VsLXdzRzFxcnk0MTdKeVpBcmlyZTV3Y3hXYm1Qd0ZGU0pXYTBYOTlMbV9fLXYzRk16UHJvWHc2cVQ5UlU4cWlqclNRbDd0WFlTdWFLWm1nSHRwSDQwVDBLVXJxdmZKUHdjRXVUZmhldkRy0gHWAUFVX3lxTE9UcmZWd0VKcmRQWEFkT0paZ1F5aGxZYWN6c2w2VEd5VGFnbzlBT2cwTnpXMWhVQ1ZWNlVSUmVEZEdlMkxTUVBHZ0hoX2VVNThXQ1l5X0VGMWxmMjJISW9VRFRmX0JoNmo4SkowQ3hBd0dXTFVsSXZncGxIeV94UHdxVG5MNDJ0amtZN3JPZUNua1dONW56dEF4Qm5wZ3UtSHFRSkVRNU9FSElZOFZjYW5NcHJQMEJnanBUMnJZN1MtVU8yX0FMdjJsOTdyalY1Qk1oNjcxYVE?oc=5",
-          "published_at": "2026-12-23T04:49:46+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMlZmc0MyclhLdUpLRTFUWjRiMDU0Z0tJc2xONlc5Q2d4Nm1TbHF3N0dRWW5POUVpVlRROE5GanR0RWtVay1qVEVPR1hZbXRZeGlLUjI5WlU5UHd0OHdVYThnSmp1S2VsLXdzRzFxcnk0MTdKeVpBcmlyZTV3Y3hXYm1Qd0ZGU0pXYTBYOTlMbV9fLXYzRk16UHJvWHc2cVQ5UlU4cWlqclNRbDd0WFlTdWFLWm1nSHRwSDQwVDBLVXJxdmZKUHdjRXVUZmhldkRy0gHWAUFVX3lxTE9UcmZWd0VKcmRQWEFkT0paZ1F5aGxZYWN6c2w2VEd5VGFnbzlBT2cwTn"
+          "headline": "Trading Window",
+          "category": null,
+          "more_info": "Indian Renewable Energy Development Agency Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/IREDAEQ_24122026191357_ClosureofTradingWindow31122026.pdf",
+          "attached_at": "24-Dec-2026 19:14:28",
+          "source": "NSE"
         },
         {
-          "title": "IREDA Share Price Surges Over 10% After Six Consecutive Sessions of Losses as Trading Volumes More Than Double",
-          "source": "Kotak Neo",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaEpKeGpMblhtVUJhT0JGanVSUDRqUTNiTWhmUnNwNWRpS09mQ3BBMVh2ZVJQbFZtS3pkaTBEakVqYlFYRDhzTjZOdEdCSWRBdmZKcEFmQUllUm5tZktydEdaSWxodGo5SXJnMG5oX0hZSlp3Q0pNRXRRbkxfbnkyY0doY1BwV1JQenBpb1MzUmgxQkRkQ3doUlh5TEw5aHNkVEF2ZFJDeFdKZnJoZDBlYThtMGFVUXpFVXJMNGZLTVl0NGhFc0luZVlZc01QOGRzcHJKY0RRNXJFdGV3UXVTXw?oc=5",
-          "published_at": "2026-12-23T05:48:12+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaEpKeGpMblhtVUJhT0JGanVSUDRqUTNiTWhmUnNwNWRpS09mQ3BBMVh2ZVJQbFZtS3pkaTBEakVqYlFYRDhzTjZOdEdCSWRBdmZKcEFmQUllUm5tZktydEdaSWxodGo5SXJnMG5oX0hZSlp3Q0pNRXRRbkxfbnkyY0doY1BwV1JQenBpb1MzUmgxQkRkQ3doUlh5TEw5aHNkVEF2ZFJDeFdKZnJoZDBlYThtMGFVUXpFVXJMNGZLTVl0NGhFc0luZVlZc01QOGRzcHJKY0RRNXJFdGV3UXVTXw?oc=5\" target=\"_blank\">IREDA Share Price Surges "
+          "headline": "Updates",
+          "category": null,
+          "more_info": "Indian Renewable Energy Development Agency Limited has informed the Exchange regarding 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/IREDAEQ_24122026184021_PostIntimationBM.pdf",
+          "attached_at": "24-Dec-2026 18:41:07",
+          "source": "NSE"
         },
         {
-          "title": "IREDA, Waaree to Premier Energies: What led to 3-10% rise in solar stocks?",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWHRvajg0bHcyMVJqcWVUYkRTZVdxZE1oZEE2VlF6Uk96dWVkckw1VHE1SDlQR0NqeFUtSmJUcllUdjFodVlfUEVVczNKVkVEbHZJQ3BjVHY3WEV1bnZtckxNQ3NybGFTVUVRY1R3TjhwdmFCV0NBN2IzTHJrVWJmaU9yQjM4Q1phTFhNOFA1YWsxcy1yY19ONVZldjdwWGY1cnBOcU1pQ2czeXlPVWwxUjQ0QWZBQnQwRHM3WVNnaHhxM09Ldy1icGlESVNrRmN4ZTNF0gHYAUFVX3lxTE9XX2lfR21MNjBkOEZtY09hZDR0dE1YMkQzN1kyQmZyVXJfV1Z5VWxiWjdVNTM0YVh3Zmdaa0xQc0dJNW9pOUFiSHdOWWNKRzU3U2Q2MWRVQmtFUTItN1MzYkhDbEVzUmdJSGFKdEhielAyeEVhbm5jWUdpcHZYaEZGdXlaeU5yU0ZBNWRENzBDNlIwTnBveVVmVHkwWVdnUG9pbU5SV3MtazZhcV9QcWhKcWgtUnhUaFY2UVNKVE9xSmdLSU1wdDhSNWhLdktMdEFQZEZKMnVvVA?oc=5",
-          "published_at": "2026-12-23T08:54:04+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWHRvajg0bHcyMVJqcWVUYkRTZVdxZE1oZEE2VlF6Uk96dWVkckw1VHE1SDlQR0NqeFUtSmJUcllUdjFodVlfUEVVczNKVkVEbHZJQ3BjVHY3WEV1bnZtckxNQ3NybGFTVUVRY1R3TjhwdmFCV0NBN2IzTHJrVWJmaU9yQjM4Q1phTFhNOFA1YWsxcy1yY19ONVZldjdwWGY1cnBOcU1pQ2czeXlPVWwxUjQ0QWZBQnQwRHM3WVNnaHhxM09Ldy1icGlESVNrRmN4ZTNF0gHYAUFVX3lxTE9XX2lfR21MNjBkOEZtY09hZDR0dE1YMkQzN1kyQmZyVXJfV1Z5VW"
-        },
-        {
-          "title": "IREDA, Bank of Maharashtra, SJVN: Top stocks to trade — Check key levels, supports & resistance",
-          "source": "Business Today",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObWZVS3ktdkFmYnZRbTFmc1FWdTlvLW9FdkRkUE9zM3ZQbDg1eXhxdFR0OG5aelpoTndvLU9lWkhwSlN2a2l4ZEdTeWxYRTlmMkR0aTlFMGI1aTBERUxnTnhpV2FWWDZ4WmQ2RC1QMFVwcFJSUE1hWU9wMWpucGdYdEhEREFudEt5OTFobWhHYmpjTnNHRjZ2UWppamZNXzlFa0g3WGdRMXhKeGlodWxMUENCNDdIOTNfNGxFdXhBUmxsYS1GZkxkaUF5NnZnTE5EQjJ1akh0cVpEUHdoWXB6aFBPOGtHWEpUd2VNeEg4d1dIa1otZllJ0gH8AUFVX3lxTFA2Z3hJNWIzLVJrdi05N0xDdmxHQmw3NjZzZVRoOVBmNkV3eThPZUpPand4SkZTRmJVMzhvMC1zaVdyNDh0SmpOYXZUMldpNzNOeTdMeDBRMXZVa1dBeUI1MW5Cd2JycTFRWk8tSGJtMmhkUHlSM0NhS0lleUhqbXdxdlhBTWRlbUtIWUNhUkxvTW5UUFpqZFc5bVpKVHdlUHBKdU5Nc1EybGJFX1JTblREMGFSVW1SZjd2M0k4Y3JNZnJXX2dHX2hwVGFVb1dGRmkzZ0VZSlVKMmRKRVN6Q0pva3ZhMkltRlNST21zT3ViemRzd1VHenpuN3VVNw?oc=5",
-          "published_at": "2026-12-24T01:39:56+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxObWZVS3ktdkFmYnZRbTFmc1FWdTlvLW9FdkRkUE9zM3ZQbDg1eXhxdFR0OG5aelpoTndvLU9lWkhwSlN2a2l4ZEdTeWxYRTlmMkR0aTlFMGI1aTBERUxnTnhpV2FWWDZ4WmQ2RC1QMFVwcFJSUE1hWU9wMWpucGdYdEhEREFudEt5OTFobWhHYmpjTnNHRjZ2UWppamZNXzlFa0g3WGdRMXhKeGlodWxMUENCNDdIOTNfNGxFdXhBUmxsYS1GZkxkaUF5NnZnTE5EQjJ1akh0cVpEUHdoWXB6aFBPOGtHWEpUd2VNeEg4d1dIa1otZllJ0gH8AUFVX3lxTFA2Z3"
-        },
-        {
-          "title": "Why IREDA Share Price is Rising",
-          "source": "Equitymaster",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUGVsQWRTYjRpejYzNjdlQWVYa0FCWE8waHBqUW9IeXhFRGRSdUFpaGlReHRJclliNFJGQWRLbjIyd3VXbUxJSjh4N3BWMF9GU29jQUZjUXppYVgwV0x1eUhmd1dZTmVwaWZqN1dnM0V4Tk1fc1RoUG9rcldNT1hkcG1URG1iQjZteURyVHpQQXk2N1FEdmVVN3czTFA2QV9PaEtz?oc=5",
-          "published_at": "2026-12-23T06:18:57+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOUGVsQWRTYjRpejYzNjdlQWVYa0FCWE8waHBqUW9IeXhFRGRSdUFpaGlReHRJclliNFJGQWRLbjIyd3VXbUxJSjh4N3BWMF9GU29jQUZjUXppYVgwV0x1eUhmd1dZTmVwaWZqN1dnM0V4Tk1fc1RoUG9rcldNT1hkcG1URG1iQjZteURyVHpQQXk2N1FEdmVVN3czTFA2QV9PaEtz?oc=5\" target=\"_blank\">Why IREDA Share Price is Rising</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Equitymaster</font>"
-        },
-        {
-          "title": "Multibagger stock: IREDA shares jump 9% post 6-day fall; biggest one day gain in over a month; Buy, sell or hold?",
-          "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOamtrbDFKNVNUd2tyMTA1eU1oa3hzbk9abG9LLXFNU3hmZWRDUTFTc0NrWjdkNDdqTzkyX1RfS3JFclB5RnA1dENNZDUzVzhSRXp3LVJQVWp6cTNjYUppY29CNkwyZkdFc2NUcjRtYWRMQ0hKbGVFbVpiS084TXVIUnRBb0s2OGlHLVNHUDlFQW5HYUYwNEFwWGVkWmdjbjVzM2hPMnF1Mm0xVEw1dDdpREFXX29uenltMmtRc0p3RHFYYy13WGExbTc3OHVUU09FbHlVTUJRY0R1T3pOVUVESjNpSUlCdHZqeGw0YVRIN1VCNWlvdXQ5ai1BWEFXZEVxYWtZc3UtSkrSAY4CQVVfeXFMT2JwX051NGVlMDFoMHZmQThYQnllY3VaMXlHQ3M0bExWX0JMR1lVcEVxWUotR184Sk1kckNuQTdlRDNhQmpfS2FNc3V2Sk4wTXNtdmZIMU9QenVXS3NJVURoYzN0SFpJRnY3SFhkVFRBZW9wYVdudFNBNDkwWXh5Nm1La0REMHBVRUV4NTlOQUdXMlBxU2JEMDNaM3hxdU9NeWFJVlBndFd4VU0taFdHOXhQRUs4cmVFazhHbVU2N3A4LWVPT1lZVjBUTVNxN2pNRXpmbzc4bzhjdzk2VEZNTVd3UXBULWNTLUVfT0h3TTAtME84Si1VLW94VjRvRmdSazhWQ1FKb0pfUXFBSEdB?oc=5",
-          "published_at": "2026-12-23T05:00:51+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxOamtrbDFKNVNUd2tyMTA1eU1oa3hzbk9abG9LLXFNU3hmZWRDUTFTc0NrWjdkNDdqTzkyX1RfS3JFclB5RnA1dENNZDUzVzhSRXp3LVJQVWp6cTNjYUppY29CNkwyZkdFc2NUcjRtYWRMQ0hKbGVFbVpiS084TXVIUnRBb0s2OGlHLVNHUDlFQW5HYUYwNEFwWGVkWmdjbjVzM2hPMnF1Mm0xVEw1dDdpREFXX29uenltMmtRc0p3RHFYYy13WGExbTc3OHVUU09FbHlVTUJRY0R1T3pOVUVESjNpSUlCdHZqeGw0YVRIN1VCNWlvdXQ5ai1BWEFXZEVxYWtZc3"
-        },
-        {
-          "title": "IREDA, Premier Energies and other solar stocks rebound up to 11% after weeks of losses. What sparked the r",
-          "source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPLXZzVXpUdHZEazEzWXp5MFR1VWdyLUpHS0tOUlN6ZFVoNXg1SHliYUg5UmFNTERxOUpQOFVEUTlXdy0wRkFBdGNmRDlKeEMyRW5sTWV2OTBPQ3o5WG5JNlFaTW9JS1ZSQmxOZUdzRkdSSjZwc1lpazZrQjY4ZnJuM05OZ25CYTRmbVgtMTBJLVNtcGhZOFBaVnRCWkhVMDliOERLM3hSQzN3Z1d6T0xwc3Y0eFU2Y09QUDZPQVpiOWtDOVNzUE9kYi1Jb29SWVVGT0xqbElBUkMweDNXbGYwTW9ZQzVHV09uTjhJTlZFMTktdDdOTEd0OXFNY203enF1WXVGMWxIdlpRbnBNeEHSAZMCQVVfeXFMTnNtLU45OE44eXVxTGdHLVJEOGJNLU1JZDJ0Rlc5UFRxN1JHeWszS2diNUFCNFNKUUdsekhTV1UtSEtESm1ITGlueWdDRHpMVElYZEhoUjVoUDdQdzZGaDZfTGZfbE9UOWZzSG1BNmtBN2lyN0p3ajBXMVJHTnZudm9mblFTcllZbjFuY3VJQl9xOVZIYkh4LUc5aFVvVk55MFBZcHg5c3k0UGhRUjkzSkxfMVJjenFHZW5BZ3oxOW54QTVDYXl4ZU5UNmVLZThhcmdFSEYzMEdtbHRpdWpHRXpmT1RYSnlNMjBwTjZ3Wk5xY0JRLTZuVW8zT2J2QVZmWGdHS3lieUM1aVhZdXNBR2dCcUE?oc=5",
-          "published_at": "2026-12-23T06:53:15+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxPLXZzVXpUdHZEazEzWXp5MFR1VWdyLUpHS0tOUlN6ZFVoNXg1SHliYUg5UmFNTERxOUpQOFVEUTlXdy0wRkFBdGNmRDlKeEMyRW5sTWV2OTBPQ3o5WG5JNlFaTW9JS1ZSQmxOZUdzRkdSSjZwc1lpazZrQjY4ZnJuM05OZ25CYTRmbVgtMTBJLVNtcGhZOFBaVnRCWkhVMDliOERLM3hSQzN3Z1d6T0xwc3Y0eFU2Y09QUDZPQVpiOWtDOVNzUE9kYi1Jb29SWVVGT0xqbElBUkMweDNXbGYwTW9ZQzVHV09uTjhJTlZFMTktdDdOTEd0OXFNY203enF1WXVGMW"
-        },
-        {
-          "title": "Explained - Why Premier, Waaree Energies, IREDA gained up to 9% on Wednesday",
-          "source": "CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOakhxTi1ON0c3MDFGWUNZLXozUXFRVXpidDRHWDdQcUtMeWJPbGV1UFVpRVNYeEU3bzN2M2Q1WTJnOFgzMGROSlRwNkNoTXlQLS0zb0FNT2ZyVFlUUERuMUhOYlF4a2FOSGZRbUJIWHlHem9aaFNITW1WV05Ld21mVGhHRUZEQ2RIYWdaU2syeEpuMXgzWnY1SjlicjJvM3ROdnppMFpSWE83bmJid3F6X00wVEZJNFZZWWJNRldfaHJjTnJOdERSLXpOZnhwYlRIQWhYbHkxQjlobE5Oa2V1R3BqcTc1d1l6b2R0cllvOFB0Rk03cDBwUlJRR1J2a0NNN3dr0gGIAkFVX3lxTFBiSHBkdS04Wlhoam5JeVptcDNwQmJwemRzYV9jZkJaWWRuc05yOElKaUxtV2FJY1R2Vk5fZW9obG9VUlF0MGxoNkMwNVRKR2NZUkU4Tmp6U0t3dVlxREF3THpXZl9iWWRwYzBuMHNWVFctY2Fqb3JxRnFjSHh3SkI1dHJyQTMxbnlac2ZBUkhzS25nTURuYWpHQUVSd1VBa3V3WFpQcF9WWXEzM21uNWhzZUdjcWlhYW16dDBlcEZ3YWVOcWs3QWJ1bFBIWlA2QTlYMmF5QnBwWUcxVkx1dFc3RDR1cmxpTm54UVFTcERwTTEtcEVmU3huX0U1eWcxTTV0NW5jOHBDSA?oc=5",
-          "published_at": "2026-12-23T04:22:03+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxOakhxTi1ON0c3MDFGWUNZLXozUXFRVXpidDRHWDdQcUtMeWJPbGV1UFVpRVNYeEU3bzN2M2Q1WTJnOFgzMGROSlRwNkNoTXlQLS0zb0FNT2ZyVFlUUERuMUhOYlF4a2FOSGZRbUJIWHlHem9aaFNITW1WV05Ld21mVGhHRUZEQ2RIYWdaU2syeEpuMXgzWnY1SjlicjJvM3ROdnppMFpSWE83bmJid3F6X00wVEZJNFZZWWJNRldfaHJjTnJOdERSLXpOZnhwYlRIQWhYbHkxQjlobE5Oa2V1R3BqcTc1d1l6b2R0cllvOFB0Rk03cDBwUlJRR1J2a0NNN3dr0g"
+          "headline": "Change in Management",
+          "category": null,
+          "more_info": "Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/IREDAEQ_24122026183546_PostIntimationBM.pdf",
+          "attached_at": "24-Dec-2026 18:36:45",
+          "source": "NSE"
         }
       ],
+      "news": [],
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-23",
-        "open": 109.78,
-        "high": 121.33,
-        "low": 109.5,
-        "close": 116.74,
-        "prev_close": 109.78,
-        "change_pct": 6.34,
-        "gap_pct": 0.0,
-        "intraday_range_pct": 10.78,
-        "volume": 66141004,
-        "avg_volume_20d": 5174343,
-        "volume_ratio": 12.78,
+        "date": "2026-12-24",
+        "open": 115.48,
+        "high": 115.8,
+        "low": 113.67,
+        "close": 115.05,
+        "prev_close": 116.74,
+        "change_pct": -1.45,
+        "gap_pct": -1.08,
+        "intraday_range_pct": 1.82,
+        "volume": 3492961,
+        "avg_volume_20d": 7786111,
+        "volume_ratio": 0.45,
         "sparkline": [
-          120.2,
           119.85,
           118.3,
           115.95,
@@ -770,7 +781,8 @@
           113.43,
           112.93,
           109.78,
-          116.74
+          116.74,
+          115.05
         ]
       },
       "analysis": {
@@ -788,25 +800,41 @@
       "notes": null,
       "skip_catalysts": false,
       "bse_announcements": [],
-      "nse_announcements": [],
-      "news": [],
+      "nse_announcements": [
+        {
+          "headline": "Updates",
+          "category": null,
+          "more_info": "Sterling and Wilson Renewable Energy Limited has informed the Exchange regarding 'Update on the Indemnity claim dues from Shapoorji Pallonji and Company Private Limited '.",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/SWSOLAR_24122026211635_Reg30_IndemnityAgreementUpdateforuploadingSD.pdf",
+          "attached_at": "24-Dec-2026 21:18:32",
+          "source": "NSE"
+        }
+      ],
+      "news": [
+        {
+          "title": "Sterling and Wilson (NSE:SWSOLAR): Has SPCPL Cleared Its Full Rs 128.08 Cr Indemnity Dues?",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSVo0WjBLRkJhLWhkLUkxNHRiNlZiLXVSM2U5ZU1rWmxZc1hsRXg1MVFsLU5LWUcyQVZmazhYemhESU9BQVVoVVVkMlZEeEdkaXdVekVEcFUxQlFhb0RNaEEzTWJ1Qmk1NkZFQV8wX0FXdWNITHVPOHlLaTFSYUZGdF9tSzdnNHgtZThLSTJUOHRlNWlGejk4LU1EOEpmSV9WZWdGUnYzeURLLWlCelpBR2NfT0JGQ2k3R0x6MWJnY2FCRTNFWV91eU5ob1I?oc=5",
+          "published_at": "2026-12-24T15:48:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNSVo0WjBLRkJhLWhkLUkxNHRiNlZiLXVSM2U5ZU1rWmxZc1hsRXg1MVFsLU5LWUcyQVZmazhYemhESU9BQVVoVVVkMlZEeEdkaXdVekVEcFUxQlFhb0RNaEEzTWJ1Qmk1NkZFQV8wX0FXdWNITHVPOHlLaTFSYUZGdF9tSzdnNHgtZThLSTJUOHRlNWlGejk4LU1EOEpmSV9WZWdGUnYzeURLLWlCelpBR2NfT0JGQ2k3R0x6MWJnY2FCRTNFWV91eU5ob1I?oc=5\" target=\"_blank\">Sterling and Wilson (NSE:SWSOLAR): Has SPCPL Cleared"
+        }
+      ],
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-23",
-        "open": 151.14,
-        "high": 152.47,
-        "low": 148.1,
-        "close": 149.45,
-        "prev_close": 152.16,
-        "change_pct": -1.78,
-        "gap_pct": -0.67,
-        "intraday_range_pct": 2.87,
-        "volume": 612392,
-        "avg_volume_20d": 1915703,
-        "volume_ratio": 0.32,
+        "date": "2026-12-24",
+        "open": 149.45,
+        "high": 154.63,
+        "low": 148.51,
+        "close": 150.32,
+        "prev_close": 149.45,
+        "change_pct": 0.58,
+        "gap_pct": 0.0,
+        "intraday_range_pct": 4.1,
+        "volume": 681273,
+        "avg_volume_20d": 1750246,
+        "volume_ratio": 0.39,
         "sparkline": [
-          163.52,
           159.28,
           154.99,
           158.55,
@@ -835,7 +863,8 @@
           147.84,
           155.8,
           152.16,
-          149.45
+          149.45,
+          150.32
         ]
       },
       "analysis": {
@@ -858,20 +887,19 @@
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-23",
-        "open": 270.9,
-        "high": 275.1,
-        "low": 265.7,
-        "close": 273.55,
-        "prev_close": 270.9,
-        "change_pct": 0.98,
-        "gap_pct": 0.0,
-        "intraday_range_pct": 3.47,
-        "volume": 1122745,
-        "avg_volume_20d": 875320,
-        "volume_ratio": 1.28,
+        "date": "2026-12-24",
+        "open": 273.6,
+        "high": 283.2,
+        "low": 271.9,
+        "close": 272.8,
+        "prev_close": 273.55,
+        "change_pct": -0.27,
+        "gap_pct": 0.02,
+        "intraday_range_pct": 4.13,
+        "volume": 1225947,
+        "avg_volume_20d": 884256,
+        "volume_ratio": 1.39,
         "sparkline": [
-          316.25,
           315.8,
           314.8,
           308.75,
@@ -900,7 +928,8 @@
           282.9,
           280.3,
           270.9,
-          273.55
+          273.55,
+          272.8
         ]
       },
       "analysis": {
@@ -919,9 +948,78 @@
       "skip_catalysts": false,
       "bse_announcements": [],
       "nse_announcements": [],
-      "news": [],
+      "news": [
+        {
+          "title": "F&O Buildup Report Dec 24: 168 Short Signals as BEL, ITC Face Pressure",
+          "source": "NiftyTrader",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWEtySkNtNlZvNXNpcHhyMFI3NDc3TTFGanBheGlTT2U2bXUyYUlaNlh4cUF1eGZzNGlWdVJ4enV0UzFzRE91d2ZZaEdSd2F3YWRMa3pCdXg3LS0zRDlKVXlSYUsxQzB6T25nSVlZMjU4WHlmUmRWTlkwY3U3c1hBTzctakQ?oc=5",
+          "published_at": "2026-12-24T14:17:26+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQWEtySkNtNlZvNXNpcHhyMFI3NDc3TTFGanBheGlTT2U2bXUyYUlaNlh4cUF1eGZzNGlWdVJ4enV0UzFzRE91d2ZZaEdSd2F3YWRMa3pCdXg3LS0zRDlKVXlSYUsxQzB6T25nSVlZMjU4WHlmUmRWTlkwY3U3c1hBTzctakQ?oc=5\" target=\"_blank\">F&amp;O Buildup Report Dec 24: 168 Short Signals as BEL, ITC Face Pressure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NiftyTrader</font>"
+        },
+        {
+          "title": "ITC slips Thursday, underperforms competitors",
+          "source": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQlVIN2xmWWw3ZGtiUWIweDNTZmw5MDgyZkxJQnZObkJhbHdOM2x2NWtkME5rWmNBd2FvT3VRSllXN0thRXRmbUZPYld2N1J6d0szeHQ5WnFpdnlGMjRFd0ZMY2JMbVNmTlJHMS1NdnVqcDloeUpIVFVMRTFPbFI1X211TVNkQzItcEZaaHBSNGZuRS1qVm43aUI2bXpPSUNoNlE?oc=5",
+          "published_at": "2026-12-24T10:32:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQQlVIN2xmWWw3ZGtiUWIweDNTZmw5MDgyZkxJQnZObkJhbHdOM2x2NWtkME5rWmNBd2FvT3VRSllXN0thRXRmbUZPYld2N1J6d0szeHQ5WnFpdnlGMjRFd0ZMY2JMbVNmTlJHMS1NdnVqcDloeUpIVFVMRTFPbFI1X211TVNkQzItcEZaaHBSNGZuRS1qVm43aUI2bXpPSUNoNlE?oc=5\" target=\"_blank\">ITC slips Thursday, underperforms competitors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>"
+        },
+        {
+          "title": "Pfizer India Faces Rs 1.85 Crore GST Demand Over Alleged Excess ITC Availment, Expired Goods",
+          "source": "Medical Dialogues",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcF9raHNBei1rMnQ5cnBTU3R2cHJoSVBlUm54RnMzcVkxT042T2FsNTltYzdUOGVNUThGVng1eUR6TUlMUUMyRDMyRmtOSTRhZXFFd0FvOHRiZ1Y2eGJucWczYy1Qd0VjOVZfci1xcXljMllRdDBZM1pKalN0MVAyQ2ZyV1pjNnQ2Y3dtWWNwb3pqS3hienMtYVlaNVhaT21IeW1zdDFFNER3bmo2MFFtRGpiY0VrV0NHb05ielIxMU56dGw0V1Zhc3FpRW4zWjBXcG1hV05XTTJtSHN6RVNv?oc=5",
+          "published_at": "2026-12-24T15:16:48+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcF9raHNBei1rMnQ5cnBTU3R2cHJoSVBlUm54RnMzcVkxT042T2FsNTltYzdUOGVNUThGVng1eUR6TUlMUUMyRDMyRmtOSTRhZXFFd0FvOHRiZ1Y2eGJucWczYy1Qd0VjOVZfci1xcXljMllRdDBZM1pKalN0MVAyQ2ZyV1pjNnQ2Y3dtWWNwb3pqS3hienMtYVlaNVhaT21IeW1zdDFFNER3bmo2MFFtRGpiY0VrV0NHb05ielIxMU56dGw0V1Zhc3FpRW4zWjBXcG1hV05XTTJtSHN6RVNv?oc=5\" target=\"_blank\">Pfizer India Faces Rs 1.85 "
+        },
+        {
+          "title": "GST: ITC denial for belated returns under Section 16(4) set aside in view of new Section 16(5) - Madras HC",
+          "source": "CAclubindia",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWEpiblByNnNUaXpxaVlIMDY5VndSdUU3dHAwZkpuYUdCaU9raVI1ZHBaYUxkdEx6Qk02ZVJfeHdjb3ZLbHUzVjJyc0VaZDhYLW9iVFMxT0lSUnJscm9VZWpTSkJ3d1loaW9DU3BfZmk0ZTd2MW9wcmRxdGxBV1ptX0QyX2hIUzBQSGJqQ1U3Q25RS2FUMnFCYzNtc2l3MHVHLVIxUWllSU5jbG1CMzlBWEpaSHZ4MGVqNlBEaDBmWFRub2FhMl9WYkF6bE1oZDROa0I5Tkd2Ymc5MG9xamFORFJ0TQ?oc=5",
+          "published_at": "2026-12-24T13:37:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWEpiblByNnNUaXpxaVlIMDY5VndSdUU3dHAwZkpuYUdCaU9raVI1ZHBaYUxkdEx6Qk02ZVJfeHdjb3ZLbHUzVjJyc0VaZDhYLW9iVFMxT0lSUnJscm9VZWpTSkJ3d1loaW9DU3BfZmk0ZTd2MW9wcmRxdGxBV1ptX0QyX2hIUzBQSGJqQ1U3Q25RS2FUMnFCYzNtc2l3MHVHLVIxUWllSU5jbG1CMzlBWEpaSHZ4MGVqNlBEaDBmWFRub2FhMl9WYkF6bE1oZDROa0I5Tkd2Ymc5MG9xamFORFJ0TQ?oc=5\" target=\"_blank\">GST: ITC denial for b"
+        },
+        {
+          "title": "ITC shares down 25% YTD: Will market share gains lift stock in 2027? Target price",
+          "source": "Business Today",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZmpGVnpFakJDcnhxQ0Y4VzN2WVlBTmxlczRtWFd6SUVGNzdYTXJqWUdfS3RZQWpZeXZBTHhLT2JFVzZXTlYyekJiWlhLMElLU3hzODU3LUFZcVpBWTFnSEEwZVVsc0NZZ2Q1aDVlZDJSeGdWcnRRTkliVHRwM05QTnNEMFBFdHp6eXl3M3ozWUdzV2hxZy0tQkNpUnk2U1plLUxHT0xSVXFLQTl3SXkxMVZoY054ZkpacGdxNDV5RlBuRWtZY1d3VmgzclVFMVFNTnBoQ3NzeTZhdFVybzJV0gHkAUFVX3lxTE5nQnZPaDItamF4a1lhTWlBSWVja1lGNVZoTl9vcmRhc05CU0JhOFhDTWkycjR1SWhlZU9yTTFfRFhYSi01TXBPTjg3VUpvWW5SOWU2MHlpaHo2YlpQOVhTUUlQU1lpMnlqdldqMGlvLXJwUjdWMmhZMmR1Y2wzb0tJNHp4OEZscGFQM2Fnd3l4MHNJSU5EQ2laNllKaUNVN01TWC1qNjlla2hSM2kwMW5nWjJvODZCZ0JKTHc3SzNnallrLThxeUQ4V0FxRGtoMkhhNlh0UGJNVFhlclhCZzFYeE5RTA?oc=5",
+          "published_at": "2026-12-24T07:03:41+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZmpGVnpFakJDcnhxQ0Y4VzN2WVlBTmxlczRtWFd6SUVGNzdYTXJqWUdfS3RZQWpZeXZBTHhLT2JFVzZXTlYyekJiWlhLMElLU3hzODU3LUFZcVpBWTFnSEEwZVVsc0NZZ2Q1aDVlZDJSeGdWcnRRTkliVHRwM05QTnNEMFBFdHp6eXl3M3ozWUdzV2hxZy0tQkNpUnk2U1plLUxHT0xSVXFLQTl3SXkxMVZoY054ZkpacGdxNDV5RlBuRWtZY1d3VmgzclVFMVFNTnBoQ3NzeTZhdFVybzJV0gHkAUFVX3lxTE5nQnZPaDItamF4a1lhTWlBSWVja1lGNVZoTl"
+        },
+        {
+          "title": "Cigarette price hikes challenge ITC volumes; margin recovery eyed by FY28",
+          "source": "FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeWZQQjlKREsxNjBmNk9vc3BlcWZHS0MtX3lyTzA4MmhnUEtabzJrOVJ1QVdyN2Z1dGo4WTBsaXNQaEpVNHpwTVJ5eW1XRDNtWDYzTFVxQnYxMXJMUEg4YTVqRjYxcEl1Sjc3by1yRHRxeGtOcXZRV2xqaEVrcHIwdDExLTR4NWVZM2I4a2xrR000dXRqZ2FXOW03OVFPdmMw?oc=5",
+          "published_at": "2026-12-24T14:57:07+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNeWZQQjlKREsxNjBmNk9vc3BlcWZHS0MtX3lyTzA4MmhnUEtabzJrOVJ1QVdyN2Z1dGo4WTBsaXNQaEpVNHpwTVJ5eW1XRDNtWDYzTFVxQnYxMXJMUEg4YTVqRjYxcEl1Sjc3by1yRHRxeGtOcXZRV2xqaEVrcHIwdDExLTR4NWVZM2I4a2xrR000dXRqZ2FXOW03OVFPdmMw?oc=5\" target=\"_blank\">Cigarette price hikes challenge ITC volumes; margin recovery eyed by FY28</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">"
+        },
+        {
+          "title": "India Infrastructure Forum | September 09, 2026 | ITC Maurya, New Delhi",
+          "source": "Indian Infrastructure Magazine",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOW9CVDZyelkxdGRCb2pBck40NlZCVkdNdS1wY3RSZUF6eXlpc2RTOHZ0NmYtOUdKeE41Q251YlBILTBiUXcweHVxM1RiNU9Vb0FPY2xHZnhIYkJxekp5SFFNWFNjR3k3cFAxbzlGZFNJb2I0blJlZ1huY09qVWs5cUpReGFhMThMeld4aEJHLXFjYXZ0ZVN1NW52Y3AyQi1JNG50aEVMdVF5ZTlSX3RfLWdSUHo?oc=5",
+          "published_at": "2026-12-24T10:45:22+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPOW9CVDZyelkxdGRCb2pBck40NlZCVkdNdS1wY3RSZUF6eXlpc2RTOHZ0NmYtOUdKeE41Q251YlBILTBiUXcweHVxM1RiNU9Vb0FPY2xHZnhIYkJxekp5SFFNWFNjR3k3cFAxbzlGZFNJb2I0blJlZ1huY09qVWs5cUpReGFhMThMeld4aEJHLXFjYXZ0ZVN1NW52Y3AyQi1JNG50aEVMdVF5ZTlSX3RfLWdSUHo?oc=5\" target=\"_blank\">India Infrastructure Forum | September 09, 2026 | ITC Maurya, New Delhi</a>&nbsp;&nb"
+        },
+        {
+          "title": "16th ACMA Golf Invitational at ITC Classic",
+          "source": "India Golf Weekly",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWTJEX08zQ0dxelVkQVVxcnVqcElFeS1tWHBQVlMyOFpEQUUxUkdTREw1QUJjaDdNdEFJRDlXZDF6cVBucFZOVHpqSS1pNTlTanRWYkNQU09aNk1PN0xGUDJuUWJoOXlaT2JjWk93Wm00eTlKUFV4X1VqWkZxQjFwU3ZUVHZPVExLVjJUWjMydk0ya2dkb3hHTzljT0c?oc=5",
+          "published_at": "2026-12-24T07:50:40+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOWTJEX08zQ0dxelVkQVVxcnVqcElFeS1tWHBQVlMyOFpEQUUxUkdTREw1QUJjaDdNdEFJRDlXZDF6cVBucFZOVHpqSS1pNTlTanRWYkNQU09aNk1PN0xGUDJuUWJoOXlaT2JjWk93Wm00eTlKUFV4X1VqWkZxQjFwU3ZUVHZPVExLVjJUWjMydk0ya2dkb3hHTzljT0c?oc=5\" target=\"_blank\">16th ACMA Golf Invitational at ITC Classic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">India Golf Weekly</font>"
+        }
+      ],
       "events": [],
       "sebi_mentions": [
+        {
+          "title": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-of-magnox-infraprojects-limited_106490.html",
+          "published_at": "24 Dec, 2026 +0530",
+          "summary": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited"
+        },
+        {
+          "title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
+          "published_at": "24 Dec, 2026 +0530",
+          "summary": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026."
+        },
         {
           "title": "Exemption Order in the matter of Naga Dhunseri Group Limited",
           "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html",
@@ -966,20 +1064,19 @@
         }
       ],
       "price_action": {
-        "date": "2026-12-23",
-        "open": 301.0,
-        "high": 305.55,
-        "low": 300.15,
-        "close": 303.9,
-        "prev_close": 301.9,
-        "change_pct": 0.66,
-        "gap_pct": -0.3,
-        "intraday_range_pct": 1.79,
-        "volume": 10934500,
-        "avg_volume_20d": 15092694,
-        "volume_ratio": 0.72,
+        "date": "2026-12-24",
+        "open": 304.0,
+        "high": 304.3,
+        "low": 295.45,
+        "close": 296.5,
+        "prev_close": 303.9,
+        "change_pct": -2.44,
+        "gap_pct": 0.03,
+        "intraday_range_pct": 2.91,
+        "volume": 13117553,
+        "avg_volume_20d": 13585837,
+        "volume_ratio": 0.97,
         "sparkline": [
-          285.0,
           284.05,
           285.0,
           295.1,
@@ -1008,7 +1105,8 @@
           305.0,
           301.0,
           301.9,
-          303.9
+          303.9,
+          296.5
         ]
       },
       "analysis": {
@@ -1026,10 +1124,31 @@
       "notes": "Demerged from ITC, listed Jan 2025.",
       "skip_catalysts": false,
       "bse_announcements": [],
-      "nse_announcements": [],
+      "nse_announcements": [
+        {
+          "headline": "Trading Window",
+          "category": null,
+          "more_info": "ITC Hotels Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "pdf_url": "https://nsearchives.nseindia.in/corporate/ITCHOTELS12_24122026185326_Intimation.pdf",
+          "attached_at": "24-Dec-2026 18:55:09",
+          "source": "NSE"
+        }
+      ],
       "news": [],
       "events": [],
       "sebi_mentions": [
+        {
+          "title": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-of-magnox-infraprojects-limited_106490.html",
+          "published_at": "24 Dec, 2026 +0530",
+          "summary": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited"
+        },
+        {
+          "title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
+          "published_at": "24 Dec, 2026 +0530",
+          "summary": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026."
+        },
         {
           "title": "Exemption Order in the matter of Naga Dhunseri Group Limited",
           "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html",
@@ -1074,20 +1193,19 @@
         }
       ],
       "price_action": {
-        "date": "2026-12-23",
-        "open": 195.53,
-        "high": 199.54,
-        "low": 195.26,
-        "close": 197.52,
-        "prev_close": 196.5,
-        "change_pct": 0.52,
-        "gap_pct": -0.49,
-        "intraday_range_pct": 2.18,
-        "volume": 1513666,
-        "avg_volume_20d": 11201500,
-        "volume_ratio": 0.14,
+        "date": "2026-12-24",
+        "open": 196.11,
+        "high": 197.96,
+        "low": 194.4,
+        "close": 195.81,
+        "prev_close": 197.52,
+        "change_pct": -0.87,
+        "gap_pct": -0.71,
+        "intraday_range_pct": 1.8,
+        "volume": 2160125,
+        "avg_volume_20d": 10796159,
+        "volume_ratio": 0.2,
         "sparkline": [
-          173.19,
           175.39,
           173.6,
           174.16,
@@ -1116,7 +1234,8 @@
           199.94,
           200.59,
           196.5,
-          197.52
+          197.52,
+          195.81
         ]
       },
       "analysis": {
@@ -1134,71 +1253,46 @@
       "notes": null,
       "skip_catalysts": false,
       "bse_announcements": [],
-      "nse_announcements": [
-        {
-          "headline": "Action(s) taken or orders passed",
-          "category": null,
-          "more_info": "Lemon Tree Hotels Limited has informed the Exchange about Action(s) taken or orders passed",
-          "pdf_url": "https://nsearchives.nseindia.in/corporate/LEMONTREE_23122026231855_Stx_Disclosure.pdf",
-          "attached_at": "23-Dec-2026 23:19:52",
-          "source": "NSE"
-        },
-        {
-          "headline": "Press Release",
-          "category": null,
-          "more_info": "Lemon Tree Hotels Limited has informed the Exchange regarding a press release dated December 23, 2026, titled \"Opening of Lemon Tree Hotel, Sasan Gir in Gujarat\".",
-          "pdf_url": "https://nsearchives.nseindia.in/corporate/LEMONTREE_23122026225115_Stx_disclosure_sasan_gir.pdf",
-          "attached_at": "23-Dec-2026 22:51:50",
-          "source": "NSE"
-        }
-      ],
+      "nse_announcements": [],
       "news": [
         {
-          "title": "Lemon Tree Hotels Ltd. Market Cap – NSE:LEMONTREE",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YX29mclA2Vm5RQUhsOWZtZTFNWlVyUmNfWnhuZmdUV2Z3RHFURzVZWmE1UjBjc2U4ODdBcTNlV0xocHJTUkF4dEFNX3hUZFFFZlFCZ3Bmd0dCQWsxQWwycUl4ZlJUUGdkVjk0c2E0MGtkblgwR1Z2NzBHVEM?oc=5",
-          "published_at": "2026-12-23T07:52:22+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9YX29mclA2Vm5RQUhsOWZtZTFNWlVyUmNfWnhuZmdUV2Z3RHFURzVZWmE1UjBjc2U4ODdBcTNlV0xocHJTUkF4dEFNX3hUZFFFZlFCZ3Bmd0dCQWsxQWwycUl4ZlJUUGdkVjk0c2E0MGtkblgwR1Z2NzBHVEM?oc=5\" target=\"_blank\">Lemon Tree Hotels Ltd. Market Cap – NSE:LEMONTREE</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>"
+          "title": "LEMONTREE Share Price Today - Lemon Tree Hotels on NSE/BSE",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UXlXOUJsVHV4eV9hZGdkby1SNlV2alRiMTdwS1BnNzVWZDhBaS0wMklwd1pIY3NJeFRJRE81T0plTW83Z0NDdkRxeUZKbjQyMzFId2c3eFNORFVEN2c?oc=5",
+          "published_at": "2026-12-24T04:02:32+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UXlXOUJsVHV4eV9hZGdkby1SNlV2alRiMTdwS1BnNzVWZDhBaS0wMklwd1pIY3NJeFRJRE81T0plTW83Z0NDdkRxeUZKbjQyMzFId2c3eFNORFVEN2c?oc=5\" target=\"_blank\">LEMONTREE Share Price Today - Lemon Tree Hotels on NSE/BSE</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">scanx.trade</font>"
         },
         {
-          "title": "Lemon Tree Hotels Ltd signs Keys Lite by Lemon Tree Hotels, Sangli in Maharashtra | EquityBulls",
+          "title": "Lemon Tree Hotels Ltd opens Lemon Tree Hotel, Sasan Gir | EquityBulls",
           "source": "Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9oMTM5Z3hyc1duc05Tbm5JTlQ1M21rZUFZc2JYN0Q0Ujk5dHdRRzJuZ0liTDJpYkdOODhR?oc=5",
-          "published_at": "2026-12-23T08:07:19+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE9oMTM5Z3hyc1duc05Tbm5JTlQ1M21rZUFZc2JYN0Q0Ujk5dHdRRzJuZ0liTDJpYkdOODhR?oc=5\" target=\"_blank\">Lemon Tree Hotels Ltd signs Keys Lite by Lemon Tree Hotels, Sangli in Maharashtra | EquityBulls</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.link</font>"
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1KR0JRY2JiNkhjeFJXOVZRZGVTMHIwNlg3T3dNc1l1NTZvQmtOdHVlZmpTVVVjanRXbmV3?oc=5",
+          "published_at": "2026-12-24T09:02:48+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE1KR0JRY2JiNkhjeFJXOVZRZGVTMHIwNlg3T3dNc1l1NTZvQmtOdHVlZmpTVVVjanRXbmV3?oc=5\" target=\"_blank\">Lemon Tree Hotels Ltd opens Lemon Tree Hotel, Sasan Gir | EquityBulls</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.link</font>"
         },
         {
-          "title": "Lemon Tree Hotels Limited (NSE:LEMONTREE) Signs Keys Lite Hotel in Sangli, Maharashtra",
+          "title": "Lemon Tree Hotels Limited (NSE:LEMONTREE) Opens 75-Room Lemon Tree Hotel at Sasan Gir in Gujarat",
           "source": "Kalkine India",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQakhaOGZ3Zjl2Q2NyVVJqRkI3SHdUQlVubWFnWTZ5WDg0MFRuVy1Wd1NnbHRFZko2VEFrMXpLT3dRUTBqSE1OZEZWaTZmM0V2anViNUpHU2lNdkduU2dTRFg0VFpQZXFCZnlWQVVNR3JaS3dwLUU3T2czZjZLSmM5cnNJbnh5TGlkQnI5Uk5ULTZtcFZGcjJwU2JMVTQ5OWVHNWlBbExWNEJpdHA1TmhLejYwM3pJYnpsc1J3OVAwUFl0akFDOHFwQWNUNWpaN01JcVZha0JQM0V2MU0?oc=5",
-          "published_at": "2026-12-23T05:50:00+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQakhaOGZ3Zjl2Q2NyVVJqRkI3SHdUQlVubWFnWTZ5WDg0MFRuVy1Wd1NnbHRFZko2VEFrMXpLT3dRUTBqSE1OZEZWaTZmM0V2anViNUpHU2lNdkduU2dTRFg0VFpQZXFCZnlWQVVNR3JaS3dwLUU3T2czZjZLSmM5cnNJbnh5TGlkQnI5Uk5ULTZtcFZGcjJwU2JMVTQ5OWVHNWlBbExWNEJpdHA1TmhLejYwM3pJYnpsc1J3OVAwUFl0akFDOHFwQWNUNWpaN01JcVZha0JQM0V2MU0?oc=5\" target=\"_blank\">Lemon Tree Hotels Limited (NSE:L"
-        },
-        {
-          "title": "Lemon Tree Hotels signs 42-room Keys Lite property in Sangli",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLWRTRjQ3bjBMNktEYXJGeWZwU2dXdlBfSnFMUEp2Sm9NUThxckNieEdFamdGeElzT3A4d1pENHNSX1ZmMEJsZndmYTN4akVVMkVpNGlmT05LVHpxUDRHcFhITjBuaXVtYkRWcnZlanMxN29aTWtRSWZhWXBSZVpLZHpNc2lmSEJOVlp2SXVJbUk4a3BseXhhQzRSdUdsRXAySGNQZml4cHNBRHMwYWJqcTJ3Z3l6WmxV?oc=5",
-          "published_at": "2026-12-23T16:31:07+00:00",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLWRTRjQ3bjBMNktEYXJGeWZwU2dXdlBfSnFMUEp2Sm9NUThxckNieEdFamdGeElzT3A4d1pENHNSX1ZmMEJsZndmYTN4akVVMkVpNGlmT05LVHpxUDRHcFhITjBuaXVtYkRWcnZlanMxN29aTWtRSWZhWXBSZVpLZHpNc2lmSEJOVlp2SXVJbUk4a3BseXhhQzRSdUdsRXAySGNQZml4cHNBRHMwYWJqcTJ3Z3l6WmxV?oc=5\" target=\"_blank\">Lemon Tree Hotels signs 42-room Keys Lite property in Sangli</a>&nbsp;&nbsp;<fo"
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPazg1aGdSUGRydl9wV0ZHN0FxOEptaUZpWmxwUWRBVGtxQmpnaTRsc1FOaFlwWDVRSTN5UWppWm1Qbmt3S09lb3NPdXVmSFNyM1hUVFZSLVpjMTdCLWVPOG0xQnNXRFE3cWtWUFZxMlA3cnhOZVdRQVJWV0swMTlwT0NPWUIzNzkwMWNxTE5mQzN4ZjlBUWhJdmk1MmdtNC1rUkFjdWhmajY1dEVvTEpmMkNyLVoyQ3BSQ1FQREk1TDZtOEpncmVwbGFudkNyTmdub3c?oc=5",
+          "published_at": "2026-12-24T06:00:00+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPazg1aGdSUGRydl9wV0ZHN0FxOEptaUZpWmxwUWRBVGtxQmpnaTRsc1FOaFlwWDVRSTN5UWppWm1Qbmt3S09lb3NPdXVmSFNyM1hUVFZSLVpjMTdCLWVPOG0xQnNXRFE3cWtWUFZxMlA3cnhOZVdRQVJWV0swMTlwT0NPWUIzNzkwMWNxTE5mQzN4ZjlBUWhJdmk1MmdtNC1rUkFjdWhmajY1dEVvTEpmMkNyLVoyQ3BSQ1FQREk1TDZtOEpncmVwbGFudkNyTmdub3c?oc=5\" target=\"_blank\">Lemon Tree Hotels Limited (NSE:LEMONTREE) Op"
         }
       ],
       "events": [],
       "sebi_mentions": [],
       "price_action": {
-        "date": "2026-12-23",
-        "open": 113.01,
-        "high": 115.44,
-        "low": 113.01,
-        "close": 114.31,
-        "prev_close": 113.43,
-        "change_pct": 0.78,
-        "gap_pct": -0.37,
-        "intraday_range_pct": 2.14,
-        "volume": 1488703,
-        "avg_volume_20d": 2678362,
-        "volume_ratio": 0.56,
+        "date": "2026-12-24",
+        "open": 114.6,
+        "high": 114.76,
+        "low": 112.6,
+        "close": NaN,
+        "prev_close": 114.31,
+        "change_pct": NaN,
+        "gap_pct": 0.25,
+        "intraday_range_pct": 1.89,
+        "volume": 1443488,
+        "avg_volume_20d": 2549202,
+        "volume_ratio": 0.57,
         "sparkline": [
-          115.1,
           120.41,
           121.96,
           124.18,
@@ -1227,7 +1321,8 @@
           122.78,
           116.45,
           113.43,
-          114.31
+          114.31,
+          NaN
         ]
       },
       "analysis": {
@@ -1246,7 +1341,15 @@
       "skip_catalysts": false,
       "bse_announcements": [],
       "nse_announcements": [],
-      "news": [],
+      "news": [
+        {
+          "title": "Finolex Industries Limited Stock Price Prediction: Today, Tomorrow, Next Week (FINPIPE/INR)",
+          "source": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZEtRSkRDZ0VNNV93YXN3cFNGRXhQYnRBUUxjLXFHUmI1ZU92R1MyWGU0SklzLVFJajRuOHExQzU2bmxZYjZfdUh0RFJzM0lieG0zYzV6VXo4bWQ5YkdFWTdsQlNwam1iR3hTSl9YaDlVMnJHNlhkeGI4cnRJYnc?oc=5",
+          "published_at": "2026-12-24T02:02:41+00:00",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZEtRSkRDZ0VNNV93YXN3cFNGRXhQYnRBUUxjLXFHUmI1ZU92R1MyWGU0SklzLVFJajRuOHExQzU2bmxZYjZfdUh0RFJzM0lieG0zYzV6VXo4bWQ5YkdFWTdsQlNwam1iR3hTSl9YaDlVMnJHNlhkeGI4cnRJYnc?oc=5\" target=\"_blank\">Finolex Industries Limited Stock Price Prediction: Today, Tomorrow, Next Week (FINPIPE/INR)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Traders Union</font>"
+        }
+      ],
       "events": [],
       "sebi_mentions": [
         {
@@ -1257,20 +1360,19 @@
         }
       ],
       "price_action": {
-        "date": "2026-12-23",
-        "open": 133.39,
-        "high": 134.02,
-        "low": 130.61,
-        "close": 132.07,
-        "prev_close": 133.39,
-        "change_pct": -0.99,
+        "date": "2026-12-24",
+        "open": 132.07,
+        "high": 132.84,
+        "low": 130.55,
+        "close": 130.74,
+        "prev_close": 132.07,
+        "change_pct": -1.01,
         "gap_pct": 0.0,
-        "intraday_range_pct": 2.56,
-        "volume": 590149,
-        "avg_volume_20d": 344496,
-        "volume_ratio": 1.71,
+        "intraday_range_pct": 1.73,
+        "volume": 619950,
+        "avg_volume_20d": 346866,
+        "volume_ratio": 1.79,
         "sparkline": [
-          149.79,
           150.34,
           148.8,
           147.65,
@@ -1299,7 +1401,8 @@
           136.43,
           134.96,
           133.39,
-          132.07
+          132.07,
+          130.74
         ]
       },
       "analysis": {
@@ -1321,6 +1424,18 @@
       "news": [],
       "events": [],
       "sebi_mentions": [
+        {
+          "title": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-of-magnox-infraprojects-limited_106490.html",
+          "published_at": "24 Dec, 2026 +0530",
+          "summary": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited"
+        },
+        {
+          "title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
+          "published_at": "24 Dec, 2026 +0530",
+          "summary": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026."
+        },
         {
           "title": "Exemption Order in the matter of Naga Dhunseri Group Limited",
           "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html",
@@ -1365,20 +1480,19 @@
         }
       ],
       "price_action": {
-        "date": "2026-12-23",
-        "open": 432.5,
-        "high": 438.0,
-        "low": 423.75,
-        "close": 436.8,
-        "prev_close": 434.0,
-        "change_pct": 0.65,
-        "gap_pct": -0.35,
-        "intraday_range_pct": 3.28,
-        "volume": 174397,
-        "avg_volume_20d": 415364,
-        "volume_ratio": 0.42,
+        "date": "2026-12-24",
+        "open": 439.0,
+        "high": 440.15,
+        "low": 427.5,
+        "close": NaN,
+        "prev_close": 436.8,
+        "change_pct": NaN,
+        "gap_pct": 0.5,
+        "intraday_range_pct": 2.9,
+        "volume": 95891,
+        "avg_volume_20d": 386165,
+        "volume_ratio": 0.25,
         "sparkline": [
-          563.1,
           571.85,
           577.2,
           553.9,
@@ -1407,7 +1521,8 @@
           439.35,
           427.15,
           434.0,
-          436.8
+          436.8,
+          NaN
         ]
       },
       "analysis": {
